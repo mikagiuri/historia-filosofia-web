@@ -1364,6 +1364,16 @@ const DECKS = {
     "🧠",
     "Emotivismo",
     "Los juicios morales expresan sentimientos, no hechos (Hume)."
+   ],
+   [
+    "🧠",
+    "Moral provisional",
+    "Reglas de Descartes mientras duda: seguir las leyes y costumbres, ser firme y cambiar los propios deseos antes que el mundo."
+   ],
+   [
+    "🧠",
+    "Crítica de la metafísica (Hume)",
+    "Un libro que no razona sobre números ni sobre hechos de experiencia solo contiene sofistería: «¡arrojadlo a las llamas!»."
    ]
   ]
  },
@@ -1902,6 +1912,11 @@ const DECKS = {
     "🏠",
     "Interioridad",
     "La verdad habita en el interior del ser humano."
+   ],
+   [
+    "❤️",
+    "Ama y haz lo que quieras",
+    "Si el amor guía la voluntad, lo que se hace es bueno (Agustín)."
    ]
   ]
  },
@@ -2263,6 +2278,11 @@ const DECKS = {
     "🧠",
     "Ello / Yo / Superyó",
     "Instintos / razón / normas morales (Freud)."
+   ],
+   [
+    "🛠️",
+    "Transformar el mundo",
+    "«Los filósofos solo han interpretado el mundo de diversos modos; de lo que se trata es de transformarlo» (Marx, Tesis sobre Feuerbach)."
    ]
   ]
  },
@@ -2305,6 +2325,21 @@ const DECKS = {
     "📈",
     "Maximin",
     "Maximizar la situación del peor situado."
+   ],
+   [
+    "👁️",
+    "Ser y aparecer coinciden",
+    "Lo real es lo que aparece y otros ven con nosotros en un mundo común (Arendt)."
+   ],
+   [
+    "💭",
+    "Pensar y conocer",
+    "Conocer busca la verdad; pensar busca el sentido, en diálogo silencioso con uno mismo (Arendt)."
+   ],
+   [
+    "🏗️",
+    "Labor, trabajo y acción",
+    "Las tres actividades de la vita activa: mantener la vida, fabricar un mundo y actuar con otros (Arendt)."
    ]
   ]
  },
@@ -2441,6 +2476,16 @@ const DECKS = {
     "⚔️",
     "Agonía",
     "Lucha interior entre razón y fe (Unamuno)."
+   ],
+   [
+    "🌳",
+    "Vida, realidad radical",
+    "La vida es el ámbito en el que aparece todo lo demás (Ortega)."
+   ],
+   [
+    "🧱",
+    "La vida como quehacer",
+    "La vida nos es dada, pero no nos es dada hecha: tenemos que decidir qué vamos a ser (Ortega)."
    ]
   ]
  },
@@ -2483,6 +2528,11 @@ const DECKS = {
     "🌊",
     "Segunda ola",
     "Feminismo de los 60-80: crítica estructural."
+   ],
+   [
+    "🌗",
+    "Ambigüedad",
+    "El ser humano es a la vez sujeto y objeto, libertad y cosa (Para una moral de la ambigüedad)."
    ]
   ]
  },
