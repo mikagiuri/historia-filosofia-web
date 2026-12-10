@@ -384,5 +384,95 @@ const LUGARES = {
    { "lugar": "Abdera", "anio": -430, "fechas": "s. V a. C.", "lon": 24.98, "lat": 40.94, "biografia": ["leucipo", "democrito"],
      "t": "Colonia jonia en la costa de Tracia. Aquí enseña Demócrito (h. 460-370 a. C.): todo está hecho de átomos, partículas indivisibles que se mueven en el vacío. Aprendió la idea de Leucipo, de quien se sabe muy poco; la tradición lo sitúa en Abdera, aunque otros lo hacen de Mileto o de Elea. También era de Abdera el sofista Protágoras." }
   ]
+ },
+ "agustin": {
+  "titulo": "Los lugares de Agustín",
+  "intro": "Agustín fue africano toda su vida: nació y murió en Numidia, en la actual Argelia, y de sus setenta y cinco años solo pasó cinco fuera de África. Estudió y enseñó retórica en Cartago, cruzó el mar para hacer carrera en Roma y en Milán, la ciudad donde entonces vivía el emperador, y allí se convirtió al cristianismo. Volvió a su tierra para llevar una vida retirada y acabó siendo, durante casi cuarenta años, obispo de una ciudad de la costa, Hipona. Su mundo era el Imperio romano de sus últimos tiempos: cristiano desde hacía poco, repartido entre dos emperadores y cada vez más amenazado en sus fronteras.",
+  "nota": "Casi todo lo que se sabe de sus primeros treinta y tres años lo cuenta él mismo en las «Confesiones», que no dan fechas: las de la infancia y la juventud se han calculado después y son aproximadas. La línea une los lugares en el orden del viaje. El número 4 está en Roma, pero vale también para Ostia, su puerto, a unos veinticinco kilómetros; el 5, en Milán, vale también para Casiciaco, una finca de los alrededores que no se sabe con seguridad dónde estaba (se suele situar en Cassago Brianza, al norte de la ciudad).",
+  "notaFronteras": "El mapa enseña quién gobernaba dónde hacia el año 400, cuando Agustín termina las «Confesiones». Al morir el emperador Teodosio, en el 395, el Imperio romano quedó repartido entre sus dos hijos: Honorio en Occidente, con la corte en Milán, y Arcadio en Oriente, con la corte en Constantinopla. En derecho seguía siendo un solo Imperio, pero las dos mitades ya no volvieron a reunirse. Todos los lugares de Agustín caen en la mitad occidental, la de lengua latina. Sus fronteras no eran líneas: en África el Imperio acababa donde empieza el desierto, en una franja de fuertes; los límites del mapa son orientativos.",
+  "marco": [1.6, 32.7, 22.4, 46.9],
+  "fronteras": 400,
+  "detalle": { "marco": [7.2, 35.66, 8.5, 37.12], "en": [0.70, 0.62], "ancho": 0.28 },
+  "ruta": [1, 2, 1, 3, 1, 3, 4, 5, 4, 3, 1, 6],
+  "rotulos": [
+   { "t": "Imperio romano de Occidente", "tipo": "pais", "lon": 5.4, "lat": 44.9, "partir": true },
+   { "t": "Imperio romano de Oriente", "tipo": "pais", "lon": 20.25, "lat": 41.3, "partir": true },
+   { "t": "Italia", "tipo": "interno", "lon": 13.6, "lat": 42.75 },
+   { "t": "Mauritania", "tipo": "interno", "lon": 3.7, "lat": 36.2 },
+   { "t": "Tripolitania", "tipo": "interno", "lon": 12.5, "lat": 33.25 },
+   { "t": "Numidia", "tipo": "interno", "lon": 7.5, "lat": 36.55, "det": true },
+   { "t": "África Proconsular", "tipo": "interno", "lon": 9.6, "lat": 35.5, "partir": true },
+   { "t": "Gétulos", "tipo": "pueblo", "lon": 3.55, "lat": 33.95 },
+   { "t": "Sármatas", "tipo": "pueblo", "lon": 20.6, "lat": 46.35 },
+   { "t": "Mar Mediterráneo", "tipo": "mar", "lon": 6.0, "lat": 39.3, "partir": true },
+   { "t": "Mar Tirreno", "tipo": "mar", "lon": 13.6, "lat": 39.75, "partir": true },
+   { "t": "Mar Adriático", "tipo": "mar", "lon": 15.9, "lat": 42.9, "partir": true },
+   { "t": "Mar Jónico", "tipo": "mar", "lon": 18.75, "lat": 39.15, "partir": true }
+  ],
+  "leyenda": [
+   { "t": "Imperio romano de Occidente (emperador Honorio)", "tono": 1 },
+   { "t": "Imperio romano de Oriente (emperador Arcadio)", "tono": 5 },
+   { "t": "Pueblos de fuera del Imperio", "tono": 0 }
+  ],
+  "paradas": [
+   { "lugar": "Tagaste", "fechas": "354-h. 365, 369-370, h. 374-376 y 388-391", "lon": 7.951, "lat": 36.286, "det": true,
+     "t": "Nace el 13 de noviembre del 354 en esta pequeña ciudad del interior de Numidia, hoy Souk Ahras (Argelia). Su padre, Patricio, es un modesto propietario pagano; su madre, Mónica, cristiana. Vuelve varias veces: un año sin escuela, a los dieciséis, mientras el padre reúne dinero para mandarlo a Cartago (el año del robo de las peras); como profesor de gramática, cuando la muerte de un amigo lo hunde en el dolor; y en el 388, ya bautizado, para vivir tres años en comunidad con sus amigos, dedicado al estudio y la oración, en la casa de la familia." },
+   { "lugar": "Madaura", "fechas": "h. 365-369", "lon": 7.82, "lat": 36.08, "det": true,
+     "t": "A unos treinta kilómetros de su casa, es la ciudad de Apuleyo, el autor de <em>El asno de oro</em>, y tiene buenas escuelas. Aquí estudia gramática y literatura latina: Virgilio, sobre todo, cuya <em>Eneida</em> le hace llorar por la muerte de Dido. El griego, en cambio, se le atraganta, y nunca llegará a leerlo con soltura." },
+   { "lugar": "Cartago", "fechas": "370-h. 374, 376-383 y 388", "lon": 10.323, "lat": 36.853,
+     "t": "La gran ciudad del África romana, junto a la actual Túnez. Llega a los dieciséis años para estudiar retórica. Aquí se une a la mujer con la que vivirá quince años y tiene un hijo, Adeodato; lee el <em>Hortensio</em> de Cicerón, que le despierta el amor a la sabiduría, y se hace maniqueo, seguidor de una religión que explicaba el mal como la lucha entre dos principios, la luz y las tinieblas. Vuelve como profesor de retórica y, harto de la indisciplina de los estudiantes y decepcionado con los maniqueos, embarca hacia Roma a escondidas de su madre." },
+   { "lugar": "Roma y Ostia", "fechas": "383-384 y 387-388", "lon": 12.49, "lat": 41.89,
+     "t": "En Roma enseña retórica un año, hasta que descubre que aquí los estudiantes se van sin pagar. Se acerca al escepticismo de los académicos: quizá no se pueda estar seguro de nada. Vuelve en el 387, de camino a África. En Ostia, el puerto de Roma, mientras esperan barco, tiene con su madre la conversación junto a una ventana que cuenta el libro IX de las <em>Confesiones</em>; Mónica muere allí pocos días después. Pasa casi un año más en Roma, escribiendo." },
+   { "lugar": "Milán y Casiciaco", "fechas": "384-387", "lon": 9.19, "lat": 45.464,
+     "t": "Consigue la cátedra de retórica de Milán, la ciudad donde reside el emperador. Escucha los sermones del obispo Ambrosio, que le enseña a leer la Biblia de otro modo, y descubre a los neoplatónicos, que le hacen pensar en un Dios que no es un cuerpo. En el verano del 386, en un huerto, oye una voz de niño que canta «toma y lee», abre las cartas de san Pablo y se convierte. Deja la enseñanza y se retira con su madre, su hijo y unos amigos a una finca en Casiciaco, donde escribe sus primeros diálogos: <em>Contra los académicos</em>, <em>La vida feliz</em>, los <em>Soliloquios</em>. Ambrosio lo bautiza en Milán la noche de Pascua del 387." },
+   { "lugar": "Hipona", "fechas": "391-430", "lon": 7.75, "lat": 36.883, "det": true,
+     "t": "Ciudad portuaria, hoy Annaba (Argelia). Está de visita cuando los fieles lo eligen sacerdote casi a la fuerza; hacia el 395 es obispo, y lo será hasta su muerte. Predica, hace de juez, discute con maniqueos, donatistas y pelagianos, y escribe sin descanso: las <em>Confesiones</em> (397-400), <em>La Trinidad</em> y <em>La ciudad de Dios</em>, que empieza después de que los godos saqueen Roma en el 410. Muere el 28 de agosto del 430, a los setenta y cinco años, mientras los vándalos sitian la ciudad." }
+  ]
+ },
+ "tomas": {
+  "titulo": "Los lugares de Tomás de Aquino",
+  "intro": "Tomás de Aquino nació en un castillo del sur de Italia, cerca de Aquino, en una familia noble del reino de Sicilia, y murió a unos cincuenta kilómetros de allí. Pero entre una cosa y otra cruzó Europa a pie varias veces: se hizo fraile dominico, una orden nueva de predicadores mendicantes que no se quedaban en un monasterio sino que iban adonde los mandaban. Estudió y enseñó en París, la gran universidad de su tiempo, en Colonia y en las ciudades de Italia donde paraba la corte del papa. Su mundo era el de las universidades recién nacidas, donde se acababa de traducir a Aristóteles y se discutía cómo casarlo con la fe cristiana.",
+  "nota": "Las fechas son las que se suelen dar; las anteriores a 1252 son aproximadas, y no es seguro dónde pasó los años 1259-1261 (aquí, en Nápoles). El número 1 está en Roccasecca, pero vale también para la abadía de Montecasino, a unos quince kilómetros. La línea une los lugares en el orden de los viajes, que hacía a pie, como mandaba su orden; no se dibujan las estancias cortas en Anagni y Viterbo, con la corte del papa, ni la casa de Bolonia.",
+  "notaFronteras": "El mapa enseña quién mandaba dónde hacia 1260. En el siglo XIII no había Estados con fronteras trazadas: había reinos hechos de señoríos, y un mismo territorio podía ser de un rey y deberle obediencia a otro. El Sacro Imperio llevaba diez años sin emperador, y en el norte de Italia mandaban las ciudades. El papa era además señor de los Estados de la Iglesia, en el centro de Italia, aunque su corte casi nunca estaba en Roma. El sur, con Nápoles, era el reino de Sicilia: el de Federico II, luego de su hijo Manfredo y, desde 1266, de Carlos de Anjou, hermano del rey de Francia. Lo que queda sin color (Castilla, Aragón, Hungría, Venecia…) no cuenta en la vida de Tomás. Los límites son orientativos.",
+  "marco": [-5.2, 36.5, 16.6, 52.3],
+  "fronteras": 1260,
+  "detalle": { "marco": [11.75, 40.4, 14.7, 43.0], "en": [0.015, 0.485], "ancho": 0.365 },
+  "ruta": [1, 2, 1, 3, 4, 3, 2, 5, 6, 3, 2, 7],
+  "rotulos": [
+   { "t": "Reino de Francia", "tipo": "pais", "lon": 2.4, "lat": 46.7, "partir": true },
+   { "t": "Sacro Imperio", "tipo": "pais", "lon": 10.4, "lat": 49.4, "partir": true },
+   { "t": "Reino de Sicilia", "tipo": "pais", "lon": 14.2, "lat": 38.75, "partir": true },
+   { "t": "Reino de Inglaterra", "tipo": "menor", "lon": -2.2, "lat": 51.55, "partir": true },
+   { "t": "Aquitania", "tipo": "menor", "lon": 0.25, "lat": 45.0 },
+   { "t": "Estados de la Iglesia", "tipo": "pais", "lon": 12.75, "lat": 42.35, "det": true, "partir": true },
+   { "t": "Reino de Sicilia", "tipo": "pais", "lon": 14.0, "lat": 42.2, "det": true, "partir": true },
+   { "t": "Mar Tirreno", "tipo": "mar", "lon": 12.4, "lat": 40.95, "det": true },
+   { "t": "Mar Mediterráneo", "tipo": "mar", "lon": 6.3, "lat": 40.3, "partir": true },
+   { "t": "Mar Adriático", "tipo": "mar", "lon": 15.2, "lat": 43.35, "partir": true }
+  ],
+  "leyenda": [
+   { "t": "Sacro Imperio Romano Germánico (sin emperador de 1250 a 1273)", "tono": 1 },
+   { "t": "Reino de Francia (Luis IX)", "tono": 4 },
+   { "t": "Estados de la Iglesia", "tono": 5 },
+   { "t": "Reino de Sicilia", "tono": 9 },
+   { "t": "Rey de Inglaterra: Inglaterra y el ducado de Aquitania", "tono": 3 },
+   { "t": "Otros reinos y ciudades", "tono": 0 }
+  ],
+  "paradas": [
+   { "lugar": "Roccasecca y Montecasino", "fechas": "h. 1225-1239 y 1244-1245", "lon": 13.667, "lat": 41.552, "det": true,
+     "t": "Nace hacia 1225 en el castillo de Roccasecca, hijo menor de Landolfo de Aquino, un noble al servicio del emperador Federico II. A los cinco años lo dejan en la cercana abadía benedictina de Montecasino, donde la familia espera verlo abad algún día. Vuelve al castillo a la fuerza en 1244: cuando se hace dominico, sus hermanos lo secuestran en el camino y lo tienen encerrado cerca de un año para que cambie de idea. No cambia, y lo dejan marchar." },
+   { "lugar": "Nápoles", "fechas": "1239-1244, h. 1259-1261 y 1272-1274", "lon": 14.268, "lat": 40.852, "det": true,
+     "t": "Estudia artes en la universidad que Federico II había fundado en 1224, la primera creada por un rey y no por la Iglesia. Aquí lee por primera vez a Aristóteles y conoce a los dominicos, en cuya orden entra en 1244, contra la voluntad de su familia. Vuelve al final de su vida para organizar un centro de estudios y seguir con la <em>Suma teológica</em>. El 6 de diciembre de 1273, después de una misa, deja de escribir: «Todo lo que he escrito me parece paja». La <em>Suma</em> queda sin terminar." },
+   { "lugar": "París", "fechas": "1245-1248, 1252-1259 y 1268-1272", "lon": 2.352, "lat": 48.857,
+     "t": "La universidad más importante de la cristiandad. Llega como estudiante y tiene de maestro a Alberto Magno. Vuelve como profesor: comenta las <em>Sentencias</em> de Pedro Lombardo, escribe <em>El ente y la esencia</em> y en 1256 es maestro de teología. En su tercera estancia discute en dos frentes: con los averroístas, que leen a Aristóteles sin preocuparse de la fe, y con los teólogos que desconfían de Aristóteles. Aquí escribe buena parte de la <em>Suma teológica</em> y sus comentarios a Aristóteles." },
+   { "lugar": "Colonia", "fechas": "1248-1252", "lon": 6.958, "lat": 50.938,
+     "t": "Sigue a Alberto Magno, que va a fundar aquí el centro de estudios de los dominicos alemanes. Es su ayudante durante cuatro años y aquí se ordena sacerdote. Era grande y callado, y sus compañeros lo llamaban «el buey mudo»; según la tradición, Alberto contestó que los mugidos de aquel buey se oirían en el mundo entero." },
+   { "lugar": "Orvieto", "fechas": "1261-1265", "lon": 12.11, "lat": 42.718, "det": true,
+     "t": "Es profesor del convento dominico de esta ciudad, donde reside entonces la corte del papa Urbano IV. Termina la <em>Suma contra los gentiles</em>, pensada para explicar la fe con razones a quienes no la comparten, y reúne por encargo del papa la <em>Catena aurea</em>, un comentario a los evangelios hecho con textos de los Padres de la Iglesia." },
+   { "lugar": "Roma", "fechas": "1265-1268", "lon": 12.48, "lat": 41.885, "det": true,
+     "t": "La orden le encarga abrir un centro de estudios en el convento de Santa Sabina, en el Aventino. Descontento con los manuales que hay para los principiantes, empieza en 1266 su propia obra de conjunto: la <em>Suma teológica</em>, donde están las cinco vías para demostrar la existencia de Dios." },
+   { "lugar": "Fossanova", "fechas": "1274", "lon": 13.196, "lat": 41.438, "det": true,
+     "t": "El papa lo llama al concilio de Lyon. Sale de Nápoles en pleno invierno, ya enfermo, y a los pocos días no puede seguir. Lo llevan a la abadía cisterciense de Fossanova, donde muere el 7 de marzo de 1274, con unos cuarenta y nueve años. Tres años después, el obispo de París condena 219 tesis, algunas de las cuales eran suyas; en 1323 la Iglesia lo declara santo." }
+  ]
  }
 };
