@@ -433,7 +433,7 @@ const DECKS = {
    [
     "💡",
     "«La razón y la fe, ambas, conducen a la verdad; no puede haber oposición entre lo verdadero revelado y lo verdadero demostrado.»",
-    "Averroes — La doble verdad (Tahafut al-Tahafut I)"
+    "Averroes — La verdad no contradice a la verdad (Tahafut al-Tahafut I)"
    ],
    [
     "💡",
@@ -11454,7 +11454,7 @@ const QUIZZES = {
     "o": [
      "Con la síntesis de fe y razón de Tomás de Aquino.",
      "Con el «cree para entender» de Agustín.",
-     "Con la doble verdad de Averroes.",
+     "Con la «doble verdad» atribuida a Averroes.",
      "Con el «creo porque es absurdo» de Tertuliano."
     ],
     "a": 3,
@@ -11598,10 +11598,10 @@ const QUIZZES = {
      "El «cree para entender» de Agustín.",
      "La colaboración tomista entre fe y razón.",
      "El «creo porque es absurdo» de Tertuliano.",
-     "La doble verdad de Averroes."
+     "La «doble verdad» atribuida a Averroes."
     ],
     "a": 3,
-    "fb": "La doble verdad de Averroes admite una verdad para la fe y otra para la razón, aunque no coincidan."
+    "fb": "La «doble verdad» atribuida a Averroes por sus seguidores latinos admite una verdad para la fe y otra para la razón, aunque no coincidan."
    },
    {
     "q": "¿Por qué la creación cristiana supone un Dios personal y no un principio impersonal?",
@@ -11703,7 +11703,7 @@ const QUIZZES = {
     "fb": "Es la tesis de Plotino; Agustín la corrige al afirmar que la materia, creada por Dios, es buena."
    },
    {
-    "q": "¿Qué distingue la postura de Tomás de Aquino de la doble verdad de Averroes?",
+    "q": "¿Qué distingue la postura de Tomás de Aquino de la «doble verdad» atribuida a Averroes?",
     "o": [
      "Para Tomás no hay dos verdades: fe y razón colaboran.",
      "Tomás admite dos verdades opuestas, una por ámbito.",
@@ -11711,12 +11711,12 @@ const QUIZZES = {
      "Tomás sostiene que la razón no alcanza nada de Dios."
     ],
     "a": 0,
-    "fb": "Averroes admite una verdad para la fe y otra para la razón; Tomás sostiene que ambas colaboran y la razón prepara y defiende la fe."
+    "fb": "La «doble verdad» atribuida a Averroes admite una verdad para la fe y otra para la razón; Tomás sostiene que ambas colaboran y la razón prepara y defiende la fe."
    },
    {
     "q": "Una catequista explica que primero hay que aceptar la fe y que después la razón ayuda a comprender lo que se cree. ¿Qué postura sigue?",
     "o": [
-     "La doble verdad de Averroes.",
+     "La «doble verdad» atribuida a Averroes.",
      "La separación de Ockham.",
      "El «creo porque es absurdo» de Tertuliano.",
      "El «cree para entender» de Agustín."
