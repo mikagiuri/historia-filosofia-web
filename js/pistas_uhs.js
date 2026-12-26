@@ -2004,7 +2004,7 @@ const PISTAS = [
     "pregunta": "¿Qué diferencia hay entre impresiones e ideas, y qué criterio saca Hume de ella?",
     "repaso": [
      "¿He definido las impresiones (percepciones vivas: sentir, ver, desear) y las ideas (sus copias más débiles: recordar, imaginar)?",
-     "¿He dicho que toda idea viene de una impresión anterior?",
+     "¿He dicho que toda idea simple viene de una impresión anterior?",
      "¿He explicado el criterio: si una palabra no remite a ninguna impresión, no tiene contenido (y lo ha aplicado a la sustancia o al yo)?"
     ],
     "intro": [
@@ -2013,14 +2013,14 @@ const PISTAS = [
     "pistas": [
      "Para aterrizar: Hume es <strong>empirista</strong>, frente a Descartes. Todo lo que hay en la mente llega por la experiencia; no hay ideas innatas.",
      "A todo lo que hay en la mente lo llama <strong>percepciones</strong>, y las divide en dos: <strong>impresiones</strong> (lo que sentimos, vemos o deseamos, vivas e intensas) e <strong>ideas</strong> (sus copias más débiles, al recordar o imaginar).",
-     "La clave: <strong>toda idea es copia de una impresión</strong>. Aunque imaginemos una montaña de oro, la componemos con impresiones de montañas y de oro.",
+     "La clave: <strong>toda idea simple es copia de una impresión</strong>. Aunque imaginemos una montaña de oro, la componemos con impresiones de montañas y de oro.",
      "De ahí un <strong>criterio</strong>: ante una palabra filosófica, pregunta «¿de qué impresión procede?». Si no hay ninguna, la palabra no tiene contenido. Así ataca ideas como la <strong>sustancia</strong> o el <strong>yo</strong>, que no es más que un haz de percepciones."
     ],
     "comprobacion": {
      "pregunta": "Según Hume, ¿de dónde vienen todas nuestras ideas?",
      "opciones": [
       [
-       "De impresiones anteriores: toda idea es una copia más débil de una impresión.",
+       "De impresiones anteriores: toda idea simple es una copia más débil de una impresión.",
        true
       ],
       [

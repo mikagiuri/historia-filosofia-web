@@ -98,7 +98,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Frans Hals (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Frans Hals (dominio público)"
  },
  "hf-nietzsche": {
   "subject": "hf",
@@ -198,7 +198,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: dominio público"
+  "foot": "AULA DE FILOSOFÍA · Retrato: dominio público"
  },
  "hf-platon": {
   "subject": "hf",
@@ -280,7 +280,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Rafael, «La escuela de Atenas» (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Rafael, «La escuela de Atenas» (dominio público)"
  },
  "hf-aristoteles": {
   "subject": "hf",
@@ -380,7 +380,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Rafael, «La escuela de Atenas» (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Rafael, «La escuela de Atenas» (dominio público)"
  },
  "hf-kant": {
   "subject": "hf",
@@ -483,7 +483,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: dominio público"
+  "foot": "AULA DE FILOSOFÍA · Retrato: dominio público"
  },
  "hf-marx": {
   "subject": "hf",
@@ -583,7 +583,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: dominio público"
+  "foot": "AULA DE FILOSOFÍA · Retrato: dominio público"
  },
  "hf-hume": {
   "subject": "hf",
@@ -686,7 +686,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Allan Ramsay (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Allan Ramsay (dominio público)"
  },
  "hf-locke": {
   "subject": "hf",
@@ -789,7 +789,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Godfrey Kneller (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Godfrey Kneller (dominio público)"
  },
  "hf-hobbes": {
   "subject": "hf",
@@ -876,7 +876,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: J. M. Wright (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: J. M. Wright (dominio público)"
  },
  "hf-rousseau": {
   "subject": "hf",
@@ -979,7 +979,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: M. Q. de La Tour (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: M. Q. de La Tour (dominio público)"
  },
  "hf-hegel": {
   "subject": "hf",
@@ -1066,7 +1066,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: J. Schlesinger, 1831 (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: J. Schlesinger, 1831 (dominio público)"
  },
  "hf-maquiavelo": {
   "subject": "hf",
@@ -1169,7 +1169,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Santi di Tito (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Santi di Tito (dominio público)"
  },
  "hf-spinoza": {
   "subject": "hf",
@@ -1272,7 +1272,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: dominio público"
+  "foot": "AULA DE FILOSOFÍA · Retrato: dominio público"
  },
  "hf-agustin": {
   "subject": "hf",
@@ -1375,7 +1375,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Philippe de Champaigne (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Philippe de Champaigne (dominio público)"
  },
  "hf-tomas": {
   "subject": "hf",
@@ -1478,7 +1478,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Carlo Crivelli (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Carlo Crivelli (dominio público)"
  },
  "hf-presocraticos": {
   "subject": "hf",
@@ -1581,7 +1581,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Demócrito, grabado (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Demócrito, grabado (dominio público)"
  },
  "hf-socrates": {
   "subject": "hf",
@@ -1684,7 +1684,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: Sócrates, grabado (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: Sócrates, grabado (dominio público)"
  },
  "hf-helenismo": {
   "subject": "hf",
@@ -1787,7 +1787,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: busto de Epicuro (dominio público)"
+  "foot": "AULA DE FILOSOFÍA · Retrato: busto de Epicuro (dominio público)"
  },
  "hf-freud": {
   "subject": "hf",
@@ -1889,7 +1889,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Historia de la Filosofía"
+  "foot": "AULA DE FILOSOFÍA · Historia de la Filosofía"
  },
  "hf-arendt": {
   "subject": "hf",
@@ -1991,7 +1991,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Historia de la Filosofía"
+  "foot": "AULA DE FILOSOFÍA · Historia de la Filosofía"
  },
  "hf-sartre": {
   "subject": "hf",
@@ -2093,7 +2093,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Historia de la Filosofía"
+  "foot": "AULA DE FILOSOFÍA · Historia de la Filosofía"
  },
  "hf-beauvoir": {
   "subject": "hf",
@@ -2195,7 +2195,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Historia de la Filosofía"
+  "foot": "AULA DE FILOSOFÍA · Historia de la Filosofía"
  },
  "hf-posmodernidad": {
   "subject": "hf",
@@ -2297,7 +2297,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Historia de la Filosofía"
+  "foot": "AULA DE FILOSOFÍA · Historia de la Filosofía"
  },
  "hf-schopenhauer": {
   "subject": "hf",
@@ -2400,6 +2400,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Retrato: dominio público"
+  "foot": "AULA DE FILOSOFÍA · Retrato: dominio público"
  }
 };

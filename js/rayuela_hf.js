@@ -840,7 +840,7 @@ const RAYUELA_HF = {
   "60": {
    "tipo": "vida", "red": 3, "linea": "l-conocimiento", "xy": [24.2, 12.2],
    "titulo": "El paseo de Kant",
-   "texto": "Königsberg, hacia 1780. Kant nunca sale de su ciudad. Se levanta a las cinco, da clase, escribe y, cada tarde, sale a pasear a la misma hora por la misma avenida; los vecinos, dicen, ponían el reloj en hora al verlo pasar. Solo una vez faltó al paseo: se quedó en casa leyendo el Emilio de Rousseau.",
+   "texto": "Königsberg, hacia 1780. Kant casi nunca sale de su ciudad. Se levanta a las cinco, da clase, escribe y, cada tarde, sale a pasear a la misma hora por la misma avenida; los vecinos, dicen, ponían el reloj en hora al verlo pasar. Solo una vez faltó al paseo: se quedó en casa leyendo el Emilio de Rousseau.",
    "pregunta": "¿Qué te parece una vida tan regular?",
    "opciones": [
     { "t": "Coherente: ser libre es darse a uno mismo la ley y cumplirla.", "to": "18", "marca": "m-autonomia" },

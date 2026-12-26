@@ -94,7 +94,7 @@ const MAPS = {
   "subject": "hf",
   "tema": "Historia de la Filosofía · Política antigua",
   "title": "El debate político clásico",
-  "md": "# Política clásica\n## Platón — la ciudad justa (utopía)\n- La *polis* refleja las **tres partes del alma**\n- **Tres clases** — productores, guardianes y gobernantes\n- **Rey filósofo**: gobierna quien conoce el **Bien**\n- **Crítica de la democracia** — el saber no se vota\n## Aristóteles — política realista\n- El ser humano es **animal político** (*zoon politikón*)\n- La *polis* es **natural**, anterior al individuo\n- **Formas puras** — monarquía, aristocracia, república (*politeia*)\n- **Formas corruptas** — tiranía, oligarquía, demagogia\n- La **república** (clase media) es la más estable\n## Contraste\n- Platón — Estado **ideal** regido por el saber\n- Aristóteles — el mejor gobierno **posible**, empírico y moderado"
+  "md": "# Política clásica\n## Platón — la ciudad justa (utopía)\n- La *polis* refleja las **tres partes del alma**\n- **Tres clases** — productores, guardianes y gobernantes\n- **Rey filósofo**: gobierna quien conoce el **Bien**\n- **Crítica de la democracia** — el saber no se vota\n## Aristóteles — política realista\n- El ser humano es **animal político** (*zoon politikón*)\n- La *polis* es **natural**, anterior al individuo\n- **Formas puras** — monarquía, aristocracia, república (*politeia*)\n- **Formas corruptas** — tiranía, oligarquía, democracia (o demagogia)\n- La **república** (clase media) es la más estable\n## Contraste\n- Platón — Estado **ideal** regido por el saber\n- Aristóteles — el mejor gobierno **posible**, empírico y moderado"
  },
  "map-renacimiento": {
   "subject": "hf",

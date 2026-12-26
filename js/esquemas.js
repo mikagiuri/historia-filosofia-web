@@ -103,7 +103,7 @@ const ESQUEMAS = {
   "block": "B",
   "tema": "Agustín de Hipona",
   "title": "San Agustín: el ser humano entre dos amores",
-  "mermaid": "flowchart TD\n  n0[\"SAN AGUSTÍN: EL SER HUMANO ENTRE DOS AMORES\"]:::axis\n  n1[\"Cuerpo\"]\n  n2[\"Amor desordenado\"]\n  n3[\"Libre albedrío\"]:::key\n  n4[\"Pecado y mal\"]\n  n5[\"Gracia\"]\n  n6[\"Interioridad\"]:::key\n  n7[\"Si me engaño, existo\"]\n  n8[\"Iluminación\"]\n  n9[\"Felicidad verdadera\"]\n  n10[\"Las dos ciudades\"]:::key\n  n11[\"Ciudad terrena\"]\n  n12[\"Ciudad de Dios\"]\n  n13[\"Providencia\"]\n  n14[\"Dios creador\"]\n  n15[\"Ideas ejemplares\"]\n  n16[\"Tiempo\"]\n  n0 -->|tiene un| n1\n  n1 -->|puede arrastrar al| n2\n  n0 -->|elige con su| n3\n  n3 -->|al apartarse de Dios| n4\n  n3 -->|herido, necesita la| n5\n  n0 -->|busca en la| n6\n  n6 -->|primera certeza| n7\n  n6 -->|conoce por| n8\n  n6 -->|encuentra la| n9\n  n0 -->|vive en la historia| n10\n  n10 -->|amor de sí| n11\n  n10 -->|amor de Dios| n12\n  n10 -->|mezcladas, guiadas por la| n13\n  n0 -->|todo procede de| n14\n  n14 -->|según las| n15\n  n14 -->|crea con el mundo el| n16",
+  "mermaid": "flowchart TD\n  n0[\"SAN AGUSTÍN: EL SER HUMANO ENTRE DOS AMORES\"]:::axis\n  n1[\"Cuerpo\"]\n  n2[\"Amor desordenado\"]\n  n3[\"Libre albedrío\"]:::key\n  n4[\"Pecado y mal\"]\n  n5[\"Gracia\"]\n  n6[\"Interioridad\"]:::key\n  n7[\"Si me engaño, existo\"]\n  n8[\"Iluminación\"]\n  n9[\"Felicidad verdadera\"]\n  n10[\"Las dos ciudades\"]:::key\n  n11[\"Ciudad terrena\"]\n  n12[\"Ciudad de Dios\"]\n  n13[\"Providencia\"]\n  n14[\"Dios creador\"]\n  n15[\"Ideas ejemplares\"]\n  n16[\"Tiempo\"]\n  n0 -->|tiene un| n1\n  n1 -->|puede arrastrar al| n2\n  n0 -->|elige con su| n3\n  n3 -->|al apartarse de Dios| n4\n  n3 -->|herido, necesita la| n5\n  n0 -->|busca en la| n6\n  n6 -->|primera certeza| n7\n  n6 -->|conoce por| n8\n  n6 -->|encuentra la| n9\n  n0 -->|vive en la historia| n10\n  n10 -->|amor de sí| n11\n  n10 -->|amor de Dios| n12\n  n10 -->|mezcladas, guiadas por la| n13\n  n0 -->|todo procede de| n14\n  n14 -->|según las| n15\n  n14 -->|crea con el mundo el| n16\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "¿Por qué el ser humano, que busca la felicidad, la busca tantas veces donde no está?",
    "raiz": "SAN AGUSTÍN: EL SER HUMANO ENTRE DOS AMORES",
@@ -310,7 +310,7 @@ const ESQUEMAS = {
      "c": [
       {
        "rel": "porque",
-       "t": "La razón no mueve a actuar",
+       "t": "La razón sola no mueve a actuar",
        "d": "«La razón es, y solo debe ser, esclava de las pasiones.»"
       }
      ]
@@ -2834,7 +2834,7 @@ const ESQUEMAS = {
   "block": "A",
   "tema": "Política clásica",
   "title": "El debate político",
-  "mermaid": "flowchart TD\n  center[\"EL DEBATE POLÍTICO CLÁSICO\"]:::axis\n  pla[\"PLATÓN:<br>la ciudad ideal (utopía)\"]:::key\n  ari[\"ARISTÓTELES:<br>política realista\"]:::key\n  center --> pla\n  center --> ari\n  ari -->|\"más pragmático que\"| pla\n  pla --> p1[\"tres clases sociales\"]\n  pla --> p2[\"gobierno de reyes filósofos\"]\n  pla --> p3[\"crítica de la democracia\"]\n  ari --> a0[\"el ser humano es zoon politikon<br>(animal político)\"]\n  ari --> rectos[\"Gobiernos rectos:<br>monarquía · aristocracia · república\"]\n  ari --> desv[\"Gobiernos desviados:<br>tiranía · oligarquía · demagogia\"]\n  rectos -->|\"se corrompen en\"| desv\n  ari -->|\"la mejor forma\"| a4[\"la república\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  center[\"EL DEBATE POLÍTICO CLÁSICO\"]:::axis\n  pla[\"PLATÓN:<br>la ciudad ideal (utopía)\"]:::key\n  ari[\"ARISTÓTELES:<br>política realista\"]:::key\n  center --> pla\n  center --> ari\n  ari -->|\"más pragmático que\"| pla\n  pla --> p1[\"tres clases sociales\"]\n  pla --> p2[\"gobierno de reyes filósofos\"]\n  pla --> p3[\"crítica de la democracia\"]\n  ari --> a0[\"el ser humano es zoon politikon<br>(animal político)\"]\n  ari --> rectos[\"Gobiernos rectos:<br>monarquía · aristocracia · república\"]\n  ari --> desv[\"Gobiernos desviados:<br>tiranía · oligarquía · democracia (o demagogia)\"]\n  rectos -->|\"se corrompen en\"| desv\n  ari -->|\"la mejor forma\"| a4[\"la república\"]\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "¿Cuál es el mejor orden político y quién debe gobernar?",
    "raiz": "LA POLÍTICA CLÁSICA",
@@ -2898,7 +2898,7 @@ const ESQUEMAS = {
         },
         {
          "rel": "buscan el interés propio",
-         "t": "Tiranía, oligarquía, demagogia"
+         "t": "Tiranía, oligarquía, democracia (o demagogia)"
         }
        ]
       },
@@ -2917,7 +2917,7 @@ const ESQUEMAS = {
      "a": "El rey filósofo"
     },
     {
-     "de": "Tiranía, oligarquía, demagogia",
+     "de": "Tiranía, oligarquía, democracia (o demagogia)",
      "rel": "también son corrupciones, como el",
      "a": "Ciclo de degeneración"
     }
@@ -3135,7 +3135,7 @@ const ESQUEMAS = {
     {
      "rel": "oposición",
      "t": "Tertuliano",
-     "d": "«Creo porque es absurdo»: la fe no necesita de la razón."
+     "d": "«Creo porque es absurdo» (frase que se le atribuye): la fe no necesita de la razón."
     },
     {
      "rel": "la fe guía",
@@ -3156,9 +3156,9 @@ const ESQUEMAS = {
      ]
     },
     {
-     "rel": "dos verdades",
+     "rel": "¿dos verdades?",
      "t": "Averroes",
-     "d": "Doble verdad: una para la fe y otra para la razón."
+     "d": "Se le atribuye la «doble verdad» (una para la fe y otra para la razón), pero defendía que la verdad es una."
     },
     {
      "rel": "colaboración",
@@ -3346,7 +3346,7 @@ const ESQUEMAS = {
       {
        "rel": "según Hume",
        "t": "La experiencia: las impresiones",
-       "d": "No hay ideas innatas; toda idea copia una impresión."
+       "d": "No hay ideas innatas; toda idea simple copia una impresión."
       }
      ]
     },

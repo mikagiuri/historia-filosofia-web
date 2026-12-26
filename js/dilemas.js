@@ -223,7 +223,7 @@ const DILEMAS = [
    {
     "quien": "Tertuliano",
     "elige": "A",
-    "porque": "«Creo porque es absurdo»: la fe vale más cuanto menos la apoya la razón; ¿qué tiene que ver Atenas con Jerusalén?"
+    "porque": "«Creo porque es absurdo» (frase que se le atribuye): la fe vale más cuanto menos la apoya la razón; ¿qué tiene que ver Atenas con Jerusalén?"
    },
    {
     "quien": "Agustín de Hipona",
@@ -265,7 +265,7 @@ const DILEMAS = [
   "emoji": "📜",
   "etiqueta": "Verdad y autoridad",
   "titulo": "La verdad doble",
-  "situacion": "Eres profesor en la universidad de París en 1270. Enseñas a Aristóteles, que demuestra con buenos argumentos que el mundo es eterno. Tu fe enseña que fue creado. Un colega propone la salida de Averroes: como filósofo enseñas lo que la razón demuestra, como creyente crees lo que la fe revela, y las dos verdades no se mezclan. El obispo está a punto de prohibir esa salida.",
+  "situacion": "Eres profesor en la universidad de París en 1270. Enseñas a Aristóteles, que demuestra con buenos argumentos que el mundo es eterno. Tu fe enseña que fue creado. Un colega propone la salida que se atribuye a Averroes: como filósofo enseñas lo que la razón demuestra, como creyente crees lo que la fe revela, y las dos verdades no se mezclan. El obispo está a punto de prohibir esa salida.",
   "a": "Aceptar la doble verdad: la razón tiene su ámbito y la fe el suyo; obligar a una a someterse a la otra es destruir las dos.",
   "b": "Rechazarla: la verdad es una sola; si la razón y la fe se contradicen, una de las dos se equivoca, y hay que buscar dónde.",
   "pregunta": "¿Puede haber dos verdades incompatibles y ambas válidas? ¿Es honesto creer una cosa como científico y otra como persona?",

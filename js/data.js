@@ -1368,7 +1368,7 @@ const DECKS = {
    [
     "🧠",
     "Moral provisional",
-    "Reglas de Descartes mientras duda: seguir las leyes y costumbres, ser firme y cambiar los propios deseos antes que el mundo."
+    "Reglas de Descartes mientras duda: seguir las leyes y costumbres, ser firme, cambiar los propios deseos antes que el mundo y dedicar la vida a cultivar la razón."
    ],
    [
     "🧠",
@@ -1787,7 +1787,7 @@ const DECKS = {
    [
     "🎭",
     "Demagogia",
-    "Degeneración de la democracia: halagar al pueblo para el propio poder."
+    "Halagar al pueblo para el propio poder. Así suelen llamar los manuales a la degeneración de la república, que Aristóteles llama «democracia»."
    ],
    [
     "🗳️",
@@ -6239,18 +6239,18 @@ const QUIZZES = {
      "Solo monarquía y democracia."
     ],
     "a": 0,
-    "fb": "Las formas rectas que buscan el bien común son la monarquía (uno), la aristocracia (unos pocos) y la politeia o república (muchos); sus degeneraciones son tiranía, oligarquía y demagogia."
+    "fb": "Las formas rectas que buscan el bien común son la monarquía (uno), la aristocracia (unos pocos) y la politeia o república (muchos); sus degeneraciones son tiranía, oligarquía y democracia (o demagogia)."
    },
    {
-    "q": "¿Cuál es la degeneración de la democracia según Aristóteles?",
+    "q": "¿Cuál es la forma desviada de la república (politeia) según Aristóteles?",
     "o": [
-     "La politeia.",
-     "La demagogia, que halaga al pueblo para el interés propio.",
+     "La timocracia.",
+     "La democracia, que los manuales suelen llamar demagogia.",
      "La aristocracia.",
      "La monarquía."
     ],
     "a": 1,
-    "fb": "La demagogia es la forma corrupta del gobierno de muchos: halaga al pueblo para servirse del poder en beneficio propio, en vez de buscar el bien común."
+    "fb": "Para Aristóteles, la república (politeia) es el gobierno de muchos que busca el bien común; su forma desviada, que busca solo el interés de los pobres, es la democracia."
    },
    {
     "q": "¿Qué papel atribuye Aristóteles a la clase media para la estabilidad política?",
@@ -11458,7 +11458,7 @@ const QUIZZES = {
      "Con el «creo porque es absurdo» de Tertuliano."
     ],
     "a": 3,
-    "fb": "Tertuliano sostiene que la fe no necesita de la razón: «creo porque es absurdo»."
+    "fb": "Tertuliano sostiene que la fe no necesita de la razón: «creo porque es absurdo», frase que se le atribuye."
    },
    {
     "q": "¿A quién corresponde la frase «creo porque es absurdo»?",
@@ -11469,7 +11469,7 @@ const QUIZZES = {
      "A Averroes."
     ],
     "a": 0,
-    "fb": "Es la fórmula de Tertuliano, que expresa que la fe no necesita de la razón."
+    "fb": "La frase se le atribuye a Tertuliano, aunque no la escribió así; expresa que la fe no necesita de la razón."
    },
    {
     "q": "¿Qué significa que las cinco vías de Tomás de Aquino sean pruebas a posteriori?",
@@ -12341,7 +12341,7 @@ const QUIZZES = {
      "Que es verdadera si no es contradictoria"
     ],
     "a": 1,
-    "fb": "Para Hume toda idea debe proceder de una impresión; una idea sin impresión previa es una idea vacía."
+    "fb": "Para Hume toda idea simple debe proceder de una impresión; una idea sin impresión previa es una idea vacía."
    },
    {
     "q": "Ana afirma que «un triángulo tiene tres ángulos» sería verdad aunque no existiera ningún triángulo en el mundo. En términos de Hume, esa afirmación es…",
@@ -12418,7 +12418,7 @@ const QUIZZES = {
      "A Anselmo, al formular su prueba ontológica de Dios"
     ],
     "a": 2,
-    "fb": "La frase es de Hume, en el Tratado de la naturaleza humana: la razón no mueve a actuar, sirve a las pasiones."
+    "fb": "La frase es de Hume, en el Tratado de la naturaleza humana: la razón por sí sola no mueve a actuar, sirve a las pasiones."
    },
    {
     "q": "¿A quién corresponde la fórmula «Deus sive Natura» («Dios, o sea, la Naturaleza»)?",
@@ -18780,7 +18780,7 @@ const QUIZZES = {
      "Monarquía y tiranía; aristocracia y demagogia; república y oligarquía"
     ],
     "a": 0,
-    "fb": "Cada forma justa degenera en su contrapartida: la monarquía en tiranía, la aristocracia en oligarquía y la república en demagogia."
+    "fb": "Cada forma justa degenera en su contrapartida: la monarquía en tiranía, la aristocracia en oligarquía y la república en demagogia, que Aristóteles llama «democracia»."
    },
    {
     "q": "¿En qué orden presenta Aristóteles los niveles de la comunidad, de lo más simple a lo más perfecto?",
@@ -18802,7 +18802,7 @@ const QUIZZES = {
      "Ambos lo omiten por completo en sus clasificaciones de los regímenes."
     ],
     "a": 1,
-    "fb": "Para Platón la democracia es una etapa del ciclo de degeneración que acaba en desorden; Aristóteles reserva la forma justa para la república y llama demagogia a su corrupción."
+    "fb": "Para Platón la democracia es una etapa del ciclo de degeneración que acaba en desorden; Aristóteles reserva la forma justa para la república y llama «democracia» (en los manuales, demagogia) a su corrupción."
    },
    {
     "q": "Para Aristóteles, ¿quién es capaz de vivir al margen de la ciudad?",
@@ -18871,7 +18871,7 @@ const QUIZZES = {
     "fb": "Al cruzar quién gobierna (uno, pocos, muchos) con para quién (bien común o interés propio), Aristóteles obtiene seis formas: tres justas y tres degeneradas."
    },
    {
-    "q": "¿Qué tienen en común la tiranía, la oligarquía y la demagogia en la clasificación de Aristóteles?",
+    "q": "¿Qué tienen en común la tiranía, la oligarquía y la democracia (o demagogia) en la clasificación de Aristóteles?",
     "o": [
      "Que todas buscan el interés propio y no el bien común.",
      "Que todas las ejerce una sola persona.",
@@ -19783,7 +19783,7 @@ const QUIZZES = {
      "Deben dejarse a su curso espontáneo sin freno"
     ],
     "a": 2,
-    "fb": "Las pasiones no son buenas ni malas en sí mismas; para Descartes su peligro se evita poniéndolas bajo la guía de la razón."
+    "fb": "Para Descartes todas las pasiones son buenas por naturaleza; su mal uso y su exceso se evitan poniéndolas bajo la guía de la razón."
    },
    {
     "q": "¿Qué son, para Leibniz, las mónadas?",

@@ -526,7 +526,7 @@ const RESUMENES = [
                 "t": "Monarquía, aristocracia, república"
               },
               {
-                "t": "Tiranía, oligarquía, demagogia"
+                "t": "Tiranía, oligarquía, democracia (o demagogia)"
               }
             ]
           },
@@ -679,7 +679,7 @@ const RESUMENES = [
       {
         "heading": "Tertuliano",
         "items": [],
-        "d": "«Creo porque es absurdo»: la fe no necesita de la razón."
+        "d": "«Creo porque es absurdo» (frase que se le atribuye): la fe no necesita de la razón."
       },
       {
         "heading": "Agustín",
@@ -698,7 +698,7 @@ const RESUMENES = [
       {
         "heading": "Averroes",
         "items": [],
-        "d": "Doble verdad: una para la fe y otra para la razón."
+        "d": "Se le atribuye la «doble verdad» (una para la fe y otra para la razón), pero defendía que la verdad es una."
       },
       {
         "heading": "Tomás de Aquino",
@@ -822,7 +822,7 @@ const RESUMENES = [
           },
           {
             "t": "La experiencia: las impresiones",
-            "d": "No hay ideas innatas; toda idea copia una impresión."
+            "d": "No hay ideas innatas; toda idea simple copia una impresión."
           }
         ]
       },

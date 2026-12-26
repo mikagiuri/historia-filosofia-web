@@ -3742,7 +3742,7 @@ const DICCIONARIO = [
   "bloque": "A",
   "unidad": "A9",
   "tema": "La política clásica",
-  "def": "Gobierno oligárquico impuesto en Atenas, con apoyo de Esparta, tras la derrota en la guerra del Peloponeso (404-403 a. C.). Entre ellos estaban Critias y Cármides, parientes de Platón.",
+  "def": "Gobierno oligárquico impuesto en Atenas, con apoyo de Esparta, tras la derrota en la guerra del Peloponeso (404-403 a. C.). Entre ellos estaba Critias, pariente de Platón.",
   "biografia": [
    "platon",
    "socrates"

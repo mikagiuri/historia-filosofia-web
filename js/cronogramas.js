@@ -90,7 +90,7 @@ const CRONOGRAMAS = [
    {
     "name": "Fe y razón",
     "start": 354,
-    "end": 1349,
+    "end": 1347,
     "grp": 1,
     "per": 2,
     "note": "De san Agustín a Guillermo de Ockham"
@@ -1671,7 +1671,7 @@ const CRONOGRAMAS = [
   "title": "B2 · Recorrido cronológico",
   "type": "timeline",
   "start": 354,
-  "end": 1349,
+  "end": 1347,
   "axes": [
    {
     "name": "Agustín",
