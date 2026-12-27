@@ -66,6 +66,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Agustinismo político",
+  "id": "g-agustinismo-politico",
+  "et": "De *Agustín*, con el sufijo *-ismo*, «doctrina». El nombre lo popularizó el historiador Henri-Xavier Arquillière en 1934.",
+  "area": "Política",
+  "bloque": "B",
+  "unidad": "B1",
+  "tema": "Agustín de Hipona",
+  "def": "La doctrina medieval que pone el poder de la Iglesia por encima del de los reyes, apoyándose en las dos ciudades de Agustín. Él no la defendió: para él, la ciudad de Dios no es la Iglesia visible ni la terrena es el Estado.",
+  "biografia": [
+   "agustin"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 4,
   "impg": 15,
   "t": "Alegría y tristeza (Spinoza)",
@@ -608,6 +624,22 @@ const DICCIONARIO = [
   "subject": "hf",
   "imp": 3,
   "impg": 12,
+  "t": "Constitución republicana",
+  "id": "g-constitucion-republicana",
+  "et": "*República*, del latín *res publica*, «la cosa pública», lo que es de todos.",
+  "area": "Política",
+  "bloque": "C",
+  "unidad": "CK",
+  "tema": "La filosofía de Kant",
+  "def": "Para Kant, la del Estado en que quien ejecuta las leyes es distinto de quien las hace, y se apoya en la libertad, la dependencia de una ley común y la igualdad. Es la primera condición de la paz perpetua. No equivale a democracia: a la democracia directa la considera despótica.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
   "t": "Consumismo",
   "id": "g-consumismo",
   "et": "Del latín *consumere*, «gastar, agotar».",
@@ -644,6 +676,22 @@ const DICCIONARIO = [
   "unidad": "B6",
   "tema": "Sociedad y poder",
   "def": "El modelo que explica el poder legítimo mediante un consentimiento teórico de los ciudadanos."
+ },
+ {
+  "subject": "hf",
+  "imp": 2,
+  "impg": 13,
+  "t": "Convención (Hume)",
+  "id": "g-convencion-hume",
+  "et": "Del latín *conventio*, de *convenire*, «venir juntos, ponerse de acuerdo».",
+  "area": "Política",
+  "bloque": "B",
+  "unidad": "BH",
+  "tema": "Hume",
+  "def": "Acuerdo sin promesa ni firma: cada uno ajusta su conducta a la de los demás porque todos notan que les interesa, como dos personas que reman en el mismo bote. Para Hume, de una convención así nacen la justicia y la propiedad (*Tratado de la naturaleza humana*, III, 2, 2).",
+  "biografia": [
+   "hume"
+  ]
  },
  {
   "subject": "hf",
@@ -952,6 +1000,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Demiurgo",
+  "id": "g-demiurgo",
+  "et": "Del griego δημιουργός (*demiourgós*), «artesano», de δῆμος (*dêmos*), «pueblo», y ἔργον (*érgon*), «trabajo»: el que trabaja para la gente.",
+  "area": "Metafísica",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platón",
+  "def": "El artesano divino del *Timeo*: bueno e inteligente, ordena una materia caótica tomando las Ideas como modelo. No crea de la nada: hace del caos un cosmos.",
+  "biografia": [
+   "platon"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 1,
   "t": "Dialéctica (Platón)",
@@ -996,6 +1060,38 @@ const DICCIONARIO = [
   "def": "En la propuesta de Adorno, el pensamiento no debe tener prisa por cerrar la realidad en una fórmula pacífica. Intenta escuchar lo que los conceptos no atrapan del todo.",
   "biografia": [
    "adorno"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Desamparo",
+  "id": "g-desamparo",
+  "et": "De *desamparar*, «dejar sin protección»; traduce el francés *délaissement*.",
+  "area": "Antropología",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "El existencialismo",
+  "def": "Según Sartre, la experiencia de que nadie puede elegir por nosotros: sin un Dios ni unos valores escritos de antemano, ni un consejo ni una norma nos ahorran la decisión.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Desesperación (Sartre)",
+  "id": "g-desesperacion-sartre",
+  "et": "Del latín *desperare*, «perder la esperanza» (*de-* + *sperare*, «esperar»).",
+  "area": "Antropología",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "El existencialismo",
+  "def": "En Sartre no es hundirse, sino actuar sin garantías: contar solo con lo que depende de nuestra voluntad, sin confiar en que las cosas saldrán bien por sí solas.",
+  "biografia": [
+   "sartre"
   ]
  },
  {
@@ -1045,6 +1141,22 @@ const DICCIONARIO = [
   "def": "El valor absoluto de la persona; no es precio, utilidad ni sustituibilidad.",
   "biografia": [
    "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 4,
+  "impg": 11,
+  "t": "Dictadura del proletariado",
+  "id": "g-dictadura-del-proletariado",
+  "et": "*Dictadura*, del latín *dictator*, el magistrado romano con poderes excepcionales por un tiempo limitado; *proletariado*, de *proles*, «descendencia»: en Roma, quien no tenía más bienes que sus hijos.",
+  "area": "Política",
+  "bloque": "C",
+  "unidad": "CM",
+  "tema": "Marx",
+  "def": "Para Marx, la etapa de transición entre el capitalismo y el comunismo: la clase trabajadora usa el Estado para poner en común las fábricas, la tierra y el capital. Es provisional: sin clases, el Estado se extingue. Qué quiso decir exactamente se discute desde el siglo XIX.",
+  "biografia": [
+   "marx"
   ]
  },
  {
@@ -1956,6 +2068,23 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Hecho de la razón",
+  "id": "g-hecho-de-la-razon",
+  "et": "Traduce el alemán *Faktum der Vernunft*; *Faktum* viene del latín *factum*, «lo hecho».",
+  "area": "Ética",
+  "bloque": "C",
+  "unidad": "CK",
+  "temaN": 20,
+  "tema": "La filosofía de Kant",
+  "def": "En Kant, la conciencia de la ley moral: se impone por sí misma, sin deducirse de nada anterior ni sacarse de la experiencia. Gracias a ella sabemos que somos libres.",
+  "biografia": [
+   "kant"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 4,
   "impg": 9,
   "t": "Helenismo",
@@ -2048,6 +2177,22 @@ const DICCIONARIO = [
   "def": "Según Anaxágoras, las semillas o partes infinitamente pequeñas que componen la realidad, cada una con algo de todas las cosas. El Nous (la inteligencia) las organiza para crear el mundo desde la mezcla inicial.",
   "biografia": [
    "anaxagoras"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Hospitalidad",
+  "id": "g-hospitalidad",
+  "et": "Del latín *hospitalitas*, de *hospes*, que significa a la vez «huésped» y «anfitrión».",
+  "area": "Política",
+  "bloque": "C",
+  "unidad": "CK",
+  "tema": "La filosofía de Kant",
+  "def": "En *Hacia la paz perpetua*, el derecho de toda persona extranjera a no ser tratada como enemiga al llegar a otro país. Es un derecho de visita, no de residencia, y no depende de la amabilidad de quien recibe.",
+  "biografia": [
+   "kant"
   ]
  },
  {
@@ -2379,6 +2524,38 @@ const DICCIONARIO = [
   "def": "El espacio y el tiempo: las formas a priori con que la sensibilidad recibe los fenómenos.",
   "biografia": [
    "kant"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Inducción socrática",
+  "id": "g-induccion-socratica",
+  "et": "*Inducción*, del latín *inductio*, «conducir hacia»; traduce el griego ἐπαγωγή (*epagogé*).",
+  "area": "Método",
+  "bloque": "A",
+  "unidad": "A5",
+  "tema": "Sofistas, Aspasia y Sócrates",
+  "def": "El camino de Sócrates hacia la definición: comparar casos particulares (distintas personas valientes) hasta dar con lo que todos comparten (qué es la valentía).",
+  "biografia": [
+   "socrates"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Inmanencia y trascendencia de las Ideas",
+  "id": "g-inmanencia-y-trascendencia-de-las-ideas",
+  "et": "*Inmanencia*, del latín *immanere*, «permanecer dentro»; *trascendencia*, de *transcendere*, «pasar al otro lado subiendo».",
+  "area": "Metafísica",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platón",
+  "def": "Dos maneras de entender la relación entre las Ideas y las cosas: o bien cada Idea está presente en lo que participa de ella (inmanencia), o bien es un modelo separado al que las cosas se parecen (trascendencia). Platón usa los dos lenguajes.",
+  "biografia": [
+   "platon"
   ]
  },
  {
@@ -3624,6 +3801,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Razones seminales",
+  "id": "g-razones-seminales",
+  "et": "Del latín *rationes seminales*; *semen*, «semilla». Los estoicos hablaban ya de λόγοι σπερματικοί (*lógoi spermatikoí*).",
+  "area": "Metafísica",
+  "bloque": "B",
+  "unidad": "B1",
+  "tema": "Agustín de Hipona",
+  "def": "Los gérmenes que Dios puso en el mundo al crearlo de una vez y que se despliegan a su tiempo, como el árbol a partir de la semilla (*Comentario literal al Génesis*). No es la evolución de Darwin: aquí lo que aparece estaba previsto desde el principio.",
+  "biografia": [
+   "agustin"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 4,
   "t": "Reglas del método",
@@ -3789,6 +3982,22 @@ const DICCIONARIO = [
   "unidad": "C7",
   "tema": "Lenguaje y Ciencia",
   "def": "Es el modelo general que comparte una comunidad científica: qué problemas son importantes, qué métodos son válidos, qué explicación es adecuada y cuáles son los ejemplos modélicos."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Orfismo",
+  "id": "g-orfismo",
+  "et": "De *Orfeo*, en griego Ὀρφεύς (*Orpheús*), el poeta mítico al que se atribuían sus textos sagrados.",
+  "area": "Antropología",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platón",
+  "def": "Corriente religiosa griega: el alma, de origen divino, está encerrada en el cuerpo por una culpa antigua y pasa de una vida a otra hasta purificarse. Influyó en los pitagóricos y en Platón.",
+  "biografia": [
+   "platon"
+  ]
  },
  {
   "subject": "hf",
@@ -4048,6 +4257,38 @@ const DICCIONARIO = [
   "unidad": "C6",
   "tema": "La posmodernidad",
   "def": "La época en que los grandes metarrelatos de la modernidad (la Ilustración, el marxismo, el cristianismo) pierden fuerza y dominan la fragmentación, la pluralidad y las verdades parciales."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Privación (stéresis)",
+  "id": "g-privacion-steresis",
+  "et": "Del latín *privatio*, de *privare*, «quitar, dejar sin algo». Traduce el griego στέρησις (*stéresis*).",
+  "area": "Metafísica",
+  "bloque": "A",
+  "unidad": "AA",
+  "tema": "Aristóteles",
+  "def": "Uno de los tres principios del cambio en Aristóteles, junto al sustrato y la forma (*Física* I 7): la falta, al empezar, de la forma que se va a adquirir. No es cualquier ausencia: solo está privado de algo quien podría tenerlo.",
+  "biografia": [
+   "aristoteles"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Producir y obrar (poíesis y prâxis)",
+  "id": "g-producir-y-obrar",
+  "et": "Del griego ποίησις (*poíesis*), «producción», de donde viene *poesía*, y πρᾶξις (*prâxis*), «acción».",
+  "area": "Ética",
+  "bloque": "A",
+  "unidad": "A8",
+  "tema": "La ética clásica",
+  "def": "Distinción de Aristóteles (*Ética a Nicómaco* VI 4-5): al producir, el fin es una obra distinta de la acción (una silla); al obrar, el fin es la propia acción bien hecha. La técnica guía lo primero; la prudencia, lo segundo.",
+  "biografia": [
+   "aristoteles"
+  ]
  },
  {
   "subject": "hf",
@@ -4477,6 +4718,36 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ser-en-sí",
+  "id": "g-ser-en-si",
+  "area": "Antropología",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "El existencialismo",
+  "def": "Según Sartre, el modo de ser de las cosas: son exactamente lo que son, sin distancia consigo mismas y sin un motivo por el que tuvieran que existir. Se opone al ser-para-sí, la conciencia.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ser-para-otro",
+  "id": "g-ser-para-otro",
+  "area": "Antropología",
+  "bloque": "C",
+  "unidad": "C8",
+  "tema": "El existencialismo",
+  "def": "Según Sartre, lo que somos bajo la mirada de los demás: un objeto con una imagen que no controlamos. Lo descubrimos, por ejemplo, en la vergüenza.",
+  "biografia": [
+   "sartre"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 7,
   "t": "Ser-para-sí",
@@ -4882,6 +5153,22 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Unión accidental",
+  "id": "g-union-accidental",
+  "et": "*Accidental*, del latín *accidere*, «ocurrir, caer encima»: lo que podría no darse. El nombre es posterior a Platón.",
+  "area": "Antropología",
+  "bloque": "A",
+  "unidad": "AP",
+  "tema": "Platón",
+  "def": "Unión de dos realidades que ya están completas por separado. Así se explica la relación del alma con el cuerpo en Platón: como el jinete con el caballo o el timonel con la nave.",
+  "biografia": [
+   "platon"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 5,
   "impg": 6,
   "t": "Transmutación de los valores",
@@ -5130,6 +5417,22 @@ const DICCIONARIO = [
   "biografia": [
    "nietzsche",
    "schopenhauer"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Voluntad de nada",
+  "id": "g-voluntad-de-nada",
+  "et": "Del alemán *Wille zum Nichts*.",
+  "area": "Ética",
+  "bloque": "C",
+  "unidad": "CN",
+  "tema": "Nietzsche",
+  "def": "En Nietzsche, lo que mueve el ideal ascético: querer un mundo sin cuerpo, sin cambio y sin deseo. Niega la vida, pero sigue siendo voluntad, porque el ser humano prefiere querer la nada a no querer.",
+  "biografia": [
+   "nietzsche"
   ]
  },
  {

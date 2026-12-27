@@ -29,6 +29,17 @@ const ESQUEMAS = {
        "rel": "por ejemplo",
        "t": "El bronce llega a ser estatua",
        "d": "El bronce es estatua en potencia; una vez esculpido, lo es en acto."
+      },
+      {
+       "rel": "exige tres principios",
+       "t": "Sustrato, privación y forma",
+       "k": true,
+       "d": "Lo que permanece, la forma que le falta al empezar y la forma que tiene al terminar."
+      },
+      {
+       "rel": "puede ser",
+       "t": "Sustancial, cuantitativo, cualitativo o local",
+       "d": "Cambia la cosa misma, su tamaño, una cualidad o su lugar."
       }
      ]
     },
@@ -171,7 +182,7 @@ const ESQUEMAS = {
       {
        "rel": "amor de sí",
        "t": "Ciudad terrena",
-       "d": "El amor de sí hasta el desprecio de Dios. Su poder político puede dar orden y paz, no la salvación."
+       "d": "El amor de sí hasta el desprecio de Dios. Su poder político puede dar orden y paz, no la salvación. Busca la paz terrena como fin; la ciudad de Dios la usa como medio (XIX 17)."
       },
       {
        "rel": "amor de Dios",
@@ -194,6 +205,11 @@ const ESQUEMAS = {
        "rel": "según las",
        "t": "Ideas ejemplares",
        "d": "Los modelos de todas las cosas están en la mente de Dios: son las Ideas de Platón, puestas en Dios (Sobre diversas cuestiones 83, q. 46)."
+      },
+      {
+       "rel": "crea de una vez, en germen, las",
+       "t": "Razones seminales",
+       "d": "Lo que irá apareciendo está ya en el mundo, como el árbol en la semilla (Comentario literal al Génesis V 23)."
       },
       {
        "rel": "crea con el mundo el",
@@ -221,6 +237,621 @@ const ESQUEMAS = {
     }
    ],
    "idea": "El ser humano es libre para amar: si ama a Dios por encima de todo, encuentra en su interior la verdad y la felicidad; si se ama a sí mismo y a los bienes menores como fin, cae en el mal. Esos dos amores dividen la historia en dos ciudades, y todo procede de Dios, que crea el mundo según sus ideas."
+  }
+ },
+ "B2-REL-01": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Tomás de Aquino",
+  "title": "Tomás de Aquino: mapa de su pensamiento",
+  "mermaid": "flowchart TD\n  n0[\"TOMÁS DE AQUINO\"]:::axis\n  fr[\"Fe y razón\"]:::key\n  di[\"Dios\"]:::key\n  hu[\"Ser humano\"]:::key\n  co[\"Conocimiento\"]:::key\n  ob[\"Obrar bien\"]:::key\n  fr1[\"métodos distintos, una sola verdad\"]\n  di1[\"cinco vías: de los efectos a la causa\"]\n  di2[\"su esencia es existir\"]\n  hu1[\"unidad de alma (forma) y cuerpo (materia)\"]\n  hu2[\"libre albedrío\"]\n  co1[\"empieza en los sentidos\"]\n  co2[\"el entendimiento abstrae el concepto\"]\n  ob1[\"ley eterna\"]\n  ob2[\"ley natural\"]\n  ob3[\"ley humana y bien común\"]\n  n0 --> fr\n  n0 --> di\n  n0 --> hu\n  n0 --> co\n  n0 --> ob\n  fr --> fr1\n  di -->|\"se demuestra con\"| di1\n  di -->|\"en él\"| di2\n  hu -->|\"es\"| hu1\n  hu -->|\"porque razona, tiene\"| hu2\n  co --> co1\n  co1 -->|\"y después\"| co2\n  ob -->|\"parte de\"| ob1\n  ob1 -->|\"en el ser humano es\"| ob2\n  ob2 -->|\"se concreta en\"| ob3\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "¿Cómo unir a Aristóteles y el cristianismo sin confundir lo que se sabe con lo que se cree?",
+   "raiz": "TOMÁS DE AQUINO",
+   "raiz_d": "Todo viene de Dios y tiende a él, pero la razón puede estudiarlo por su cuenta.",
+   "ramas": [
+    {
+     "rel": "dos caminos",
+     "t": "Fe y razón",
+     "k": true,
+     "d": "Métodos distintos y una sola verdad: no pueden contradecirse.",
+     "c": [
+      {
+       "rel": "la razón",
+       "t": "Defiende la fe, no la demuestra",
+       "d": "Responde a las objeciones; no prueba la Trinidad."
+      }
+     ]
+    },
+    {
+     "rel": "se demuestra",
+     "t": "Dios",
+     "k": true,
+     "d": "No es evidente para nosotros: se llega a él desde sus efectos.",
+     "c": [
+      {
+       "rel": "con",
+       "t": "Las cinco vías",
+       "d": "Del mundo que vemos a su causa primera."
+      },
+      {
+       "rel": "en él coinciden",
+       "t": "Esencia y existencia",
+       "d": "De ahí que sea infinito, inmutable y eterno."
+      },
+      {
+       "rel": "da el ser y lo",
+       "t": "Conserva",
+       "d": "Las criaturas reciben el ser mientras existen."
+      }
+     ]
+    },
+    {
+     "rel": "una sola sustancia",
+     "t": "El ser humano",
+     "k": true,
+     "d": "El alma es la forma del cuerpo.",
+     "c": [
+      {
+       "rel": "además",
+       "t": "Alma inmortal",
+       "d": "Entender no es actividad de ningún órgano."
+      },
+      {
+       "rel": "porque razona",
+       "t": "Libre albedrío",
+       "d": "La piedra no juzga, la oveja juzga por instinto, el ser humano compara."
+      }
+     ]
+    },
+    {
+     "rel": "empieza en los sentidos",
+     "t": "El conocimiento",
+     "d": "Nada de ideas innatas.",
+     "c": [
+      {
+       "rel": "de la imagen al concepto",
+       "t": "Abstracción",
+       "d": "El entendimiento saca lo universal de lo particular."
+      }
+     ]
+    },
+    {
+     "rel": "guiado por la ley",
+     "t": "Obrar bien",
+     "k": true,
+     "d": "Hacer el bien y evitar el mal.",
+     "c": [
+      {
+       "rel": "plan de Dios",
+       "t": "Ley eterna",
+       "d": "Dirige todas las cosas."
+      },
+      {
+       "rel": "la parte humana",
+       "t": "Ley natural",
+       "k": true,
+       "d": "La razón la conoce y la libertad puede no cumplirla.",
+       "c": [
+        {
+         "rel": "se concreta en",
+         "t": "Ley humana",
+         "d": "Debe buscar el bien común."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Libre albedrío",
+     "rel": "permite cumplir o no la",
+     "a": "Ley natural"
+    },
+    {
+     "de": "Abstracción",
+     "rel": "es posible por la unión de alma y cuerpo en",
+     "a": "El ser humano"
+    }
+   ],
+   "idea": "Tomás distingue sin separar: fe y razón, alma y cuerpo, ley de Dios y ley de la razón son distintas, pero encajan."
+  }
+ },
+ "B2-REL-02": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Tomás de Aquino",
+  "title": "Tomás de Aquino: cómo conocemos",
+  "mermaid": "flowchart TD\n  ob[\"COSA PARTICULAR: este roble\"]:::axis\n  se[\"Sentidos\"]:::key\n  fa[\"Imaginación o fantasía\"]:::key\n  im[\"imagen de este roble\"]\n  ag[\"Entendimiento agente\"]:::key\n  fo[\"forma universal\"]\n  po[\"Entendimiento posible\"]:::key\n  cn[\"concepto: árbol\"]\n  ju[\"juicios, razonamientos, ciencia\"]\n  ob -->|\"la captan\"| se\n  se -->|\"pasan sus datos a\"| fa\n  fa -->|\"forma la\"| im\n  im -->|\"sobre ella trabaja el\"| ag\n  ag -->|\"abstrae la\"| fo\n  fo -->|\"la recibe\"| po\n  po -->|\"entiende y forma el\"| cn\n  cn -->|\"hace posibles\"| ju\n  vu[\"«esto es un árbol»\"]\n  cn -->|\"al volver a la imagen, reconoce:\"| vu\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "¿Cómo pasamos de ver este roble a entender qué es un árbol?",
+   "raiz": "CÓMO CONOCEMOS SEGÚN TOMÁS",
+   "raiz_d": "Todo empieza en los sentidos, pero no acaba en ellos: cuatro pasos.",
+   "ramas": [
+    {
+     "rel": "primero",
+     "t": "Los sentidos",
+     "d": "Captan cosas particulares: este roble, su color, su ruido.",
+     "c": [
+      {
+       "rel": "la imaginación forma",
+       "t": "La imagen",
+       "d": "Ya no tiene la materia del roble, pero sigue siendo la de ese roble."
+      }
+     ]
+    },
+    {
+     "rel": "segundo",
+     "t": "Entendimiento agente",
+     "k": true,
+     "d": "Trabaja sobre la imagen.",
+     "c": [
+      {
+       "rel": "su tarea",
+       "t": "Abstraer",
+       "k": true,
+       "d": "Deja lo que es solo de este árbol y saca la forma que comparte con los demás."
+      }
+     ]
+    },
+    {
+     "rel": "tercero",
+     "t": "Entendimiento posible",
+     "k": true,
+     "d": "Recibe esa forma y la entiende.",
+     "c": [
+      {
+       "rel": "nace",
+       "t": "El concepto",
+       "k": true,
+       "d": "Universal: vale para todos los árboles.",
+       "c": [
+        {
+         "rel": "con él hacemos",
+         "t": "Juicios y ciencia",
+         "d": "Unimos conceptos y razonamos."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rel": "cuarto",
+     "t": "La vuelta a la imagen",
+     "d": "«Esto es un árbol»: el concepto se aplica a lo que tenemos delante."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "La vuelta a la imagen",
+     "rel": "une el concepto con",
+     "a": "La imagen"
+    },
+    {
+     "de": "Abstraer",
+     "rel": "hace posible",
+     "a": "El concepto"
+    }
+   ],
+   "idea": "No hay ideas innatas ni iluminación especial: la imagen y el concepto son aquello con lo que conocemos las cosas, no lo que conocemos."
+  }
+ },
+ "BD-REL-01": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: del método al sistema",
+  "mermaid": "flowchart TD\n  r[\"LA FILOSOFÍA DE DESCARTES\"]:::axis\n  n1[\"Crisis del saber recibido\"]\n  r -->|\"punto de partida\"| n1\n  n2[\"La experiencia\"]\n  n1 -->|\"desconfía de\"| n2\n  n3[\"La matemática\"]\n  n1 -->|\"toma como modelo\"| n3\n  n4[\"El método\"]:::key\n  r -->|\"propone\"| n4\n  n5[\"Evidencia, análisis, síntesis, enumeración\"]\n  n4 -->|\"reglas\"| n5\n  n6[\"Intuición y deducción\"]\n  n4 -->|\"operaciones de la mente\"| n6\n  n7[\"La metafísica\"]:::key\n  r -->|\"busca su fundamento\"| n7\n  n8[\"El cogito\"]:::key\n  n7 -->|\"primera certeza\"| n8\n  n9[\"Dios no engaña\"]\n  n7 -->|\"garantía\"| n9\n  n10[\"El mundo y el ser humano\"]\n  r -->|\"recupera\"| n10\n  n11[\"Extensión y movimiento\"]\n  n10 -->|\"los cuerpos son\"| n11\n  n12[\"Alma y cuerpo unidos\"]\n  n10 -->|\"la persona es\"| n12\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "¿Cómo se construye un saber seguro cuando la tradición y los sentidos fallan?",
+   "raiz": "LA FILOSOFÍA DE DESCARTES",
+   "raiz_d": "La certeza se busca en el sujeto que piensa, y desde él se reconstruyen Dios, el mundo y el ser humano.",
+   "ramas": [
+    {
+     "rel": "punto de partida",
+     "t": "Crisis del saber recibido",
+     "d": "La filosofía de las escuelas se discute entera; las matemáticas, no.",
+     "c": [
+      {
+       "rel": "desconfía de",
+       "t": "La experiencia",
+       "d": "El sujeto recibe: es pasivo y puede engañarse."
+      },
+      {
+       "rel": "toma como modelo",
+       "t": "La matemática",
+       "d": "El sujeto deduce: es activo y llega a verdades seguras."
+      }
+     ]
+    },
+    {
+     "rel": "propone",
+     "t": "El método",
+     "k": true,
+     "d": "Cuatro reglas para conducir bien la razón.",
+     "c": [
+      {
+       "rel": "reglas",
+       "t": "Evidencia, análisis, síntesis, enumeración",
+       "d": "Aceptar lo claro, dividir, recomponer y revisar."
+      },
+      {
+       "rel": "operaciones de la mente",
+       "t": "Intuición y deducción",
+       "d": "Ver de golpe lo simple y encadenar los pasos."
+      }
+     ]
+    },
+    {
+     "rel": "busca su fundamento",
+     "t": "La metafísica",
+     "k": true,
+     "d": "Las raíces del árbol del saber.",
+     "c": [
+      {
+       "rel": "primera certeza",
+       "t": "El cogito",
+       "k": true,
+       "d": "Pienso, luego existo."
+      },
+      {
+       "rel": "garantía",
+       "t": "Dios no engaña",
+       "d": "Asegura que lo claro y distinto es verdadero."
+      }
+     ]
+    },
+    {
+     "rel": "recupera",
+     "t": "El mundo y el ser humano",
+     "c": [
+      {
+       "rel": "los cuerpos son",
+       "t": "Extensión y movimiento",
+       "d": "Una gran máquina."
+      },
+      {
+       "rel": "la persona es",
+       "t": "Alma y cuerpo unidos",
+       "d": "Dos sustancias distintas que forman un todo."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "La matemática",
+     "rel": "inspira",
+     "a": "El método"
+    },
+    {
+     "de": "El cogito",
+     "rel": "es el modelo de",
+     "a": "Evidencia, análisis, síntesis, enumeración"
+    },
+    {
+     "de": "Dios no engaña",
+     "rel": "garantiza",
+     "a": "El mundo y el ser humano"
+    }
+   ],
+   "idea": "Descartes empieza por el sujeto: la razón se da un método, encuentra en el cogito una verdad indudable, se apoya en Dios y desde ahí recupera el mundo como una máquina que la matemática puede explicar."
+  }
+ },
+ "BD-REL-02": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: de la duda a Dios y al mundo",
+  "mermaid": "flowchart TD\n  r[\"DE LA DUDA AL MUNDO\"]:::axis\n  n1[\"La duda metódica\"]\n  r -->|\"1. empezar por\"| n1\n  n2[\"Los sentidos\"]\n  n1 -->|\"primer motivo\"| n2\n  n3[\"El sueño\"]\n  n1 -->|\"segundo motivo\"| n3\n  n4[\"El genio maligno\"]\n  n1 -->|\"tercer motivo\"| n4\n  n5[\"Pienso, luego existo\"]:::key\n  r -->|\"2. resiste\"| n5\n  n6[\"Criterio de certeza\"]\n  n5 -->|\"de ahí sale el\"| n6\n  n7[\"Las ideas\"]\n  r -->|\"3. mirar dentro\"| n7\n  n8[\"Adventicias\"]\n  n7 -->|\"parecen venir de fuera\"| n8\n  n9[\"Facticias\"]\n  n7 -->|\"inventadas por mí\"| n9\n  n10[\"Innatas\"]:::key\n  n7 -->|\"están en la mente\"| n10\n  n11[\"Dios existe\"]:::key\n  r -->|\"4. salir del yo\"| n11\n  n12[\"Causa de la idea de infinito\"]\n  n11 -->|\"Meditación III\"| n12\n  n13[\"Causa de mi existencia\"]\n  n11 -->|\"Meditación III\"| n13\n  n14[\"Argumento ontológico\"]\n  n11 -->|\"Meditación V\"| n14\n  n15[\"Los cuerpos existen\"]\n  r -->|\"5. recuperar\"| n15\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "¿Cómo se pasa de dudar de todo a estar seguro de que el mundo existe?",
+   "raiz": "DE LA DUDA AL MUNDO",
+   "raiz_d": "El camino de las Meditaciones: cada paso se apoya en el anterior.",
+   "ramas": [
+    {
+     "rel": "1. empezar por",
+     "t": "La duda metódica",
+     "d": "Tratar como falso todo lo que admita la menor duda.",
+     "c": [
+      {
+       "rel": "primer motivo",
+       "t": "Los sentidos",
+       "d": "A veces engañan."
+      },
+      {
+       "rel": "segundo motivo",
+       "t": "El sueño",
+       "d": "No hay señal segura para distinguirlo de la vigilia."
+      },
+      {
+       "rel": "tercer motivo",
+       "t": "El genio maligno",
+       "d": "Hasta la matemática podría ser un engaño."
+      }
+     ]
+    },
+    {
+     "rel": "2. resiste",
+     "t": "Pienso, luego existo",
+     "k": true,
+     "d": "Mientras dudo, pienso; y si pienso, existo.",
+     "c": [
+      {
+       "rel": "de ahí sale el",
+       "t": "Criterio de certeza",
+       "d": "Es verdadero lo que veo clara y distintamente."
+      }
+     ]
+    },
+    {
+     "rel": "3. mirar dentro",
+     "t": "Las ideas",
+     "c": [
+      {
+       "rel": "parecen venir de fuera",
+       "t": "Adventicias",
+       "d": "El sol, el calor."
+      },
+      {
+       "rel": "inventadas por mí",
+       "t": "Facticias",
+       "d": "La sirena."
+      },
+      {
+       "rel": "están en la mente",
+       "t": "Innatas",
+       "k": true,
+       "d": "Dios, el triángulo."
+      }
+     ]
+    },
+    {
+     "rel": "4. salir del yo",
+     "t": "Dios existe",
+     "k": true,
+     "c": [
+      {
+       "rel": "Meditación III",
+       "t": "Causa de la idea de infinito",
+       "d": "Un ser finito no puede haberla producido."
+      },
+      {
+       "rel": "Meditación III",
+       "t": "Causa de mi existencia",
+       "d": "Si me hubiera creado yo, me habría hecho perfecto."
+      },
+      {
+       "rel": "Meditación V",
+       "t": "Argumento ontológico",
+       "d": "Al ser perfecto no le puede faltar la existencia."
+      }
+     ]
+    },
+    {
+     "rel": "5. recuperar",
+     "t": "Los cuerpos existen",
+     "d": "Recibo sensaciones que no elijo y Dios no me engañaría sobre su origen."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Innatas",
+     "rel": "contienen la idea de",
+     "a": "Dios existe"
+    },
+    {
+     "de": "Dios existe",
+     "rel": "garantiza el",
+     "a": "Criterio de certeza"
+    },
+    {
+     "de": "Criterio de certeza",
+     "rel": "se usa para probar que",
+     "a": "Dios existe"
+    },
+    {
+     "de": "Dios existe",
+     "rel": "permite afirmar que",
+     "a": "Los cuerpos existen"
+    }
+   ],
+   "idea": "La duda deja en pie el yo que piensa; en sus ideas aparece la de Dios, y Dios garantiza el criterio y el mundo. Arnauld objetó que hay un círculo: Dios garantiza el criterio con el que se prueba a Dios."
+  }
+ },
+ "BD-REL-03": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: el mundo como máquina",
+  "mermaid": "flowchart TD\n  r[\"LA SUSTANCIA EXTENSA\"]:::axis\n  n1[\"Extensión, figura y movimiento\"]:::key\n  r -->|\"se reduce a\"| n1\n  n2[\"Colores, olores y sabores\"]\n  n1 -->|\"quedan fuera\"| n2\n  n3[\"El trozo de cera\"]\n  n1 -->|\"ejemplo\"| n3\n  n4[\"Una máquina\"]:::key\n  r -->|\"funciona como\"| n4\n  n5[\"Los animales\"]\n  n4 -->|\"también\"| n5\n  n6[\"El cuerpo humano\"]\n  n4 -->|\"y\"| n6\n  n7[\"Tres leyes de la naturaleza\"]\n  r -->|\"obedece a\"| n7\n  n8[\"Inercia\"]\n  n7 -->|\"primera\"| n8\n  n9[\"Línea recta\"]\n  n7 -->|\"segunda\"| n9\n  n10[\"Choque\"]\n  n7 -->|\"tercera\"| n10\n  n11[\"Los torbellinos\"]\n  r -->|\"explica los planetas con\"| n11\n  n12[\"No permiten calcular\"]\n  n11 -->|\"fracasan porque\"| n12\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "¿Qué queda de la naturaleza si solo se admite lo que se puede medir?",
+   "raiz": "LA SUSTANCIA EXTENSA",
+   "raiz_d": "De los cuerpos solo se entiende con claridad que ocupan espacio: largo, ancho y alto.",
+   "ramas": [
+    {
+     "rel": "se reduce a",
+     "t": "Extensión, figura y movimiento",
+     "k": true,
+     "c": [
+      {
+       "rel": "quedan fuera",
+       "t": "Colores, olores y sabores",
+       "d": "Son sensaciones nuestras, no propiedades de los cuerpos."
+      },
+      {
+       "rel": "ejemplo",
+       "t": "El trozo de cera",
+       "d": "Cambia todo lo sensible y sigue siendo la misma cera."
+      }
+     ]
+    },
+    {
+     "rel": "funciona como",
+     "t": "Una máquina",
+     "k": true,
+     "d": "Todo se explica por choques, sin fines ni fuerzas ocultas.",
+     "c": [
+      {
+       "rel": "también",
+       "t": "Los animales",
+       "d": "Autómatas sin pensamiento."
+      },
+      {
+       "rel": "y",
+       "t": "El cuerpo humano",
+       "d": "El corazón, por ejemplo, se movería por el calor."
+      }
+     ]
+    },
+    {
+     "rel": "obedece a",
+     "t": "Tres leyes de la naturaleza",
+     "d": "Dios conserva siempre la misma cantidad de movimiento.",
+     "c": [
+      {
+       "rel": "primera",
+       "t": "Inercia",
+       "d": "Cada cosa sigue como está si nada la cambia."
+      },
+      {
+       "rel": "segunda",
+       "t": "Línea recta",
+       "d": "Todo movimiento tiende a seguir recto."
+      },
+      {
+       "rel": "tercera",
+       "t": "Choque",
+       "d": "Un cuerpo pierde el movimiento que otro gana."
+      }
+     ]
+    },
+    {
+     "rel": "explica los planetas con",
+     "t": "Los torbellinos",
+     "d": "Remolinos de materia que arrastran a los planetas.",
+     "c": [
+      {
+       "rel": "fracasan porque",
+       "t": "No permiten calcular",
+       "d": "De ellos no salen las leyes de Kepler."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "Una máquina",
+     "rel": "solo necesita",
+     "a": "Extensión, figura y movimiento"
+    },
+    {
+     "de": "Inercia",
+     "rel": "la recogerá Newton, contra",
+     "a": "Los torbellinos"
+    }
+   ],
+   "idea": "Descartes deja en los cuerpos solo lo que la matemática puede tratar. Su física acertó con la inercia y falló en los torbellinos, pero su programa, explicar la naturaleza como una máquina, marcó la ciencia moderna."
+  }
+ },
+ "BD-REL-04": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Descartes",
+  "title": "Descartes: el ser humano, alma y cuerpo",
+  "mermaid": "flowchart TD\n  r[\"EL SER HUMANO EN DESCARTES\"]:::axis\n  n1[\"El alma\"]:::key\n  r -->|\"por un lado\"| n1\n  n2[\"Entendimiento\"]\n  n1 -->|\"facultad que percibe\"| n2\n  n3[\"Voluntad\"]\n  n1 -->|\"facultad que decide\"| n3\n  n4[\"El cuerpo\"]:::key\n  r -->|\"por otro\"| n4\n  n5[\"La glándula pineal\"]\n  r -->|\"se comunican en\"| n5\n  n6[\"El alma está unida a todo el cuerpo\"]\n  n5 -->|\"aunque\"| n6\n  n7[\"¿Cómo mueve lo inextenso a lo extenso?\"]:::key\n  n5 -->|\"objeción de Isabel\"| n7\n  n8[\"Las pasiones\"]\n  r -->|\"de la unión nacen\"| n8\n  n9[\"La prudencia\"]\n  n8 -->|\"se gobiernan con\"| n9\n  n10[\"La moral provisional\"]\n  r -->|\"mientras tanto\"| n10\n  n11[\"Lo que depende de mí\"]\n  n10 -->|\"fondo estoico\"| n11\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "Si alma y cuerpo son dos sustancias, ¿cómo pueden formar una sola persona?",
+   "raiz": "EL SER HUMANO EN DESCARTES",
+   "raiz_d": "Una cosa que piensa unida estrechamente a una máquina.",
+   "ramas": [
+    {
+     "rel": "por un lado",
+     "t": "El alma",
+     "k": true,
+     "d": "Sustancia pensante, sin extensión.",
+     "c": [
+      {
+       "rel": "facultad que percibe",
+       "t": "Entendimiento",
+       "d": "Limitado: solo ve algunas cosas con claridad."
+      },
+      {
+       "rel": "facultad que decide",
+       "t": "Voluntad",
+       "d": "Libre: puede afirmar más de lo que entiende."
+      }
+     ]
+    },
+    {
+     "rel": "por otro",
+     "t": "El cuerpo",
+     "k": true,
+     "d": "Sustancia extensa: una máquina sin pensamiento."
+    },
+    {
+     "rel": "se comunican en",
+     "t": "La glándula pineal",
+     "d": "La única parte del cerebro que no le parecía doble.",
+     "c": [
+      {
+       "rel": "aunque",
+       "t": "El alma está unida a todo el cuerpo",
+       "d": "No es como un piloto en su barco."
+      },
+      {
+       "rel": "objeción de Isabel",
+       "t": "¿Cómo mueve lo inextenso a lo extenso?",
+       "k": true,
+       "d": "El problema que hereda toda la filosofía moderna."
+      }
+     ]
+    },
+    {
+     "rel": "de la unión nacen",
+     "t": "Las pasiones",
+     "d": "Buenas por naturaleza, pero exageran los bienes y los males.",
+     "c": [
+      {
+       "rel": "se gobiernan con",
+       "t": "La prudencia",
+       "d": "Pensar razones antes de decidir."
+      }
+     ]
+    },
+    {
+     "rel": "mientras tanto",
+     "t": "La moral provisional",
+     "d": "Reglas para vivir mientras se busca la verdad.",
+     "c": [
+      {
+       "rel": "fondo estoico",
+       "t": "Lo que depende de mí",
+       "d": "Cambiar mis deseos antes que el orden del mundo."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "El cuerpo",
+     "rel": "produce en el alma",
+     "a": "Las pasiones"
+    },
+    {
+     "de": "Voluntad",
+     "rel": "sigue a la razón en",
+     "a": "La prudencia"
+    },
+    {
+     "de": "El alma",
+     "rel": "actúa en",
+     "a": "La glándula pineal"
+    }
+   ],
+   "idea": "Descartes distingue dos sustancias y, a la vez, afirma que forman un todo. Las pasiones son la prueba de esa unión, y gobernarlas con la razón es la tarea de la vida moral."
   }
  },
  "BH-REL-01": {
@@ -444,6 +1075,171 @@ const ESQUEMAS = {
    "idea": "Para Hume todo empieza en las impresiones: las ideas son sus copias, y solo hay dos saberes, las relaciones de ideas (necesarias) y las cuestiones de hecho (contingentes)."
   }
  },
+ "BH-REL-03": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Hume",
+  "title": "La moral en Hume",
+  "mermaid": "flowchart TD\n  mor[\"LA MORAL\"]:::axis\n  mue[\"mueve a actuar\"]\n  raz[\"la razón\"]:::key\n  vf[\"juzga lo verdadero y lo falso\"]\n  sola[\"por sí sola no mueve\"]\n  sen[\"EL SENTIMIENTO\"]:::axis\n  apr[\"agrado o rechazo peculiar\"]\n  sim[\"la simpatía\"]:::key\n  uti[\"lo útil y lo agradable\"]:::key\n  jus[\"la justicia\"]\n  mor -->|\"es práctica:\"| mue\n  mor -->|\"no nace solo de\"| raz\n  raz -->|\"su tarea\"| vf\n  raz -->|\"pero\"| sola\n  mor -->|\"nace de\"| sen\n  sen -->|\"consiste en\"| apr\n  sen -->|\"se comunica por\"| sim\n  sim -->|\"nos hace aprobar\"| uti\n  raz -->|\"calcula\"| uti\n  uti -->|\"ejemplo\"| jus\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "¿De dónde sale la distinción entre el bien y el mal: de la razón o del sentimiento?",
+   "raiz": "LA MORAL EN HUME",
+   "raiz_d": "La moral influye en lo que hacemos. Su fuente tiene que ser algo capaz de movernos.",
+   "ramas": [
+    {
+     "rel": "no basta",
+     "t": "La razón",
+     "d": "Juzga si algo es verdadero o falso: compara ideas o comprueba hechos.",
+     "c": [
+      {
+       "rel": "límite",
+       "t": "Por sí sola no mueve a actuar",
+       "d": "Informa de los medios; hace falta un deseo que empuje."
+      },
+      {
+       "rel": "prueba con relaciones",
+       "t": "El roble y el parricida",
+       "d": "Misma relación entre quien nace y quien muere; distinto juicio."
+      },
+      {
+       "rel": "prueba con hechos",
+       "t": "El asesinato premeditado",
+       "d": "Mirando solo el hecho, el «vicio» no aparece por ningún lado."
+      }
+     ]
+    },
+    {
+     "rel": "fuente de la moral",
+     "t": "El sentimiento",
+     "k": true,
+     "d": "Un agrado o un rechazo peculiar al contemplar una acción o un carácter.",
+     "c": [
+      {
+       "rel": "cómo es",
+       "t": "Suave, inmediato y desinteresado",
+       "d": "Se siente, no se deduce; hasta podemos admirar a un enemigo."
+      },
+      {
+       "rel": "se comunica por",
+       "t": "La simpatía",
+       "d": "Nos alegra o nos duele lo que les pasa a los demás."
+      }
+     ]
+    },
+    {
+     "rel": "qué aprobamos",
+     "t": "Lo útil y lo agradable",
+     "k": true,
+     "d": "Para uno mismo o para los demás (Investigación sobre los principios de la moral).",
+     "c": [
+      {
+       "rel": "ayuda",
+       "t": "La razón calcula consecuencias",
+       "d": "Guía al sentimiento, pero no lo sustituye."
+      },
+      {
+       "rel": "ejemplo",
+       "t": "La justicia",
+       "d": "Útil porque los bienes son escasos: con el aire nadie es injusto."
+      }
+     ]
+    },
+    {
+     "rel": "advertencia lógica",
+     "t": "Del «es» no se deduce el «debe»",
+     "d": "De cómo son las cosas no se sigue, sin más, cómo deben ser."
+    }
+   ],
+   "cruces": [
+    {
+     "de": "La simpatía",
+     "rel": "nos hace aprobar",
+     "a": "Lo útil y lo agradable"
+    }
+   ],
+   "idea": "Para Hume, el bien y el mal se sienten más que se juzgan; la razón orienta ese sentimiento mostrando qué es útil para todos, pero no lo crea."
+  }
+ },
+ "BH-REL-04": {
+  "subject": "hf",
+  "block": "B",
+  "tema": "Hume",
+  "title": "La sociedad en Hume",
+  "mermaid": "flowchart TD\n  soc[\"LA SOCIEDAD\"]:::axis\n  con[\"el contrato\"]\n  nec[\"necesidad y pocas armas\"]\n  fam[\"la familia\"]:::key\n  ven[\"fuerza, habilidad y seguridad\"]\n  cov[\"LA CONVENCIÓN\"]:::axis\n  int[\"interés común, sin promesa\"]\n  jus[\"justicia y propiedad\"]:::key\n  gob[\"el gobierno\"]:::key\n  obe[\"obediencia por utilidad\"]\n  reb[\"rebelión en caso de tiranía\"]\n  soc -->|\"no nace de\"| con\n  soc -->|\"remedia\"| nec\n  soc -->|\"empieza en\"| fam\n  fam -->|\"enseña sus ventajas\"| ven\n  soc -->|\"se afianza con\"| cov\n  cov -->|\"es\"| int\n  cov -->|\"da lugar a\"| jus\n  jus -->|\"más tarde la protege\"| gob\n  gob -->|\"se le debe\"| obe\n  obe -->|\"si deja de ser útil\"| reb\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "v2": {
+   "pregunta": "¿Por qué vivimos juntos y obedecemos, si nadie ha firmado un contrato?",
+   "raiz": "LA SOCIEDAD EN HUME",
+   "raiz_d": "Una cuarta vía frente a Hobbes, Locke y Rousseau: en el origen están la necesidad y la costumbre.",
+   "ramas": [
+    {
+     "rel": "punto de partida",
+     "t": "Grandes necesidades, pocas armas",
+     "d": "Ni las garras del león ni la vida sencilla de la oveja.",
+     "c": [
+      {
+       "rel": "primer grupo",
+       "t": "La familia",
+       "d": "En ella se aprende, por costumbre, que juntos se vive mejor."
+      },
+      {
+       "rel": "ventajas",
+       "t": "Fuerza, habilidad y seguridad",
+       "d": "La unión suma esfuerzos, reparte tareas y protege."
+      }
+     ]
+    },
+    {
+     "rel": "se afianza con",
+     "t": "La convención",
+     "k": true,
+     "d": "Cada uno se ajusta al otro porque todos notan que les interesa.",
+     "c": [
+      {
+       "rel": "no es",
+       "t": "Una promesa",
+       "d": "Prometer ya es una costumbre social: supone la sociedad."
+      },
+      {
+       "rel": "ejemplo",
+       "t": "Dos personas que reman",
+       "d": "Llevan el mismo ritmo sin haberlo prometido."
+      },
+      {
+       "rel": "da lugar a",
+       "t": "Justicia y propiedad",
+       "d": "Primero la regla de respetar lo ajeno; después, estas ideas."
+      }
+     ]
+    },
+    {
+     "rel": "llega más tarde",
+     "t": "El gobierno",
+     "k": true,
+     "d": "Lo hicieron necesario las guerras y el aumento de las riquezas.",
+     "c": [
+      {
+       "rel": "se obedece por",
+       "t": "Utilidad",
+       "d": "No porque hayamos consentido."
+      },
+      {
+       "rel": "límite",
+       "t": "Rebelión contra la tiranía",
+       "d": "Lícita solo en casos graves: toda revuelta también destruye."
+      }
+     ]
+    }
+   ],
+   "cruces": [
+    {
+     "de": "El gobierno",
+     "rel": "protege",
+     "a": "Justicia y propiedad"
+    }
+   ],
+   "idea": "Hume cambia el contrato por la convención: la sociedad, la justicia y la obediencia se mantienen porque son útiles, no porque alguien las prometiera."
+  }
+ },
  "CK-REL-01": {
   "subject": "hf",
   "block": "C",
@@ -496,6 +1292,11 @@ const ESQUEMAS = {
      "t": "¿Qué debo hacer?",
      "d": "Uso práctico de la razón: parte del hecho moral.",
      "c": [
+      {
+       "rel": "parte de un",
+       "t": "Hecho de la razón",
+       "d": "La conciencia del deber se impone por sí misma: no se deduce de nada anterior. Por ella sabemos que somos libres."
+      },
       {
        "rel": "responde con el",
        "t": "Imperativo categórico",
@@ -826,9 +1627,24 @@ const ESQUEMAS = {
      "t": "Revolución proletaria",
      "c": [
       {
+       "rel": "exige antes",
+       "t": "Conciencia de clase",
+       "d": "Los trabajadores ven que su problema no es personal, sino común."
+      },
+      {
+       "rel": "se organiza en el",
+       "t": "Partido obrero",
+       "d": "Da forma política a esa conciencia para conquistar el poder."
+      },
+      {
+       "rel": "pasa por la",
+       "t": "Dictadura del proletariado",
+       "d": "Etapa de transición: las fábricas, la tierra y el capital pasan a ser de todos."
+      },
+      {
        "rel": "lleva a la",
        "t": "Sociedad sin clases",
-       "d": "Comunismo: fin de la explotación y de la alienación."
+       "d": "Comunismo: fin de la explotación y de la alienación. Sin clases que someter, el Estado se extingue."
       }
      ]
     }
@@ -838,6 +1654,11 @@ const ESQUEMAS = {
      "de": "La dialéctica",
      "rel": "se vuelve",
      "a": "Lucha de clases"
+    },
+    {
+     "de": "Lucha de clases",
+     "rel": "despierta la",
+     "a": "Conciencia de clase"
     },
     {
      "de": "El valor-trabajo",
@@ -4519,9 +5340,19 @@ const ESQUEMAS = {
        "d": "Siempre hay opción: no elegir ya es una elección."
       },
       {
+       "rel": "se vive como",
+       "t": "Angustia, desamparo y desesperación",
+       "d": "Respondo ante todos, nadie elige por mí y no hay garantías."
+      },
+      {
        "rel": "se huye con",
        "t": "La mala fe",
        "d": "Autoengaño: «yo soy así», «no tuve opción»."
+      },
+      {
+       "rel": "se asume con",
+       "t": "El compromiso",
+       "d": "Responsabilidad ante los demás y valores que se crean al actuar."
       }
      ]
     },

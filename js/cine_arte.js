@@ -87,6 +87,21 @@ const CINE = [
   "trampa": "La novela de Golding es ficción: en un caso real, seis chicos tonganos náufragos en la isla de ʻAta (1965-1966) cooperaron durante más de un año. Contrastar la ficción con el caso real."
  },
  {
+  "tema": "hf-contrato",
+  "kind": "cine",
+  "t": "Cromwell",
+  "year": 1970,
+  "autor": "Ken Hughes",
+  "q": "Un Parlamento contra su rey: ¿de dónde sale el derecho a mandar? Es la guerra civil que hizo pensar a Hobbes.",
+  "esc": "El juicio y la ejecución de Carlos I (1649), que no reconoce a sus jueces.",
+  "pregs": [
+   "El rey dice que ningún tribunal puede juzgarlo. ¿Con qué idea del poder habla? ¿Qué le contestaría Locke?",
+   "Hobbes vio en esa guerra la prueba de que hace falta un poder fuerte. ¿Le da la razón la película?",
+   "Cromwell combate a un rey y acaba gobernando casi como uno. ¿Qué límites debería tener quien manda en nombre del pueblo?"
+  ],
+  "trampa": "No es un documental: cambia hechos y da a Cromwell un papel mayor del que tuvo al principio. Contrasta al menos un dato con un libro de historia."
+ },
+ {
   "tema": "hf-sospecha",
   "kind": "cine",
   "t": "Tiempos modernos",
@@ -315,6 +330,21 @@ const CINE = [
   "trampa": "El mito del telescopio que nadie quiso mirar simplifica una polémica real, con argumentos técnicos en los dos bandos."
  },
  {
+  "tema": "hf-modernidad",
+  "kind": "cine",
+  "t": "Giordano Bruno",
+  "year": 1973,
+  "autor": "Giuliano Montaldo",
+  "q": "Un filósofo ante la Inquisición: ¿puede una idea ser un delito?",
+  "esc": "Los interrogatorios de Bruno, que acaba negándose a retractarse, y su muerte en la hoguera en Roma (1600).",
+  "pregs": [
+   "¿Qué temen sus jueces: una teoría sobre el universo, una idea de Dios o a un hombre que no obedece?",
+   "Bruno no se retracta; Galileo, treinta y tres años después, sí. ¿Quién hizo mejor? Da una razón a favor de cada uno.",
+   "Sócrates tampoco quiso salvarse callando. ¿En qué se parecen los dos procesos y en qué no?"
+  ],
+  "trampa": "«A Bruno lo quemaron por defender a Copérnico.» Las acusaciones eran sobre todo religiosas (la Trinidad, Cristo, las almas), aunque también contaba su idea de infinitos mundos. No es un caso simple de ciencia contra fe."
+ },
+ {
   "tema": "hf-racionalismo",
   "kind": "cine",
   "t": "Abre los ojos",
@@ -389,6 +419,50 @@ const CINE = [
    "Consciente, preconsciente e inconsciente: ¿cómo funciona el sueño como «realización de deseos»?"
   ],
   "trampa": "La cura en una noche es cine: para Freud la interpretación es larga y el analista no «adivina»."
+ },
+ {
+  "tema": "hf-sospecha",
+  "kind": "cine",
+  "t": "El acorazado Potemkin",
+  "year": 1925,
+  "autor": "Serguéi M. Eisenstein",
+  "q": "Un motín de marineros contado como despertar de un pueblo: ¿el cine muestra la historia o la fabrica?",
+  "esc": "La escalera de Odesa: los soldados bajan disparando y un cochecito de bebé rueda entre la gente.",
+  "pregs": [
+   "¿Hay un protagonista, o lo es la multitud? ¿Qué cambia eso?",
+   "La película se hizo por encargo, para el aniversario de la revolución de 1905. ¿Puede ser a la vez arte y propaganda? Da un argumento de cada lado.",
+   "Relaciona el paso de la queja por la carne podrida a la rebelión con la conciencia de clase en Marx."
+  ],
+  "trampa": "Tomarla como un documental: el motín de 1905 existió, pero la matanza de la escalera, tal como se ve, es una creación de Eisenstein."
+ },
+ {
+  "tema": "hf-sospecha",
+  "kind": "cine",
+  "t": "El enigma de Gaspar Hauser",
+  "year": 1974,
+  "autor": "Werner Herzog",
+  "q": "Un joven criado en un sótano aparece en Núremberg en 1828: ¿qué queda del ser humano sin lengua ni sociedad?",
+  "esc": "Un profesor le plantea un problema de lógica con un pueblo de mentirosos, y Gaspar da una solución que el profesor no acepta.",
+  "pregs": [
+   "¿Por qué rechaza el profesor la respuesta? ¿Es una respuesta mala o solo distinta?",
+   "¿La educación hace más libre a Gaspar o lo domestica? Argumenta.",
+   "Compáralo con el niño de las tres transformaciones de Nietzsche: ¿en qué se parecen y en qué no?"
+  ],
+  "trampa": "Ver en Gaspar un «estado natural» puro: también su encierro fue obra de otras personas. Además, la historia real sigue llena de dudas."
+ },
+ {
+  "tema": "hf-existencialismo",
+  "kind": "cine",
+  "t": "La peste",
+  "year": 1992,
+  "autor": "Luis Puenzo",
+  "q": "Una ciudad cerrada por la epidemia, a partir de la novela de Camus: ¿cómo se vive cuando el mal no tiene explicación?",
+  "pregs": [
+   "¿Qué hace cada personaje ante la peste: huir, aprovecharse, rezar, ayudar?",
+   "El médico lucha sabiendo que nunca vencerá del todo. ¿Es absurdo o es digno? Argumenta.",
+   "Relaciónalo con Sísifo y con la rebelión en Camus."
+  ],
+  "trampa": "Quedarse en la enfermedad: en la novela de Camus (1947), la peste se lee también como imagen de la ocupación nazi."
  },
  {
   "tema": "hf-existencialismo",

@@ -1076,7 +1076,7 @@ const POLEMICAS = [
   },
   "fuerte_a": "Sin entender cómo funciona la producción, cualquier reforma es un parche: mientras unos posean los medios de producción y otros solo su trabajo, el intercambio seguirá siendo desigual. Y sin poder político organizado, los trabajadores quedan desarmados frente a un Estado que sí está organizado.",
   "fuerte_b": "Bakunin respondió que toda dictadura solo busca perpetuarse y que la libertad solo se crea con libertad. Si los dirigentes obreros llegan al poder, dejan de ser obreros y pasan a mirar al pueblo desde arriba.",
-  "desenlace": "Proudhon no respondió en público a Marx. En el congreso de La Haya (septiembre de 1872) la Internacional expulsó a Bakunin y a su colaborador Guillaume, y la organización se partió en una rama marxista y otra antiautoritaria. La discusión entre socialismo de Estado y anarquismo siguió durante todo el siglo XX.",
+  "desenlace": "Proudhon no respondió en público a Marx. En el congreso de La Haya (septiembre de 1872) la Internacional expulsó a Bakunin y a su colaborador Guillaume, y la organización se partió en una rama marxista y otra antiautoritaria. La discusión entre socialismo de Estado y anarquismo siguió durante todo el siglo XX. Marx resumió su postura en una carta a Friedrich Bolte (23 de noviembre de 1871): las sectas socialistas tuvieron su razón de ser mientras los trabajadores no podían organizarse por sí mismos; cuando ya pueden, estorban. Para Bakunin, en cambio, el estorbo era un Consejo General que dirigía a todos desde Londres.",
   "trucos": "Para expulsar a Bakunin se usó, además de la acusación de dirigir una sociedad secreta dentro de la Internacional, una carta amenazante de Necháyev sobre un adelanto que Bakunin había cobrado por traducir El capital; según el historiador Paul Avrich, Bakunin no sabía que esa carta se había enviado. Bakunin, por su parte, atacó a Marx con insultos personales, algunos antisemitas, como en su carta a los compañeros de la Federación del Jura (febrero-marzo de 1872).",
   "fuentes": [
    {
@@ -1090,6 +1090,10 @@ const POLEMICAS = [
    {
     "t": "Marxists Internet Archive, Bakunin, Statism and Anarchy (1873)",
     "url": "https://www.marxists.org/reference/archive/bakunin/works/1873/statism-anarchy.htm"
+   },
+   {
+    "t": "Marxists Internet Archive, Marx, carta a Friedrich Bolte (23 de noviembre de 1871)",
+    "url": "https://www.marxists.org/archive/marx/works/1871/letters/71_11_23.htm"
    }
   ]
  },

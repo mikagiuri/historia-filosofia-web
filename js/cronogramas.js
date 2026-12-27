@@ -782,6 +782,9 @@ const CRONOGRAMAS = [
    },
    {
     "name": "Pensamiento político"
+   },
+   {
+    "name": "Acontecimientos"
    }
   ],
   "axes": [
@@ -919,6 +922,81 @@ const CRONOGRAMAS = [
     "end": 1342,
     "note": "El defensor de la paz",
     "grp": 5
+   },
+   {
+    "name": "Cristianismo, oficial",
+    "start": 380,
+    "note": "Edicto de Tesalónica, del emperador Teodosio I",
+    "grp": 6
+   },
+   {
+    "name": "Saqueo de Roma",
+    "start": 410,
+    "note": "Agustín responde con La ciudad de Dios",
+    "grp": 6
+   },
+   {
+    "name": "Cae Roma de Occidente",
+    "start": 476,
+    "note": "Final del Imperio romano de Occidente",
+    "grp": 6
+   },
+   {
+    "name": "Regla de san Benito",
+    "start": 530,
+    "note": "Hacia el 530: la base de los monasterios de Occidente",
+    "grp": 6
+   },
+   {
+    "name": "El islam, en la Península",
+    "start": 711,
+    "note": "Comienza al-Ándalus",
+    "grp": 6
+   },
+   {
+    "name": "Carlomagno, emperador",
+    "start": 800,
+    "note": "Escuelas, latín cuidado y copia de libros en todo su reino",
+    "grp": 6
+   },
+   {
+    "name": "Cisma de Oriente",
+    "start": 1054,
+    "note": "Se separan las Iglesias de Roma y de Constantinopla",
+    "grp": 6
+   },
+   {
+    "name": "Cruzadas",
+    "start": 1096,
+    "end": 1291,
+    "note": "De la primera cruzada a la pérdida de Acre",
+    "grp": 6
+   },
+   {
+    "name": "Universidad de París",
+    "start": 1215,
+    "note": "Año de sus estatutos; ya enseñaba antes",
+    "grp": 6
+   },
+   {
+    "name": "Condena de París",
+    "start": 1277,
+    "note": "El obispo Tempier condena 219 tesis",
+    "grp": 6
+   },
+   {
+    "name": "Los papas, en Aviñón",
+    "start": 1309,
+    "end": 1377,
+    "note": "El papado deja Roma",
+    "grp": 6
+   },
+   {
+    "name": "Peste negra",
+    "start": 1347,
+    "end": 1351,
+    "note": "Muere una parte enorme de la población europea",
+    "grp": 6
    }
   ],
   "events": [],
