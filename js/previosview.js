@@ -2,7 +2,7 @@
 /* ===== Conocimientos previos (01-11, sesión 110; MUESTRA, solo web local) ===== depende de: previos.js (PREVIOS), theory.js
    Un cuestionario corto por puente sobre lo que el alumnado debería traer del curso anterior. Se abre en una ventana
    superpuesta (<dialog>), así que no desplaza el contenido del tema (regla 4.1 de docs/35). Dos puertas:
-   la caja del puente («Lo volverás a ver en 2.º» / «Ya lo viste en 1.º», itinerario.js) y el índice del tema de destino
+   la caja del puente («En Historia de la Filosofía de 2.º» / «En Filosofía de 1.º», itinerario.js) y el índice del tema de destino
    (theoryview.js). Dos modos: «En clase» (sin pistas, letra grande para proyectar) y «Por mi cuenta» (con pistas
    graduadas y remisión al apartado del curso anterior). El resultado se guarda en este navegador (aula-previos-<clave>). */
 (function(){
@@ -10,13 +10,13 @@
   /* textos de interfaz: cadenas enteras (así los traduce web_i18n/ui/<lang>.json) */
   const TX = {
     titulo: "Conocimientos previos", boton: "¿Qué recuerdas? Cuestionario previo",
-    toc1: "Antes de empezar: ¿qué recuerdas de 1.º?", toc4: "Antes de empezar: ¿qué recuerdas de 4.º ESO?",
-    elige: "Hay un cuestionario por cada tema del curso anterior que enlaza con este. Elige uno o hazlos todos juntos.",
+    toc1: "Antes de empezar: ¿qué recuerdas?", toc4: "Antes de empezar: ¿qué recuerdas?",
+    elige: "Hay un cuestionario por cada tema que enlaza con este. Elige uno o hazlos todos juntos.",
     todos: "Todos juntos", modo: "¿Cómo lo vais a hacer?",
     grupo: "En clase, en grupo", grupoD: "Sin pistas y con letra grande, para proyectar. Se responde entre todos y se corrige al momento.",
-    solo: "Por mi cuenta, con pistas", soloD: "Cada pregunta tiene pistas de una en una y te dice dónde lo viste. Pide solo las que necesites.",
+    solo: "Por mi cuenta, con pistas", soloD: "Cada pregunta tiene pistas de una en una y te dice en qué apartado se explica. Pide solo las que necesites.",
     preg: "Pregunta {n} de {t}", pista: "Necesito una pista", otra: "Otra pista", pistaN: "Pista {n}",
-    donde: "¿Dónde lo vi?", lovi: "Lo viste en", noEs: "No es esa. Pide una pista o vuelve a intentarlo.",
+    donde: "¿Dónde se explica?", lovi: "Se explica en", noEs: "No es esa. Pide una pista o vuelve a intentarlo.",
     mostrar: "Mostrar la respuesta", sig: "Siguiente", fin: "Ver el resultado", cerrar: "Cerrar",
     repetir: "Volver a empezar", otroModo: "Cambiar de modo",
     resSolo: "{p} de {m} puntos", resGrupo: "{p} de {t} acertadas a la primera",

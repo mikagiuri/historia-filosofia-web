@@ -843,7 +843,7 @@ const CITAS = [
   "id": "jaspers",
   "img": "media/retratos/citas/jaspers.jpg",
   "sen": "Jaspers dice que la filosofía no es un saber acabado, sino un camino: lo esencial es seguir preguntando, porque cada respuesta abre nuevas preguntas.",
-  "uso": "Para presentar qué es la filosofía al comienzo del curso, o en una disertación sobre la diferencia entre filosofía y ciencia."
+  "uso": "Para presentar qué es la filosofía, o en una disertación sobre la diferencia entre filosofía y ciencia."
  },
  {
   "c": "Los filósofos no han hecho más que interpretar de diversos modos el mundo; de lo que se trata es de transformarlo.",

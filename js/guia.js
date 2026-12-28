@@ -1,9 +1,9 @@
 /* ===== Guía «Cómo usar la web» (13-10-2026; menú al día el 21-10-2026: Étimos, Lógica como pestaña propia, Adagios|Frases; 22-10: Pilares en Estudiar, Lógica fuera del menú de HF, Épocas fuera del de 1.º, Taller de Hegel en Talleres de HF; 25-10: Esquemas en Estudiar, Pilares y Étimos en Historia, Prepara PAU con índice de 6 grupos, diccionario dentro del texto, portada de 1.º por bloques; 01-11: portada de HF con bloques plegables por época (v292) y Tema 2 de 1.º reordenado (v293) en la captura 01; cada curso con su guía y su PDF, sin mencionar el otro curso) =====
    Contenido de la sección #guia (la pinta guiaview.js): la versión web del tutorial en PDF para el alumnado
-   (lab_iesmdb\1_vivo\proyectos\tutorial_web_alumnado: tutorial_aula_de_filosofia_hf.typ y _fil.typ, uno por curso). Una sola lista de bloques para las dos materias de Bachillerato; los
+   (documentación interna: tutorial_aula_de_filosofia_hf.typ y _fil.typ, uno por curso). Una sola lista de bloques para las dos materias de Bachillerato; los
    que solo valen para una llevan `solo: "hf"` o `solo: "fil"`. Las capturas están en media/guia/<materia>/ (y en
    media/guia/<materia>/eu/ las de la web en euskera, desde el 19-10), en MODO NOCHE; las rehace
-   lab_iesmdb\1_vivo\proyectos\tutorial_web_alumnado\scripts\capturas_web_noche.js + png_a_webp.py (la 01, con un bloque
+   documentación interna + png_a_webp.py (la 01, con un bloque
    abierto, la hace capturas_web_noche_v2.js con el modo «01», desde el 01-11). Si cambia el menú, hay que rehacerlas.
    Tipos de bloque (campo `type`, que no se traduce): h (apartado), p (párrafo), img (captura: src, cap y w = "menu" | "movil"), list (filas con
    nombre, texto y la vista que abre), tip (consejo), warn (aviso), steps (pasos numerados).
@@ -23,7 +23,7 @@ const GUIA = {
   pdf: {},   // un PDF por curso (01-11-2026)
   bloques: [
     { type: "h", x: "Antes de empezar" },
-    { type: "p", x: "La web reúne en un solo sitio todo lo que trabajamos en clase: la teoría de cada tema, resúmenes, tarjetas de repaso, cuestionarios, ejercicios, juegos y todo lo necesario para los exámenes." },
+    { type: "p", x: "La web reúne en un solo sitio materiales para estudiar filosofía: la teoría de cada tema, resúmenes, tarjetas de repaso, cuestionarios, ejercicios y juegos." },
     { type: "p", x: "<strong>No hace falta registrarse</strong> ni instalar nada, y está en cinco lenguas: castellano, euskera, francés, inglés y árabe. <strong>Tu avance se guarda en tu navegador</strong>: las tarjetas que ya sabes y tu mejor puntuación en los cuestionarios. No se guarda en ningún servidor ni lo ve nadie más." },
     { type: "warn", x: "Como el avance se guarda en el navegador, si cambias de dispositivo o borras los datos de navegación, empiezas de cero. El contenido, en cambio, sigue siempre ahí." },
     { type: "p", x: "Las primeras pestañas del menú son las imprescindibles: <strong>Estudiar</strong> (la teoría y lo que te ayuda a aprenderla), <strong>Practicar</strong> (comprobar lo que sabes y entrenar) y <strong>PAU</strong> (el examen, los textos y la escritura). Tras una línea vienen las complementarias: <strong>Historia</strong> (el contexto de los filósofos, con los Pilares y los Étimos) y <strong>Juegos</strong>. El <strong>Rincón de lógica</strong> no tiene pestaña en esta web: lo abren los enlaces de los temas que lo usan.", solo: "hf" },
@@ -79,7 +79,7 @@ const GUIA = {
     { type: "img", src: "03_menu_practicar.webp", cap: "El menú «Practicar».", w: "menu" },
     { type: "list", rows: [
       { nombre: "Cuestionarios", texto: "Preguntas tipo test con corrección al instante y la explicación de cada respuesta. Se guarda tu mejor puntuación. Arriba, el botón Retos: preguntas contra el reloj, con puntos por velocidad y por racha.", view: "cuestionarios" },
-      { nombre: "Pistas", texto: "Preguntas clave del temario para responder por tu cuenta, con pistas que se destapan de una en una, de la más vaga a la que casi te da la respuesta.", view: "pistas" },
+      { nombre: "Pistas", texto: "Preguntas clave para responder por tu cuenta, con pistas que se destapan de una en una, de la más vaga a la que casi te da la respuesta.", view: "pistas" },
       { nombre: "Rescritura", texto: "Aprende a explicar un texto con tus palabras: sin copiarlo, sin limitarte a cambiar palabras por sinónimos y sin contar otra cosa.", view: "rescritura" },
       { nombre: "Debatir", texto: "Cuatro maneras de entrenar la argumentación, con sus botones arriba: Dilemas (elige entre dos cosas que importan y da tu razón), Polémicas (filósofos de la misma época que se enfrentaron de verdad), Duelo (debate contra el ordenador) y Nudos (descubre dónde chocan tus propias opiniones).", view: "dilemas" }
     ] },
@@ -105,7 +105,7 @@ const GUIA = {
     { type: "img", src: "04_menu_tercera.webp", cap: "El menú «Razonar y escribir».", w: "menu", solo: "fil" },
     { type: "list", solo: "fil", rows: [
       { nombre: "Disertaciones", texto: "La disertación breve: el método paso a paso, modelos resueltos y preguntas para practicar.", view: "disertaciones" },
-      { nombre: "Lecturas", texto: "Textos breves de autores clásicos y actuales, uno o dos por tema, para leer en clase y preparar la disertación.", view: "lecturas" }
+      { nombre: "Lecturas", texto: "Textos breves de autores clásicos y actuales, uno o dos por tema, para leer y preparar la disertación.", view: "lecturas" }
     ] },
 
     { type: "h", x: "Historia" },
@@ -113,7 +113,7 @@ const GUIA = {
     { type: "list", rows: [
       { nombre: "Épocas", texto: "Fichas de cada época: cómo eran la sociedad, la política, la ciencia y el arte, y cómo se imaginaba el cosmos. Arriba, los botones Cronogramas y Genealogías.", view: "epocas", solo: "hf" },
       { nombre: "Cronogramas", texto: "Líneas de tiempo: quién vivió a la vez que quién.", view: "cronogramas", solo: "hf" },
-      { nombre: "Biografías", texto: "Las biografías de los pensadores que aparecen en la teoría: quiénes fueron, qué pensaron y en qué temas los estudiamos. Arriba, los botones Perseguidos (filósofos y científicos a los que su manera de pensar les costó la vida, la libertad o la patria) y Comunidades (escuelas y grupos de pensadores).", view: "biografias" },
+      { nombre: "Biografías", texto: "Las biografías de los pensadores que aparecen en la teoría: quiénes fueron, qué pensaron y en qué temas aparecen. Arriba, los botones Perseguidos (filósofos y científicos a los que su manera de pensar les costó la vida, la libertad o la patria) y Comunidades (escuelas y grupos de pensadores).", view: "biografias" },
       { nombre: "Adagios", texto: "Lemas latinos y griegos que los filósofos llevan siglos citando, y cuándo usarlos. Arriba, el botón <strong>Frases</strong>: frases célebres de los pensadores, con lo que quieren decir y cuándo usarlas.", view: "adagios" },
       { nombre: "Galería", texto: "Imágenes por autor y tema; púlsalas para verlas a pantalla completa.", view: "galeria" },
       { nombre: "Pilares", texto: "Los grandes conceptos (razón, idea, causa) en diez peldaños, de la palabra de todos los días al debate de hoy. Cada peldaño corrige al anterior y pide trabajo: aplicar la idea a un caso, enlazarla con lo que ya has subido y comprobar si la has entendido. Marca los peldaños que superes: se guarda solo en tu navegador.", view: "pilares" },
@@ -165,8 +165,8 @@ const GUIA = {
       { nombre: "¿Necesito una cuenta?", texto: "No. La web es abierta y no pide ningún dato." },
       { nombre: "¿Dónde se guarda mi avance?", texto: "Solo en tu navegador. Si cambias de dispositivo o borras los datos de navegación, se pierde." },
       { nombre: "¿Puedo imprimir un tema?", texto: "Sí: abre el tema, pulsa «Ver el tema entero» y usa la opción de imprimir del navegador." },
-      { nombre: "¿La web sustituye a las clases o al libro?", texto: "No. Es un apoyo para estudiar y repasar lo que trabajamos en clase." },
-      { nombre: "He encontrado un error", texto: "Díselo a tu profesor o profesora: la web se corrige y crece durante todo el curso." }
+      { nombre: "¿La web sustituye a las clases o al libro?", texto: "No. Es un apoyo para estudiar y repasar." },
+      { nombre: "He encontrado un error", texto: "Díselo a tu profesor o profesora: la web se corrige y crece continuamente." }
     ] }
   ]
 };

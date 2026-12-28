@@ -2,7 +2,7 @@
 /* ===== El universo aristotélico (19-10, Bachillerato) =====
    Unidad transversal de biología, química, física y filosofía, con el patrón del Taller de Leibniz:
    la prosa aquí (UNIVERSO) y las piezas interactivas en universoview.js. Plan y fuentes en
-   lab_iesmdb\encargos\plan_universo_aristotelico_2026-10-19.md; imágenes y créditos en
+   documentación interna; imágenes y créditos en
    recursos\imagenes_museos\universo_aristotelico\ (manifest.json) y web/media/galeria_museo/universo/.
    Referencias comprobadas: Sobre la generación y la corrupción II 3, 330b3-5 y 331a4-6 (C. Mirrione, Peitho 2021;
    trad. de H. H. Joachim, 1922); J. de Acosta, Historia natural y moral de las Indias (1590), libro II, cap. IX

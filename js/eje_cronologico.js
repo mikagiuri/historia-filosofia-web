@@ -5,7 +5,7 @@ const EJE_CRONOLOGICO = {
  "title": "Historia de la Filosofía",
  "sub": "Periodos, acontecimientos y autores",
  "txt": {
-  "filtro": "Eje del curso",
+  "filtro": "Eje general",
   "siglos": "Siglos",
   "evento": "Acontecimiento que lo abre",
   "reps": "Representantes",

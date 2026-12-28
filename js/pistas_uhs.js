@@ -1001,7 +1001,7 @@ const PISTAS = [
   "unidad": "hf-fe-razon",
   "materia": "Filosofía · Agustín de Hipona",
   "titulo": "Si Dios es bueno, ¿de dónde viene el mal?",
-  "lede": "La pregunta que acompañó a Agustín media vida y una de las más preguntadas del temario. Pide solo las pistas que necesites.",
+  "lede": "La pregunta que acompañó a Agustín media vida y una de las más preguntadas del temario de la PAU. Pide solo las pistas que necesites.",
   "ciclos": [
    {
     "fase": "Fase 1 · Recuperación",

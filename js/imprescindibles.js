@@ -1077,7 +1077,7 @@ const IMPRESCINDIBLES = {
  "temasHf": {
   "1": [
    3,
-   "Saber del decreto sin asterisco: punto de partida del curso"
+   "Saber del decreto sin asterisco"
   ],
   "2": [
    3,

@@ -1,7 +1,7 @@
 "use strict";
 /* ===== El arte de la palabra: poética, retórica y tópicos (19-10, Bachillerato) =====
    Unidad transversal de literatura, humanidades y filología clásica, con el patrón del Universo aristotélico:
-   la prosa aquí (PALABRA) y las piezas en palabraview.js. Plan: lab_iesmdb\encargos\plan_arte_de_la_palabra_2026-10-19.md.
+   la prosa aquí (PALABRA) y las piezas en palabraview.js. Plan: documentación interna
    Imágenes y créditos en recursos\imagenes_museos\arte_palabra\ (manifest.json) y web/media/galeria_museo/palabra/.
    Citas comprobadas en el griego de Perseus (canonical-greekLit, numeración Bekker), en traducción propia:
    Retórica I 1, 1354a1; I 2, 1356a1-4; I 3, 1358b6-8; II 23, 1397b12-13; III 13, 1414a30-32. Poética 4, 1448b5-8; 5, 1449b12-13;
