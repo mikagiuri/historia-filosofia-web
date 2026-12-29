@@ -5,7 +5,14 @@
      titulo, intro, nota   textos de la ficha (notaFronteras: la frase sobre las fronteras de la época, que va justo bajo el mapa) (se traducen: este fichero está en DATA_FILES de web_i18n/i18n_lib.js)
      marco                 [lonO, latS, lonE, latN] del mapa
      detalle               recuadro ampliado para las paradas que caen muy juntas: su marco, dónde se dibuja (en: esquina de
-                           arriba a la izquierda, en partes del ancho y del alto del mapa) y qué parte del ancho ocupa
+                           arriba a la izquierda, en partes del ancho y del alto del mapa) y qué parte del ancho ocupa.
+                           (16-11) Puede ser una lista de recuadros (Rousseau: París y Saboya con Suiza); cada parada o rótulo dice
+                           en cuál va: det: true, el primero; det: 2, el segundo. Con «lagos»: true, el recuadro pinta
+                           también los lagos (el Lemán)
+     detalle               … (29-12) con «debajo»: true, el recuadro va en una franja bajo el mapa y no encima de él (de «en» solo
+                           cuenta el primer número, su sitio a lo ancho): para cuando taparía trayectos o rótulos (Rousseau)
+     agrupar               (opcional, con «detalle») true: en el mapa general, las paradas de cada recuadro son un solo nudo con sus
+                           números, y los trayectos van de nudo a nudo; los de dentro de un recuadro se dibujan solo en él
      fronteras             año de las fronteras del mapa: las de la época del pensador, no las de hoy. Qué formaba cada
                            estado ese año está en tools/fronteras_epoca.js (si el año no está allí, hay que añadirlo).
                            La ficha lo dice («Fronteras de 1880»); lo que haga falta aclarar va en «nota».
@@ -191,6 +198,97 @@ const LUGARES = {
      "t": "Sus años más tranquilos, en dos aldeas de la costa de Holanda. Publica <em>Los principios de la filosofía</em> (1644), dedicados a la princesa Isabel de Bohemia; de las cartas que se cruza con ella nace <em>Las pasiones del alma</em> (1649). Desde aquí hace tres viajes a Francia." },
    { "lugar": "Estocolmo", "fechas": "1649-1650", "lon": 18.069, "lat": 59.329,
      "t": "Llega en octubre de 1649, invitado por la reina Cristina de Suecia, que quiere recibir sus lecciones de filosofía a las cinco de la mañana, en pleno invierno. A los pocos meses enferma de pulmonía y muere el 11 de febrero de 1650. Sus restos se trasladaron a París años después." }
+  ]
+ },
+ "hume": {
+  "titulo": "Los lugares de Hume",
+  "intro": "Hume nació y murió en Edimburgo, pero los años decisivos los pasó fuera: escribió su primera obra en un pueblo de Francia, la publicó en Londres y, ya famoso, fue diplomático en París, donde los salones lo recibieron como a una celebridad. Entre viaje y viaje volvía siempre a Escocia.",
+  "nota": "La línea sigue el orden del viaje y simplifica mucho. Las largas temporadas en Ninewells, la finca familiar cerca de la frontera inglesa, van aquí con Edimburgo. Faltan, entre otros, el año que pasó en Reims (1734-1735), el que fue preceptor de un joven marqués cerca de Londres (1745-1746) y la expedición militar a la costa de Bretaña en la que hizo de secretario del general St. Clair (1746). En 1748, camino de Turín, la misión diplomática pasó por La Haya y por Viena.",
+  "notaFronteras": "Las fronteras son las de hacia 1760, en plena guerra de los Siete Años. Inglaterra y Escocia formaban desde 1707 un solo reino, Gran Bretaña, que tenía el mismo rey que Irlanda. Alemania e Italia no existían como estados: el Sacro Imperio Romano Germánico (aquí en un solo color) reunía cientos de principados, entre ellos Prusia y Austria, y Turín era la capital del reino de Cerdeña, de la casa de Saboya. Los Países Bajos del sur, la Bélgica de hoy, eran de Austria.",
+  "marco": [-7.2, 44.2, 10.6, 57.0],
+  "fronteras": 1760,
+  "ruta": [1, 2, 3, 4, 1, 5, 1, 6, 4, 1],
+  "curvas": { "1>6": -0.3 },
+  "rotulos": [
+   { "t": "Reino de Gran Bretaña", "tipo": "pais", "lon": -1.3, "lat": 53.0, "partir": true },
+   { "t": "Irlanda", "tipo": "menor", "lon": -6.75, "lat": 53.55 },
+   { "t": "Reino de Francia", "tipo": "pais", "lon": 2.6, "lat": 46.6, "partir": true },
+   { "t": "Provincias Unidas", "tipo": "menor", "lon": 5.6, "lat": 52.3, "partir": true },
+   { "t": "Países Bajos austriacos", "tipo": "menor", "lon": 4.6, "lat": 50.55, "partir": true },
+   { "t": "Sacro Imperio Romano Germánico", "tipo": "pais", "lon": 7.5, "lat": 49.3, "partir": true },
+   { "t": "Confederación Suiza", "tipo": "menor", "lon": 8.2, "lat": 46.85, "partir": true },
+   { "t": "Reino de Cerdeña", "tipo": "menor", "lon": 7.3, "lat": 44.55 },
+   { "t": "Dinamarca", "tipo": "menor", "lon": 9.3, "lat": 56.2 },
+   { "t": "Mar del Norte", "tipo": "mar", "lon": 3.0, "lat": 55.3 },
+   { "t": "Mar de Irlanda", "tipo": "mar", "lon": -4.85, "lat": 53.85, "partir": true },
+   { "t": "Canal de la Mancha", "tipo": "mar", "lon": -2.5, "lat": 50.0, "partir": true },
+   { "t": "Golfo de Vizcaya", "tipo": "mar", "lon": -4.5, "lat": 45.6, "partir": true }
+  ],
+  "paradas": [
+   { "lugar": "Edimburgo", "fechas": "1711-1734, 1751-1763 y 1769-1776", "lon": -3.188, "lat": 55.953,
+     "t": "Nace el 26 de abril de 1711 (el 7 de mayo, según el calendario de hoy) en una familia de la pequeña nobleza escocesa, y se cría en Ninewells, la finca familiar. Entra muy joven en la universidad, que deja sin terminar. Sus ideas religiosas le cierran la cátedra de Edimburgo (1745) y la de Glasgow (1752). De 1752 a 1757 es bibliotecario de la Facultad de Abogados y escribe la <em>Historia de Inglaterra</em> (1754-1762). Vive aquí sus últimos años, en la Ciudad Nueva, y muere el 25 de agosto de 1776." },
+   { "lugar": "Bristol", "fechas": "1734", "lon": -2.588, "lat": 51.454,
+     "t": "Tras unos años de estudio solitario que lo dejan agotado, prueba suerte en el comercio: entra como empleado en la casa de un comerciante de azúcar. Aguanta unos meses y decide irse a Francia, donde la vida es barata, para dedicarse solo a la filosofía." },
+   { "lugar": "La Flèche", "fechas": "1735-1737", "lon": -0.075, "lat": 47.699,
+     "t": "Tras un año en Reims, se instala en este pueblo de Anjou, junto al colegio de los jesuitas en el que había estudiado Descartes, y discute con los padres en su biblioteca. Aquí escribe la mayor parte del <em>Tratado de la naturaleza humana</em>, antes de cumplir los veintiséis años." },
+   { "lugar": "Londres", "fechas": "1737-1739 y 1766-1769", "lon": -0.128, "lat": 51.507,
+     "t": "Busca editor para el <em>Tratado</em>, que sale sin nombre de autor en 1739 (el último libro, en 1740). Según él mismo, «nació muerto de la imprenta»: apenas tuvo lectores. Vuelve en 1766 desde París con Rousseau, que pronto rompe con él y lo acusa de conspirar en su contra; en 1767-1768 es subsecretario de Estado del Gobierno británico." },
+   { "lugar": "Turín", "fechas": "1748", "lon": 7.687, "lat": 45.070,
+     "t": "Como secretario del general St. Clair, acompaña una misión diplomática y militar a las cortes de Viena y de Turín, vestido con uniforme de oficial. Mientras está fuera se publica en Londres la obra que rehace la primera parte del <em>Tratado</em>: la que desde 1758 se llama <em>Investigación sobre el entendimiento humano</em>." },
+   { "lugar": "París", "fechas": "1763-1766", "lon": 2.352, "lat": 48.857,
+     "t": "Llega como secretario del embajador británico, lord Hertford, y en 1765 queda unos meses al frente de la embajada. Los salones lo reciben como a una celebridad, «le bon David», y trata a Diderot, a D'Alembert y al barón d'Holbach. Al volver, en enero de 1766, se lleva a Inglaterra a Rousseau, perseguido en Francia y en Suiza." }
+  ]
+ },
+ "rousseau": {
+  "titulo": "Los lugares de Rousseau",
+  "intro": "Rousseau firmaba «ciudadano de Ginebra», pero dejó su ciudad a los quince años y vivió casi siempre de paso. Saboya, París y Venecia lo formaron; la condena de sus libros, en 1762, lo convirtió en un fugitivo que fue de Suiza a Inglaterra antes de volver a Francia con un nombre falso.",
+  "nota": "La línea sigue el orden del viaje y simplifica mucho. Entre 1730 y 1731 anduvo errante por Suiza y Francia; en 1740-1741 fue preceptor en Lyon, y entre 1767 y 1770, de vuelta en Francia y con el nombre falso de Renou, vivió en Trye, cerca de Gisors, y en el Delfinado, donde se casó con Thérèse en 1768.",
+  "notaFronteras": "Las fronteras son las de hacia 1760. Ginebra era una pequeña república independiente, aliada de los cantones suizos, y Neuchâtel, un principado del rey de Prusia, también aliado de los suizos. Saboya, con Annecy y Chambéry, y el Piamonte, con Turín, formaban con la isla de Cerdeña el reino del mismo nombre. Italia y Alemania no existían como estados: Venecia era una república, Milán era de Austria y el Sacro Imperio (aquí en un solo color) reunía cientos de principados.",
+  "marco": [-5.7, 44.5, 13.7, 53.7],
+  "fronteras": 1760,
+  "agrupar": true,
+  "detalle": [
+   { "marco": [2.0, 48.62, 2.98, 49.347], "en": [0.02, 0], "debajo": true, "ancho": 0.5 },
+   { "marco": [5.45, 44.93, 7.95, 47.23], "en": [0.55, 0], "debajo": true, "ancho": 0.43, "lagos": true }
+  ],
+  "ruta": [1, 2, 3, 2, 4, 5, 6, 5, 1, 5, 7, 8, 9, 10, 5, 11],
+  "curvas": { "5>6": 0, "6>5": 0.15, "4>5": 0.06, "1>5": 0.06, "10>5": 0.02 },   // para que los trayectos salgan de París bien separados
+  "rotulos": [
+   { "t": "Reino de Gran Bretaña", "tipo": "pais", "lon": -3.3, "lat": 51.5, "partir": true },
+   { "t": "Reino de Francia", "tipo": "pais", "lon": 3.0, "lat": 45.2, "partir": true },
+   { "t": "Provincias Unidas", "tipo": "menor", "lon": 5.7, "lat": 52.4, "partir": true },
+   { "t": "Países Bajos austriacos", "tipo": "menor", "lon": 4.6, "lat": 50.6, "partir": true },
+   { "t": "Sacro Imperio Romano Germánico", "tipo": "pais", "lon": 10.4, "lat": 50.0, "partir": true },
+   { "t": "Confederación Suiza", "tipo": "menor", "lon": 7.2, "lat": 46.62, "partir": true, "det": 2 },
+   { "t": "Reino de Cerdeña", "tipo": "menor", "lon": 7.2, "lat": 45.75, "partir": true, "det": 2 },
+   { "t": "Milán", "tipo": "menor", "lon": 9.25, "lat": 45.45 },
+   { "t": "República de Venecia", "tipo": "menor", "lon": 10.75, "lat": 44.98, "partir": true },
+   { "t": "Mar del Norte", "tipo": "mar", "lon": 3.4, "lat": 53.4 },
+   { "t": "Canal de la Mancha", "tipo": "mar", "lon": -1.8, "lat": 50.1, "partir": true }
+  ],
+  "paradas": [
+   { "lugar": "Ginebra", "det": 2, "fechas": "1712-1728 y 1754", "lon": 6.146, "lat": 46.204,
+     "t": "Nace el 28 de junio de 1712, hijo de un relojero; su madre muere a los pocos días. Su padre le enseña a leer con novelas y con Plutarco, y cuando tiene que huir de la ciudad tras una pelea, el niño queda al cuidado de un pastor en el pueblo de Bossey. Es aprendiz de grabador hasta que, a los quince años, vuelve de un paseo, encuentra cerradas las puertas de la ciudad y decide no regresar. En 1754 vuelve, recupera la fe calvinista y su condición de ciudadano de Ginebra." },
+   { "lugar": "Annecy", "det": 2, "fechas": "1728-1730", "lon": 6.129, "lat": 45.899,
+     "t": "Un párroco lo manda a casa de Françoise-Louise de Warens, una dama convertida al catolicismo que acoge a jóvenes protestantes. Será su protectora y, años después, su amante; él la llama «mamá». Vive con ella, entre idas y venidas, hasta 1730." },
+   { "lugar": "Turín", "det": 2, "fechas": "1728-1729", "lon": 7.687, "lat": 45.070,
+     "t": "Madame de Warens lo envía al hospicio de catecúmenos, donde abjura del calvinismo y se hace católico. Después sirve como lacayo en casas nobles. En las <em>Confesiones</em> cuenta que robó una cinta y acusó del robo a una criada inocente: un remordimiento que no lo dejó nunca." },
+   { "lugar": "Chambéry (Les Charmettes)", "det": 2, "fechas": "1731-1740", "lon": 5.928, "lat": 45.556,
+     "t": "Vuelve con madame de Warens, que vive ahora en Chambéry, la capital de Saboya. En Les Charmettes, una casa de campo a las afueras en la que vive desde 1735 o 1736, pasa los años que llamó los más felices de su vida y se forma solo, leyendo filosofía, ciencias y música." },
+   { "lugar": "París", "fechas": "1742-1743, 1744-1756 y 1770-1778", "lon": 2.352, "lat": 48.857, "det": true,
+     "t": "Llega con un sistema nuevo para escribir la música, que la Academia de Ciencias no acepta. Vive de copiar partituras, conoce a Thérèse Levasseur, su compañera hasta la muerte (los cinco hijos que tienen los deja en el hospicio), y entra en el círculo de Diderot: escribe los artículos de música de la <em>Enciclopedia</em>. Se hace famoso con el <em>Discurso sobre las ciencias y las artes</em> (1750) y publica el <em>Discurso sobre el origen de la desigualdad</em> (1755). Vuelve en 1770 y pasa sus últimos años copiando música y escribiendo las <em>Ensoñaciones del paseante solitario</em>." },
+   { "lugar": "Venecia", "fechas": "1743-1744", "lon": 12.338, "lat": 45.434,
+     "t": "Trabaja como secretario del embajador de Francia, el conde de Montaigu. Descubre la música italiana, que defenderá frente a la francesa. Tras un año de peleas con el embajador, que no le paga, se marcha. Aquí, según las <em>Confesiones</em>, concibe una gran obra sobre las instituciones políticas, de la que saldrá <em>El contrato social</em>." },
+   { "lugar": "Montmorency", "fechas": "1756-1762", "lon": 2.322, "lat": 48.989, "det": true,
+     "t": "Madame d'Épinay le presta una casita en el bosque, el Ermitage; tras romper con ella y con Diderot, se instala en el pueblo. Son sus años más fecundos: <em>Julia, o la nueva Eloísa</em> (1761), <em>El contrato social</em> y el <em>Emilio</em> (1762). El Parlamento de París condena el <em>Emilio</em> por sus ideas religiosas y ordena detenerlo: el 9 de junio de 1762 huye a Suiza." },
+   { "lugar": "Môtiers", "det": 2, "fechas": "1762-1765", "lon": 6.611, "lat": 46.911,
+     "t": "Ginebra también condena sus libros, y Berna lo echa de su territorio. Se refugia en este pueblo del principado de Neuchâtel, cuyo soberano es el rey de Prusia, Federico II. Escribe las <em>Cartas escritas desde la montaña</em> (1764) contra las autoridades de Ginebra. En septiembre de 1765, tras un sermón contra él, los vecinos apedrean su casa de noche." },
+   { "lugar": "Isla de San Pedro", "det": 2, "fechas": "1765", "lon": 7.181, "lat": 47.083,
+     "t": "Pasa seis semanas en esta isla del lago de Biel, entonces de Berna: según la quinta de las <em>Ensoñaciones</em>, los días más felices de su vida, herborizando y dejándose llevar en barca. Berna lo expulsa en octubre." },
+   { "lugar": "Wootton", "fechas": "1766-1767", "lon": -1.835, "lat": 52.998,
+     "t": "Hume lo trae a Inglaterra en enero de 1766 y le consigue una pensión del rey. Se instala en una casa de campo de Staffordshire, Wootton Hall, y empieza las <em>Confesiones</em>. Convencido de que Hume y sus amigos conspiran contra él, rompe con él en público, y en mayo de 1767 vuelve a Francia." },
+   { "lugar": "Ermenonville", "fechas": "1778", "lon": 2.695, "lat": 49.126, "det": true,
+     "t": "En mayo de 1778 acepta la invitación del marqués de Girardin a su parque de Ermenonville, al norte de París. Muere allí el 2 de julio, y lo entierran en la isla de los Álamos, en medio del lago. En 1794, la Revolución lleva sus restos al Panteón de París." }
   ]
  },
  "platon": {

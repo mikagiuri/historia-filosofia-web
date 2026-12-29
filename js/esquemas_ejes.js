@@ -189,7 +189,7 @@ const EA_EJES = {
      "Descartes, Malebranche, Spinoza, Leibniz, Hobbes y La Mettrie; también d'Holbach y, desde el empirismo, Locke.",
      "Tres sustancias (Descartes); Dios, única causa (Malebranche); una sola sustancia, Deus sive Natura (Spinoza); mónadas en armonía preestablecida (Leibniz); solo materia (materialismo).",
      "¿Cuántos tipos de realidad hacen falta para explicar la experiencia? Spinoza escribe su Ética con método geométrico; Locke: tabula rasa, todas las ideas vienen de la experiencia.",
-     "¿Espíritu y libertad o materia y necesidad? Alma libre e inmortal (Descartes); libertad como comprensión de la necesidad (Spinoza); hombre-máquina y determinismo: la libertad, una ilusión.",
+     "¿Espíritu y libertad o materia y necesidad? Alma libre e inmortal (Descartes); libertad como comprensión de la necesidad (Spinoza); hombre-máquina (La Mettrie); determinismo: la libertad, una ilusión (d'Holbach).",
      "Si no hay libertad, ¿tienen sentido la responsabilidad y la justicia? ¿Cárcel u hospital para quien actuó por un tumor cerebral?",
      "La ciencia nueva explica la naturaleza por extensión, movimiento y leyes mecánicas; el materialismo encaja con ella, pero le cuesta explicar la conciencia.",
      "El problema mente-cuerpo llega a hoy: neurociencia, funcionalismo (Putnam, Fodor), la prueba de Turing y la habitación china de Searle."

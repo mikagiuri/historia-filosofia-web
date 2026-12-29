@@ -7,1193 +7,1193 @@ const IMPRESCINDIBLES = {
  "autores": {
   "platon": [
    5,
-   "Lectura PAU (República VII) y eje del bloque A"
+   "Entra en la PAU: se lee el libro VII de la República."
   ],
   "descartes": [
    5,
-   "Lectura PAU (Discurso II-IV); texto del Ej. 1 en la PAU ordinaria 2026"
+   "Entra en la PAU: se lee el Discurso del método, partes II a IV."
   ],
   "kant": [
    5,
-   "Lectura PAU (¿Qué es la Ilustración?); Ilustración y autonomía, lo que más cae"
+   "Entra en la PAU: se lee «¿Qué es la Ilustración?»."
   ],
   "nietzsche": [
    5,
-   "Lectura PAU (Ecce Homo, «Por qué soy un destino»)"
+   "Entra en la PAU: se lee un capítulo de Ecce Homo, «Por qué soy un destino»."
   ],
   "beauvoir": [
    5,
-   "Lectura PAU (El segundo sexo, Conclusión); texto del Ej. 1 en la extraordinaria 2026"
+   "Entra en la PAU: se lee la conclusión de El segundo sexo."
   ],
   "protagoras": [
    4,
-   "Decreto 5*: «los sofistas y Sócrates»; Ej. 3 PAU 2026 (críticas a los sofistas)"
+   "Las críticas a los sofistas ya han salido en la PAU."
   ],
   "gorgias": [
    4,
-   "Sofistas (decreto 5*); mismo Ej. 3 PAU 2026"
+   "Las críticas a los sofistas ya han salido en la PAU."
   ],
   "socrates": [
    4,
-   "Decreto 5* y 8*; intelectualismo moral (disertación PAU 2026) y crítica a los sofistas (Ej. 3 PAU 2026)"
+   "El intelectualismo moral y su crítica a los sofistas ya han salido en la PAU."
   ],
   "aspasia": [
    4,
-   "Nombrada en el decreto (5*); la extraordinaria 2026 pidió «la mujer en la cultura griega y medieval»"
+   "La mujer en la cultura griega ya ha salido en la PAU."
   ],
   "diogenes": [
    4,
-   "P1: figura del cinismo (escuela con asterisco, 10*)"
+   "Es la figura más conocida del cinismo, una de las cuatro escuelas helenísticas."
   ],
   "aristoteles": [
    4,
-   "Decreto 6*-9; contrapunto obligado de Platón en la 1.2 A"
+   "Es el contraste obligado con Platón."
   ],
   "pirron": [
    4,
-   "P1: fundador del escepticismo (escuela con asterisco, 10*)"
+   "Fundó el escepticismo, una de las cuatro escuelas helenísticas."
   ],
   "epicuro": [
    4,
-   "P1: fundador del epicureísmo (escuela con asterisco, 10*); disertaciones sobre la felicidad"
+   "Fundó el epicureísmo, una de las cuatro escuelas helenísticas, y ayuda a escribir sobre la felicidad."
   ],
   "zenon": [
    4,
-   "P1: fundador del estoicismo (escuela con asterisco, 10*)"
+   "Fundó el estoicismo, una de las cuatro escuelas helenísticas."
   ],
   "agustin": [
    4,
-   "Decreto 11*; Ciudad de Dios y problema del mal, de lo más preguntado"
+   "La ciudad de Dios y el problema del mal son de lo que más se pregunta."
   ],
   "tomas": [
    4,
-   "Decreto 11*-12*; fe y razón (Ej. 3 extraordinaria 2026) y cinco vías"
+   "La relación entre la fe y la razón ya ha salido en la PAU; suyas son las cinco vías."
   ],
   "ockham": [
    4,
-   "Nombrado en el decreto 11*; separación fe-razón"
+   "Hace falta para entender la separación entre la fe y la razón."
   ],
   "hobbes": [
    4,
-   "Decreto 15 y 16*: materialismo y contrato"
+   "Hace falta para entender el materialismo y el contrato social."
   ],
   "locke": [
    4,
-   "Decreto 16*: contrato y derechos naturales; empirismo para comparar con Descartes"
+   "Hace falta para entender el contrato social y los derechos naturales, y para comparar el empirismo con Descartes."
   ],
   "hume": [
    4,
-   "Decreto 14*: pareja de Descartes en racionalismo-empirismo (Ej. 3 extraordinaria 2026)"
+   "Se compara con Descartes, y esa comparación ya ha salido en la PAU."
   ],
   "rousseau": [
    4,
-   "Decreto 16*: voluntad general"
+   "Hace falta para entender el contrato social y la voluntad general."
   ],
   "bentham": [
    4,
-   "Decreto 17* y 20*: utilitarismo"
+   "Hace falta para entender el utilitarismo."
   ],
   "gouges": [
    4,
-   "Decreto 18*: primera ola feminista"
+   "Es una de las figuras de la primera ola feminista."
   ],
   "wollstonecraft": [
    4,
-   "Decreto 18*: primera ola feminista; Ej. 3 PAU 2026 «aportaciones del pensamiento feminista»"
+   "Es una de las figuras de la primera ola feminista; el pensamiento feminista ya ha salido en la PAU."
   ],
   "mill": [
    4,
-   "Decreto 17* y 20*: utilitarismo frente a Kant"
+   "Hace falta para comparar el utilitarismo con la ética de Kant."
   ],
   "marx": [
    4,
-   "Decreto 21*-22*; alienación (PAU 2025), lo más preguntado del siglo XIX"
+   "Es lo que más se pregunta del siglo XIX; la alienación ya ha salido en la PAU."
   ],
   "freud": [
    4,
-   "Decreto 21*: maestros de la sospecha"
+   "Es uno de los tres «maestros de la sospecha», con Marx y Nietzsche."
   ],
   "ortega": [
    4,
-   "Decreto 25 (3) + P2: «proyecto abierto», disertación de la extraordinaria 2026"
+   "Su idea del ser humano como proyecto abierto ya ha salido en la PAU."
   ],
   "horkheimer": [
    4,
-   "Decreto 22*: Escuela de Fráncfort"
+   "Hace falta para entender la Escuela de Fráncfort."
   ],
   "adorno": [
    4,
-   "Decreto 22*: Escuela de Fráncfort"
+   "Hace falta para entender la Escuela de Fráncfort."
   ],
   "zambrano": [
    4,
-   "Decreto 25 con asterisco propio (razón poética)"
+   "Hace falta para entender la razón poética."
   ],
   "sartre": [
    4,
-   "Decreto 25; comparación natural de Beauvoir; disertación extraordinaria 2026 (proyecto abierto)"
+   "Se compara con Beauvoir, y su idea del proyecto abierto ya ha salido en la PAU."
   ],
   "arendt": [
    5,
-   "Revisión del profesor (20-10-2026): Hannah Arendt, PAU"
+   "Entra en la PAU."
   ],
   "habermas": [
    4,
-   "Decreto 22-23*: polémica con Popper y reforma de la modernidad"
+   "Hace falta para entender el debate sobre la modernidad y la polémica con Popper."
   ],
   "tales": [
    3,
-   "Decreto 3-4; paso del mito al logos"
+   "Ayuda a entender el paso del mito al logos."
   ],
   "anaximandro": [
    3,
-   "Presocrático: el decreto nombra «los presocráticos» (4); ápeiron"
+   "Es un presocrático; suya es la idea del ápeiron."
   ],
   "anaximenes": [
    3,
-   "Presocrático (grupo nombrado en el decreto, 4)"
+   "Es uno de los presocráticos, los primeros filósofos griegos."
   ],
   "pitagoras": [
    3,
-   "Decreto 4; matemática y alma en Platón"
+   "Ayuda a entender las matemáticas y el alma en Platón."
   ],
   "jenofanes": [
    3,
-   "Presocrático (grupo nombrado, 3-4): crítica de la religión"
+   "Es un presocrático conocido por su crítica de la religión."
   ],
   "heraclito": [
    3,
-   "Decreto 4; el devenir, la otra mitad del problema de Platón"
+   "Ayuda a entender el problema del cambio, que Platón hereda."
   ],
   "parmenides": [
    3,
-   "Decreto 4 (presocráticos); P1: sin el ser inmutable no se entiende la teoría de las Ideas"
+   "Sin su ser inmutable no se entiende la teoría de las Ideas de Platón."
   ],
   "anaxagoras": [
    3,
-   "Presocrático (grupo nombrado, 4): nous"
+   "Es un presocrático; suya es la idea del nous."
   ],
   "empedocles": [
    3,
-   "Presocrático (grupo nombrado, 4)"
+   "Es uno de los presocráticos, los primeros filósofos griegos."
   ],
   "zenon_elea": [
    3,
-   "Presocrático (grupo nombrado, 4): paradojas"
+   "Es un presocrático conocido por sus paradojas."
   ],
   "meliso": [
    3,
-   "Presocrático eleata (grupo nombrado, 4)"
+   "Es un presocrático de la escuela de Elea."
   ],
   "leucipo": [
    3,
-   "Presocrático (grupo nombrado, 4): atomismo"
+   "Es un presocrático; con él empieza el atomismo."
   ],
   "filolao": [
    3,
-   "Presocrático pitagórico (grupo nombrado, 4)"
+   "Es un presocrático de la escuela pitagórica."
   ],
   "democrito": [
    3,
-   "Decreto 4; atomismo, raíz del materialismo moderno (15)"
+   "Su atomismo es la raíz del materialismo moderno."
   ],
   "antistenes": [
    3,
-   "Cínico (10*)"
+   "Ayuda a entender el cinismo."
   ],
   "arquitas": [
    3,
-   "Presocrático pitagórico (grupo nombrado, 4)"
+   "Es un presocrático de la escuela pitagórica."
   ],
   "crates": [
    3,
-   "Cínico (10*)"
+   "Ayuda a entender el cinismo."
   ],
   "cleantes": [
    3,
-   "Estoico (10*)"
+   "Ayuda a entender el estoicismo."
   ],
   "timon": [
    3,
-   "Escéptico (10*)"
+   "Ayuda a entender el escepticismo."
   ],
   "arcesilao": [
    3,
-   "Escéptico académico (10*)"
+   "Ayuda a entender el escepticismo."
   ],
   "crisipo": [
    3,
-   "Estoico (10*)"
+   "Ayuda a entender el estoicismo."
   ],
   "carneades": [
    3,
-   "Escéptico académico (10*)"
+   "Ayuda a entender el escepticismo."
   ],
   "seneca": [
    3,
-   "Decreto 10*: estoicismo; disertación sobre la felicidad"
+   "Ayuda a entender el estoicismo y a escribir sobre la felicidad."
   ],
   "epicteto": [
    3,
-   "Estoico (escuela con asterisco en el decreto, 10*)"
+   "Ayuda a entender el estoicismo."
   ],
   "marco_aurelio": [
    3,
-   "Estoico (10*)"
+   "Ayuda a entender el estoicismo."
   ],
   "hipatia": [
    3,
-   "Nombrada en el decreto 10"
+   "Está entre los nombres que hay que conocer."
   ],
   "anselmo": [
    3,
-   "Decreto 11: existencia de Dios «en los distintos autores»"
+   "Ayuda a entender los argumentos sobre la existencia de Dios."
   ],
   "hildegarda": [
    3,
-   "Nombrada en el decreto 11; mujer medieval (extraordinaria 2026)"
+   "La mujer en la cultura medieval ya ha salido en la PAU."
   ],
   "averroes": [
    3,
-   "Decreto 12*: fe y razón (doble verdad)"
+   "Ayuda a entender el debate entre la fe y la razón."
   ],
   "maquiavelo": [
    3,
-   "Nombrado en el decreto 16*"
+   "Está entre los nombres que hay que conocer."
   ],
   "copernico": [
    3,
-   "Decreto 13*: revolución científica"
+   "Ayuda a entender la revolución científica."
   ],
   "lutero": [
    3,
-   "Decreto 13*: protestantismo"
+   "Ayuda a entender el protestantismo."
   ],
   "calvino": [
    3,
-   "Decreto 13: protestantismo"
+   "Ayuda a entender el protestantismo."
   ],
   "francis_bacon": [
    3,
-   "Decreto 13*: método inductivo; comparación con Descartes"
+   "Defiende el método inductivo, que se compara con el de Descartes."
   ],
   "galileo": [
    3,
-   "Decreto 13*: revolución científica"
+   "Ayuda a entender la revolución científica."
   ],
   "kepler": [
    3,
-   "Decreto 13: revolución científica"
+   "Ayuda a entender la revolución científica."
   ],
   "newton": [
    3,
-   "Decreto 13*: revolución científica"
+   "Ayuda a entender la revolución científica."
   ],
   "montesquieu": [
    3,
-   "Decreto 16 y 18: separación de poderes"
+   "Ayuda a entender la separación de poderes."
   ],
   "voltaire": [
    3,
-   "Decreto 18: proyecto ilustrado"
+   "Ayuda a entender la Ilustración."
   ],
   "lamettrie": [
    3,
-   "Decreto 15: «el materialismo desde Hobbes a la Ilustración»"
+   "Ayuda a entender el materialismo de la Ilustración."
   ],
   "diderot": [
    3,
-   "Decreto 18: proyecto ilustrado (la Enciclopedia)"
+   "Ayuda a entender la Ilustración y la Enciclopedia."
   ],
   "helvetius": [
    3,
-   "Decreto 15: materialismo ilustrado"
+   "Ayuda a entender el materialismo de la Ilustración."
   ],
   "dalembert": [
    3,
-   "Decreto 18: proyecto ilustrado (la Enciclopedia)"
+   "Ayuda a entender la Ilustración y la Enciclopedia."
   ],
   "holbach": [
    3,
-   "Decreto 15: materialismo ilustrado"
+   "Ayuda a entender el materialismo de la Ilustración."
   ],
   "smith": [
    3,
-   "Decreto 17*: liberalismo y origen del capitalismo"
+   "Ayuda a entender el liberalismo y el origen del capitalismo."
   ],
   "condorcet": [
    3,
-   "Decreto 18: proyecto ilustrado, progreso y derechos"
+   "Ayuda a entender la Ilustración y su idea del progreso y de los derechos."
   ],
   "hegel": [
    3,
-   "No nombrado (2) + P1: llave de la dialéctica de Marx (21-22)"
+   "Sin su dialéctica no se entiende la de Marx."
   ],
   "comte": [
    3,
-   "Nombrado en el decreto 13"
+   "Está entre los nombres que hay que conocer."
   ],
   "feuerbach": [
    3,
-   "No nombrado (2) + P1: alienación religiosa, puente a Marx (21)"
+   "Su idea de la alienación religiosa es el puente hacia Marx."
   ],
   "unamuno": [
    3,
-   "Nombrado en el decreto 25"
+   "Está entre los nombres que hay que conocer."
   ],
   "russell": [
    3,
-   "Decreto 24: filosofía analítica"
+   "Ayuda a entender la filosofía analítica."
   ],
   "moore": [
    3,
-   "Decreto 24: filosofía analítica"
+   "Ayuda a entender la filosofía analítica."
   ],
   "schlick": [
    3,
-   "Decreto 24: filosofía analítica (Círculo de Viena)"
+   "Ayuda a entender la filosofía analítica y el Círculo de Viena."
   ],
   "wittgenstein": [
    3,
-   "Nombrado en el decreto 24"
+   "Está entre los nombres que hay que conocer."
   ],
   "heidegger": [
    3,
-   "Nombrado en el decreto 25"
+   "Está entre los nombres que hay que conocer."
   ],
   "carnap": [
    3,
-   "Decreto 24: filosofía analítica (Círculo de Viena)"
+   "Ayuda a entender la filosofía analítica y el Círculo de Viena."
   ],
   "benjamin": [
    3,
-   "Escuela de Fráncfort (22*)"
+   "Ayuda a entender la Escuela de Fráncfort."
   ],
   "marcuse": [
    3,
-   "Escuela de Fráncfort (22*)"
+   "Ayuda a entender la Escuela de Fráncfort."
   ],
   "popper": [
    3,
-   "Decreto 22: polémica Popper-Habermas"
+   "Ayuda a entender la polémica entre Popper y Habermas."
   ],
   "camus": [
    3,
-   "Decreto 25: existencialismo"
+   "Ayuda a entender el existencialismo."
   ],
   "rawls": [
    3,
-   "Nombrado en el decreto 22"
+   "Está entre los nombres que hay que conocer."
   ],
   "lyotard": [
    3,
-   "Fin de los metarrelatos (23*)"
+   "Ayuda a entender el fin de los grandes relatos, una idea central de la posmodernidad."
   ],
   "bauman": [
    3,
-   "Decreto 27* (4) − P3: basta uno de la lista"
+   "Ayuda a entender los retos del siglo XXI."
   ],
   "deleuze": [
    3,
-   "Decreto 23: herencia posmoderna"
+   "Ayuda a entender la posmodernidad."
   ],
   "foucault": [
    3,
-   "Rupturistas frente a Habermas (23*)"
+   "Ayuda a entender la posmodernidad, frente a Habermas."
   ],
   "txillardegi": [
    3,
-   "Nombrado en el decreto 24"
+   "Está entre los nombres que hay que conocer."
   ],
   "baudrillard": [
    3,
-   "Decreto 23: herencia posmoderna, simulacro"
+   "Ayuda a entender la posmodernidad y la idea de simulacro."
   ],
   "derrida": [
    3,
-   "Decreto 23: herencia posmoderna, deconstrucción"
+   "Ayuda a entender la posmodernidad y la deconstrucción."
   ],
   "rorty": [
    3,
-   "Decreto 23: herencia posmoderna"
+   "Ayuda a entender la posmodernidad."
   ],
   "vattimo": [
    3,
-   "Decreto 23: herencia posmoderna, pensamiento débil"
+   "Ayuda a entender la posmodernidad y el pensamiento débil."
   ],
   "azurmendi": [
    3,
-   "Nombrado en el decreto 20"
+   "Está entre los nombres que hay que conocer."
   ],
   "nussbaum": [
    3,
-   "Decreto 27* (4) − P3: basta uno de la lista"
+   "Ayuda a entender los retos del siglo XXI."
   ],
   "butler": [
    3,
-   "Decreto 27* (4) − P3 (basta uno de la lista); continuidad de Beauvoir (26)"
+   "Continúa ideas de Beauvoir y ayuda a entender los retos del siglo XXI."
   ],
   "han": [
    3,
-   "Decreto 27* (4) − P3: basta uno de la lista"
+   "Ayuda a entender los retos del siglo XXI."
   ],
   "herrero": [
    3,
-   "Decreto 27* (4) − P3: basta uno de la lista"
+   "Ayuda a entender los retos del siglo XXI."
   ],
   "klein": [
    3,
-   "Decreto 27* (4) − P3: basta uno de la lista"
+   "Ayuda a entender los retos del siglo XXI."
   ],
   "preciado": [
    3,
-   "Decreto 27* (4) − P3: basta uno de la lista"
+   "Ayuda a entender los retos del siglo XXI."
   ],
   "homero": [
    2,
-   "Contexto del mito (3)"
+   "Ayuda a entender el mito."
   ],
   "hesiodo": [
    2,
-   "Contexto del mito (3)"
+   "Ayuda a entender el mito."
   ],
   "plotino": [
    2,
-   "Puente de Platón a Agustín (11-12)"
+   "Es el puente entre Platón y Agustín."
   ],
   "boecio": [
    2,
-   "Universales y fe-razón (11)"
+   "Ayuda a entender el problema de los universales y el debate entre la fe y la razón."
   ],
   "avicena": [
    2,
-   "Fe y razón en el islam (12)"
+   "Ayuda a entender la fe y la razón en el islam."
   ],
   "abelardo": [
    2,
-   "Problema de los universales (11)"
+   "Ayuda a entender el problema de los universales."
   ],
   "maimonides": [
    2,
-   "Fe y razón en el judaísmo (12)"
+   "Ayuda a entender la fe y la razón en el judaísmo."
   ],
   "pizan": [
    2,
-   "Mujer medieval (11) y utopías"
+   "Ayuda a entender el lugar de la mujer en la Edad Media y las utopías."
   ],
   "pico": [
    2,
-   "Dignidad humana en el Renacimiento (13)"
+   "Ayuda a entender la dignidad humana en el Renacimiento."
   ],
   "erasmo": [
    2,
-   "Humanismo (13)"
+   "Ayuda a entender el humanismo."
   ],
   "tomas_moro": [
    2,
-   "Utopía (13, 16)"
+   "Ayuda a entender las utopías."
   ],
   "montaigne": [
    2,
-   "Escepticismo moderno, contexto de Descartes (13-14)"
+   "Ayuda a entender a Descartes, que responde al escepticismo de su época."
   ],
   "isabel": [
    2,
-   "Interlocutora de Descartes (14-15)"
+   "Discutió con Descartes sobre su filosofía."
   ],
   "spinoza": [
    2,
-   "Debate de la sustancia (15): monismo frente a Descartes"
+   "Su monismo se opone al dualismo de Descartes."
   ],
   "leibniz": [
    2,
-   "Debate de la sustancia (15) y racionalismo (14)"
+   "Ayuda a entender el racionalismo y el debate sobre la sustancia."
   ],
   "berkeley": [
    2,
-   "Empirismo (14)"
+   "Ayuda a entender el empirismo."
   ],
   "schopenhauer": [
    2,
-   "Fondo de Nietzsche (21, 23)"
+   "Ayuda a entender a Nietzsche."
   ],
   "darwin": [
    2,
-   "Fondo de la sospecha (21)"
+   "Ayuda a entender a los «maestros de la sospecha»."
   ],
   "kierkegaard": [
    2,
-   "Precursor del existencialismo (25)"
+   "Es el precursor del existencialismo."
   ],
   "zetkin": [
    2,
-   "Crítica del capitalismo (22)"
+   "Ayuda a entender la crítica del capitalismo."
   ],
   "husserl": [
    2,
-   "Fenomenología, fondo de Heidegger (25)"
+   "Ayuda a entender a Heidegger, que parte de su fenomenología."
   ],
   "salome": [
    2,
-   "Interlocutora de Nietzsche (23)"
+   "Ayuda a entender a Nietzsche."
   ],
   "luxemburgo": [
    2,
-   "Crítica del capitalismo (22)"
+   "Ayuda a entender la crítica del capitalismo."
   ],
   "maeztu": [
    2,
-   "Filosofía en Euskal Herria (25)"
+   "Ayuda a entender la filosofía en Euskal Herria."
   ],
   "gramsci": [
    2,
-   "Hegemonía, crítica del capitalismo (22)"
+   "Ayuda a entender la hegemonía y la crítica del capitalismo."
   ],
   "gaos": [
    2,
-   "Escuela de Madrid y exilio (25)"
+   "Ayuda a entender la Escuela de Madrid y el exilio."
   ],
   "ricoeur": [
    2,
-   "Acuñó «maestros de la sospecha» (21)"
+   "Acuñó la expresión «maestros de la sospecha»."
   ],
   "kuhn": [
    2,
-   "Filosofía de la ciencia (24)"
+   "Ayuda a entender la filosofía de la ciencia."
   ],
   "solon": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "lao_zi": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "confucio": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "policleto": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "buda": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "trasimaco": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "hipias": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "aristipo": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "espeusipo": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "mencio": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "teofrasto": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "hiparquia": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "straton": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "ciceron": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "quintiliano": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "tertuliano": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "isidoro": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "al_kindi": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "escoto_erigena": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "al_ghazali": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "avempace": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "eloisa": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "alberto_magno": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "buenaventura": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "roger_bacon": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "llull": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "porete": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "dante": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "duns_escoto": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "nicolas_cusa": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "leonardo": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "vitoria": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "las_casas": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "sepulveda": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "vives": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "servet": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "giordano_bruno": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "suarez": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "campanella": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "harvey": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "gracian": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "pascal": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "malebranche": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "bayle": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "feijoo": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "du_chatelet": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "euler": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "mably": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "baumgarten": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "morelly": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "lessing": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "mendelssohn": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "hamann": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "jefferson": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "jacobi": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "paley": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "lamarck": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "herder": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "jovellanos": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "goethe": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "roux": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "hamilton": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "godwin": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "hebert": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "schiller": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "babeuf": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "saint-simon": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "buonarroti": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "fichte": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "malthus": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "schleiermacher": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "holderlin": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "leclerc": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "owen": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "fourier": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "novalis": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "schlegel": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "laborde": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "thompson": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "schelling": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "lamennais": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "cabet": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "heine": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "balzac": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "de_morgan": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "gay": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "considerant": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "dezamy": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "proudhon": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "balmes": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "dickens": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "buchner": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "boole": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "mendel": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "wallace": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "tylor": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "venn": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "kropotkin": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "james": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "frege": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "bergson": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "dewey": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "whitehead": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "weber": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "curie": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "kollontai": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "scheler": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "einstein": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "jaspers": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "sapir": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "duchamp": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "whorf": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "gadamer": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "ryle": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "copleston": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "weil": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "turing": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "shannon": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "franklin": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "danto": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "feyerabend": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "dickie": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "wilson": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "heller": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "debord": [
    1,
-   "No aparece en la teoría de HF (curiosidad o 1.º)"
+   "Es una ampliación: para saber más."
   ],
   "ingham": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "chalmers": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ],
   "bostrom": [
    1,
-   "Solo en exploraciones o de contexto (ampliación)"
+   "Es una ampliación: para saber más."
   ]
  },
  "temasHf": {
   "1": [
    3,
-   "Saber del decreto sin asterisco"
+   "Es el punto de partida: por qué la filosofía es histórica y universal a la vez."
   ],
   "2": [
    3,
-   "Revisión del profesor (20-10-2026)"
+   "Ayuda a entender cómo trabaja la filosofía."
   ],
   "3": [
    3,
-   "Revisión del profesor (20-10-2026)"
+   "Ayuda a entender cómo nace la filosofía."
   ],
   "4": [
    3.5,
-   "Revisión del profesor (20-10-2026)"
+   "Ayuda a entender a Platón y a Aristóteles."
   ],
   "5": [
    4,
-   "Decreto: «los sofistas y Sócrates*»; Ej. 3 de la PAU 2026"
+   "Las críticas a los sofistas ya han salido en la PAU."
   ],
   "6": [
    5,
-   "Lectura PAU: República VII"
+   "Entra en la PAU: se lee el libro VII de la República."
   ],
   "7": [
    5,
-   "Revisión del profesor (20-10-2026)"
+   "Hace falta para entender a Platón, que entra en la PAU."
   ],
   "8": [
    5,
-   "Revisión del profesor (20-10-2026)"
+   "Hace falta para entender a Platón, que entra en la PAU."
   ],
   "9": [
    5,
-   "Revisión del profesor (20-10-2026)"
+   "Hace falta para entender a Platón, que entra en la PAU."
   ],
   "10": [
    4,
-   "Decreto: «estoicismo, epicureísmo, cinismo y escepticismo*»"
+   "Explica las cuatro escuelas helenísticas."
   ],
   "11": [
    3,
-   "Revisión del profesor (20-10-2026)"
+   "Ayuda a entender la filosofía de la Edad Media."
   ],
   "12": [
    3.5,
-   "Revisión del profesor (20-10-2026)"
+   "La relación entre la fe y la razón ya ha salido en la PAU."
   ],
   "13": [
    3.5,
-   "Revisión del profesor (20-10-2026)"
+   "Ayuda a entender a Descartes y el comienzo de la filosofía moderna."
   ],
   "14": [
    5,
-   "Lectura PAU: Discurso del método II-IV"
+   "Entra en la PAU: se lee el Discurso del método, partes II a IV."
   ],
   "15": [
    5,
-   "Revisión del profesor (20-10-2026)"
+   "Hace falta para entender a Descartes, que entra en la PAU."
   ],
   "16": [
    4,
-   "Decreto: «origen y fundamento de la sociedad y el poder*»"
+   "Hace falta para entender el contrato social: de dónde salen la sociedad y el poder."
   ],
   "17": [
    3.5,
-   "Revisión del profesor (20-10-2026)"
+   "Ayuda a entender la crítica que Marx hace del capitalismo."
   ],
   "18": [
    5,
-   "Lectura PAU: ¿Qué es la Ilustración?"
+   "Entra en la PAU: se lee «¿Qué es la Ilustración?»."
   ],
   "19": [
    5,
-   "Revisión del profesor (20-10-2026)"
+   "Hace falta para entender a Kant, que entra en la PAU."
   ],
   "20": [
    4,
-   "Decreto: «la ética kantiana frente al utilitarismo*»"
+   "Hace falta para comparar el utilitarismo con la ética de Kant."
   ],
   "21": [
    5,
-   "Lectura PAU: Ecce Homo (Nietzsche) y Marx; revisión del profesor (20-10-2026)"
+   "Entra en la PAU: se lee Ecce Homo, de Nietzsche, y también está Marx."
   ],
   "22": [
    4,
-   "Decreto: «Escuela de Fráncfort*» y «Hannah Arendt*»"
+   "Hace falta para entender la Escuela de Fráncfort y a Hannah Arendt."
   ],
   "23": [
    3,
-   "Revisión del profesor (20-10-2026): la lectura PAU de Nietzsche se trabaja en el tema 21"
+   "Ayuda a entender qué queda de Nietzsche en la posmodernidad."
   ],
   "24": [
    3,
-   "Decreto, sin asterisco"
+   "Ayuda a entender la filosofía analítica."
   ],
   "25": [
    3.5,
-   "Revisión del profesor (20-10-2026)"
+   "Ayuda a entender a Sartre y a Beauvoir."
   ],
   "26": [
    5,
-   "Lectura PAU: El segundo sexo (Simone de Beauvoir)"
+   "Entra en la PAU: se lee la conclusión de El segundo sexo."
   ],
   "27": [
    3,
-   "Revisión del profesor (20-10-2026)"
+   "Ayuda a entender los retos del siglo XXI."
   ],
   "hf-ap": [
    5,
-   "Revisión del profesor (20-10-2026): Platón, lectura PAU (República VII)"
+   "Entra en la PAU: se lee el libro VII de la República."
   ],
   "hf-aa": [
    5,
-   "Revisión del profesor (20-10-2026): Aristóteles, el sistema completo"
+   "Es el sistema de Aristóteles completo, el contraste obligado con Platón."
   ],
   "hf-descartes-makro": [
    5,
-   "Revisión del profesor (20-10-2026): lectura PAU (Discurso del método II-IV)"
+   "Entra en la PAU: se lee el Discurso del método, partes II a IV."
   ]
  },
  "diccionarioGrupos": {
@@ -1207,7 +1207,7 @@ const IMPRESCINDIBLES = {
   ],
   "3": [
    5,
-   "Intelectualismo moral: decreto (con asterisco) y disertación de la PAU de 2026"
+   "El intelectualismo moral ya ha salido en la PAU, en la disertación."
   ],
   "4": [
    5,
@@ -1231,19 +1231,19 @@ const IMPRESCINDIBLES = {
   ],
   "9": [
    4,
-   "Saber con asterisco del decreto (bloque A: de Grecia al helenismo)"
+   "Vocabulario básico, de Grecia al helenismo."
   ],
   "10": [
    4,
-   "Saber con asterisco del decreto (bloque B: de la Edad Media a la Modernidad)"
+   "Vocabulario básico, de la Edad Media a la Modernidad."
   ],
   "11": [
    4,
-   "Saber con asterisco del decreto (bloque C: de la Modernidad a la posmodernidad)"
+   "Vocabulario básico, de la Modernidad a la posmodernidad."
   ],
   "12": [
    3,
-   "Lo nombra el currículo sin asterisco, o hace falta para entender lo anterior"
+   "Hace falta para entender lo más importante."
   ],
   "13": [
    2,
@@ -1255,7 +1255,7 @@ const IMPRESCINDIBLES = {
   ],
   "15": [
    4,
-   "Vocabulario básico de la Ética de Spinoza (tema 15, nivel 5 en la revisión del profesor del 20-10-2026)"
+   "Vocabulario básico de la Ética de Spinoza."
   ]
  }
 };

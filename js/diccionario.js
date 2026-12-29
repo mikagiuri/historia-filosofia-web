@@ -5912,6 +5912,165 @@ const DICCIONARIO = [
  },
  {
   "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Determinatio",
+  "id": "g-determinatio",
+  "et": "Del latín *determinare*, «fijar los límites».",
+  "area": "Método",
+  "bloque": "B",
+  "temaN": 11,
+  "tema": "La filosofía medieval",
+  "def": "La respuesta con la que el maestro medieval cierra una disputa: resuelve la cuestión y contesta a cada objeción."
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Ante rem / In re / Post rem",
+  "id": "g-ante-rem",
+  "et": "Del latín *res*, «cosa»: «antes de la cosa», «en la cosa» y «después de la cosa».",
+  "area": "Metafísica",
+  "bloque": "B",
+  "temaN": 11,
+  "tema": "La filosofía medieval",
+  "def": "Las tres maneras de situar el universal: en la mente de Dios (*ante rem*), en cada individuo (*in re*) o en nuestra mente, como concepto (*post rem*).",
+  "biografia": [
+   "tomas",
+   "ockham"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Indulgencia",
+  "id": "g-indulgencia",
+  "et": "Del latín *indulgentia*, «benevolencia, perdón».",
+  "area": "Religión",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renacimiento y ciencia",
+  "def": "En la Iglesia católica, el perdón de la pena que queda por un pecado ya perdonado en la confesión. Su venta provocó las 95 tesis de Lutero.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Excomunión",
+  "id": "g-excomunion",
+  "et": "Del latín *ex*, «fuera», y *communio*, «comunidad».",
+  "area": "Religión",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renacimiento y ciencia",
+  "def": "Castigo por el que la Iglesia expulsa a alguien de la comunidad de los fieles.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Sola fide / Sola gratia / Sola scriptura",
+  "id": "g-solas",
+  "et": "Del latín: «solo por la fe», «solo por la gracia» y «solo por la Escritura».",
+  "area": "Religión",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renacimiento y ciencia",
+  "def": "Las tres fórmulas que resumen la doctrina de Lutero: salva la fe y no las obras, la salvación es un regalo de Dios y la autoridad última es la Biblia.",
+  "biografia": [
+   "lutero"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Geocentrismo",
+  "id": "g-geocentrismo",
+  "et": "Del griego γῆ (*gê*), «tierra», y κέντρον (*kéntron*), «centro».",
+  "area": "Epistemología",
+  "bloque": "B",
+  "unidad": "B3",
+  "tema": "Renacimiento y ciencia",
+  "def": "Modelo del cosmos que pone la Tierra quieta en el centro y hace girar a los astros a su alrededor. Lo defendieron Aristóteles y Ptolomeo.",
+  "biografia": [
+   "aristoteles"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Corporeísmo",
+  "id": "g-corporeismo",
+  "et": "Del latín *corpus, corporis*, «cuerpo».",
+  "area": "Metafísica",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "El debate metafísico moderno",
+  "def": "Tesis de Hobbes: todo lo que existe es cuerpo. No hay sustancias incorpóreas.",
+  "biografia": [
+   "hobbes"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Compatibilismo",
+  "id": "g-compatibilismo",
+  "et": "Del latín *compati*, «sufrir con otro» y, de ahí, «poder ir juntos».",
+  "area": "Metafísica",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "El debate metafísico moderno",
+  "def": "Postura que defiende que la libertad y la necesidad pueden ir juntas: un acto con causas es libre si nada externo lo impide. La defienden Hobbes y, después, Hume.",
+  "biografia": [
+   "hobbes",
+   "hume"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Hombre-máquina",
+  "id": "g-hombre-maquina",
+  "et": "Traduce el título francés *L'Homme machine* (1747).",
+  "area": "Antropología",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "El debate metafísico moderno",
+  "def": "Tesis de La Mettrie: el ser humano es una máquina compleja, y lo que llamamos alma es el funcionamiento de sus órganos.",
+  "biografia": [
+   "lamettrie"
+  ]
+ },
+ {
+  "subject": "hf",
+  "imp": 3,
+  "impg": 12,
+  "t": "Fatalismo",
+  "id": "g-fatalismo",
+  "et": "Del latín *fatum*, «lo dicho, el destino».",
+  "area": "Metafísica",
+  "bloque": "B",
+  "unidad": "B5",
+  "tema": "El debate metafísico moderno",
+  "def": "Doctrina según la cual nada puede ocurrir de otro modo. En d'Holbach se apoya en las causas naturales, no en un destino escrito.",
+  "biografia": [
+   "holbach"
+  ]
+ },
+ {
+  "subject": "hf",
   "imp": 2,
   "impg": 13,
   "t": "Necesidades radicales",

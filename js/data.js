@@ -12568,7 +12568,7 @@ const QUIZZES = {
     "fb": "Ambos son materialistas: el pensamiento no es obra de un alma aparte, sino de la materia."
    },
    {
-    "q": "¿Cómo difieren el dualismo y el materialismo respecto a la libertad?",
+    "q": "¿Cómo difieren el dualismo de Descartes y el materialismo de d'Holbach respecto a la libertad?",
     "o": [
      "Para el dualismo es una ilusión; para el materialismo es propia del cerebro",
      "Para el dualismo es real y propia del alma; para el materialismo es una ilusión",
@@ -12576,7 +12576,7 @@ const QUIZZES = {
      "Ambos la niegan, porque aceptan que todo está sujeto a leyes físicas"
     ],
     "a": 1,
-    "fb": "Descartes sitúa la libertad en la res cogitans; el materialismo, al aceptar el determinismo, la ve como una ilusión."
+    "fb": "Descartes sitúa la libertad en la res cogitans; d'Holbach, al aceptar el determinismo, la ve como una ilusión."
    },
    {
     "q": "¿Qué tienen en común el ocasionalismo de Malebranche y la glándula pineal de Descartes?",
