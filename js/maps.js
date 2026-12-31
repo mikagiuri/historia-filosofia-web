@@ -154,6 +154,6 @@ const MAPS = {
   "subject": "hf",
   "tema": "Historia de la Filosofía · Feminismo",
   "title": "Simone de Beauvoir y el feminismo",
-  "md": "# Beauvoir y el feminismo\n## «No se nace mujer, se llega a serlo»\n- No existe una **esencia** femenina fija\n- El género es una **construcción cultural**\n## La alteridad — *El segundo sexo*\n- El varón se define como **sujeto** absoluto\n- La mujer, como **«lo Otro»**, lo secundario\n- Dialéctica del **amo y el esclavo** aplicada al género\n## Emancipación\n- **Educación** en igualdad\n- **Autonomía económica** por el trabajo\n- Derechos sobre el propio cuerpo\n## Olas del feminismo\n- **Ilustrado** — Wollstonecraft, De Gouges\n- **Sufragista**\n- **Contemporáneo** — Beauvoir, Butler, Amorós"
+  "md": "# Beauvoir y el feminismo\n## «No se nace mujer, se llega a serlo»\n- No existe una **esencia** femenina fija\n- El género es una **construcción cultural**\n## La alteridad — *El segundo sexo*\n- El varón se define como **sujeto** absoluto\n- La mujer, como **«lo Otro»**, lo secundario\n- Dialéctica del **amo y el esclavo** aplicada al género\n## Emancipación\n- **Educación** en igualdad\n- **Autonomía económica** por el trabajo\n- Derechos sobre el propio cuerpo\n## Olas del feminismo\n- **Primera ola** — de la Ilustración (Wollstonecraft, De Gouges) al sufragismo\n- **Segunda ola** — Friedan y Millett, sobre la base de Beauvoir; en España, Amorós\n- **Tercera ola** — Butler"
  }
 };

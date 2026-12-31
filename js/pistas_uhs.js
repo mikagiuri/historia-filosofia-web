@@ -3848,7 +3848,7 @@ const PISTAS = [
        "<strong>La promesa</strong> → la Ilustración proclama derechos naturales, iguales para todos, frente a los privilegios del Antiguo Régimen.",
        "<strong>La grieta</strong> → en la práctica, el «ciudadano» es varón: las mujeres quedan fuera del voto, de los cargos y de la igualdad ante la ley.",
        "<strong>La respuesta de De Gouges</strong> → reescribir la Declaración para incluir a la mujer y apelar a la propia razón ilustrada. Une además otras causas: la pobreza y la oposición a la esclavitud.",
-       "<strong>Primera ola</strong> → así se llama a este primer feminismo de los siglos XVIII y XIX, centrado en la igualdad de derechos civiles, políticos y educativos."
+       "<strong>Primera ola</strong> → así se llama al feminismo que va de la Ilustración al sufragismo (siglos XVIII a XX), centrado en la igualdad de derechos civiles, políticos y educativos."
       ],
       "comprobacion": {
        "boton": "Comprobar comprensión",

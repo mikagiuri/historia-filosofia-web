@@ -195,7 +195,7 @@ const CITAS = [
   "uso": "Para explicar el método socrático y la filosofía como forma de vida, o en una disertación sobre para qué sirve pensar."
  },
  {
-  "c": "La verdad no se opone a la verdad, sino que concuerda con ella y da testimonio de ella.",
+  "c": "La verdad no contradice a la verdad, sino que concuerda con ella y da testimonio a su favor.",
   "a": "Averroes",
   "o": "Tratado decisivo (c. 1179)",
   "e": "medieval",

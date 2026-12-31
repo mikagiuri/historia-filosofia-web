@@ -75,7 +75,7 @@ const MITOS = [
 { id:"teseo", fit:"contain", img:"media/galeria_museo/mitos/teseo.jpg", pie:"Dioniso en su barco, en una copa de Exequias (hacia 530 a. C.; Múnich): un barco griego de la época, no el de Teseo", t:"El barco de Teseo", nom:"Θησεύς, rey de Atenas",
   rel:"Teseo vuelve a Atenas tras matar al Minotauro en Creta, en un barco de treinta remos. Los atenienses, para honrarlo, conservan ese barco durante siglos. Cuando una tabla se pudre, la quitan y ponen una nueva. Con el tiempo, ya no queda ni una sola tabla del barco original. ¿Sigue siendo el barco de Teseo?",
   o:"Plutarco, Vida de Teseo 23, 1, que cuenta que los filósofos discutían sobre él como ejemplo de lo que crece y cambia. Thomas Hobbes, en De corpore (II, 11, 7), añadió una vuelta más: ¿y si alguien guarda las tablas viejas y monta con ellas otro barco?",
-  sen:"Es la pregunta por la identidad a través del cambio: qué hace que algo siga siendo lo mismo cuando cambian todas sus partes. ¿Es la materia, la forma, la historia, el nombre? Vale igual para las personas: casi todas las células de nuestro cuerpo se renuevan con los años, y seguimos diciendo «yo».",
+  sen:"Es la pregunta por la identidad a través del cambio: qué hace que algo siga siendo lo mismo cuando cambian todas sus partes. ¿Es la materia, la forma, la historia, el nombre? Vale igual para las personas: muchas células de nuestro cuerpo se renuevan con los años, y seguimos diciendo «yo».",
   uso:"En metafísica (identidad, cambio y permanencia), con Heráclito y Aristóteles, y en el tema del yo y la identidad personal.",
   p:"¿Eres la misma persona que a los cinco años? Si dices que sí, ¿qué es lo que se ha mantenido?",
   amb:"realidad", th:["fil-metafisica", "fil-presocraticos", "hf-preso"] },

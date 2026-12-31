@@ -152,7 +152,7 @@ const EA_EJES = {
     "c": [
      "Tertuliano, Agustín de Hipona, Avicena, Averroes, Tomás de Aquino y Guillermo de Ockham.",
      "Agustín: Dios es la Verdad misma, hallada en el interior; Avicena y Tomás: Dios, ser necesario en quien coinciden esencia y existencia; cinco vías a posteriori.",
-     "De «creo porque es absurdo» (Tertuliano) y «cree para entender» (Agustín) a la colaboración de Tomás y la separación de Ockham; Averroes: «doble verdad», según la lectura de sus seguidores latinos.",
+     "De «creo porque es absurdo» (Tertuliano) y «cree para entender» (Agustín) a la colaboración de Tomás y la separación de Ockham; Averroes: la verdad no contradice a la verdad.",
      "Agustín: el mal es privación de bien y nace de una voluntad desordenada; Tomás: el alma es la forma del cuerpo (hilemorfismo); Avicena: el hombre volante.",
      "Agustín: dos ciudades, ningún imperio sustituye el sentido último del ser humano; Tomás: ley natural que la razón descubre; Ockham: límites del poder del papa.",
      "Las cinco vías parten de la experiencia: movimiento, causas, contingencia, grados y orden; navaja de Ockham; Avicena, «príncipe de los médicos», y su Canon.",

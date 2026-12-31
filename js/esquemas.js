@@ -2836,8 +2836,8 @@ const ESQUEMAS = {
     {
      "rel": "primera ola",
      "t": "La igualdad de derechos",
-     "a": "Las sufragistas",
-     "d": "Siglos XIX y XX: voto, educación y derechos legales para las mujeres.",
+     "a": "Gouges, Wollstonecraft y las sufragistas",
+     "d": "De la Ilustración al siglo XX: educación, derechos legales y voto para las mujeres.",
      "c": [
       {
        "rel": "límite",

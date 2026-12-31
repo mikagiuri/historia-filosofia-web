@@ -108,7 +108,7 @@ const PALABRA = {
     materia: "Filosofía",
     texto: [
       "En la Atenas democrática, quien sabía hablar mandaba: en la asamblea se votaban las leyes y la guerra, y en los tribunales cada uno se defendía solo. Los <strong>sofistas</strong> vendían ese saber: Gorgias presumía de poder convencer de cualquier cosa.",
-      "Platón desconfió de ese poder. En el <em>Gorgias</em> compara la retórica con la cosmética: da apariencia de salud sin darla. Aristóteles, discípulo suyo, no lo niega, pero da un paso más: si se puede convencer con trampas, también se puede convencer con razones, y eso <strong>se puede enseñar</strong>. Por eso escribe una <em>Retórica</em> y una <em>Poética</em>: dos <em>tékhnai</em>, dos artes con reglas."
+      "Platón desconfió de ese poder. En el <em>Gorgias</em> compara la retórica con la cocina: da gusto, pero no salud. Aristóteles, discípulo suyo, no lo niega, pero da un paso más: si se puede convencer con trampas, también se puede convencer con razones, y eso <strong>se puede enseñar</strong>. Por eso escribe una <em>Retórica</em> y una <em>Poética</em>: dos <em>tékhnai</em>, dos artes con reglas."
     ],
     cuidado: "Ojo: para los griegos, <em>tékhne</em> no es «técnica» en el sentido de máquinas. Es todo saber hacer que puede explicar por qué funciona: la medicina, la navegación, la carpintería… y también hablar y escribir.",
     lineaTit: "De los sofistas a la escuela",

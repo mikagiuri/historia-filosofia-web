@@ -265,16 +265,22 @@ const DILEMAS = [
   "emoji": "📜",
   "etiqueta": "Verdad y autoridad",
   "titulo": "La verdad doble",
-  "situacion": "Eres profesor en la universidad de París en 1270. Enseñas a Aristóteles, que demuestra con buenos argumentos que el mundo es eterno. Tu fe enseña que fue creado. Un colega propone la salida que se atribuye a Averroes: como filósofo enseñas lo que la razón demuestra, como creyente crees lo que la fe revela, y las dos verdades no se mezclan. El obispo está a punto de prohibir esa salida.",
+  "situacion": "Eres profesor en la universidad de París en 1270. Enseñas a Aristóteles, que demuestra con buenos argumentos que el mundo es eterno. Tu fe enseña que fue creado. Un colega propone esta salida: como filósofo enseñas lo que la razón demuestra, como creyente crees lo que la fe revela, y las dos verdades no se mezclan. El obispo está a punto de prohibir esa salida.",
   "a": "Aceptar la doble verdad: la razón tiene su ámbito y la fe el suyo; obligar a una a someterse a la otra es destruir las dos.",
-  "b": "Rechazarla: la verdad es una sola; si la razón y la fe se contradicen, una de las dos se equivoca, y hay que buscar dónde.",
+  "b": "Rechazarla: la verdad es una sola; si la razón y la fe parecen contradecirse, hay un error en alguna parte, y hay que buscar dónde.",
   "pregunta": "¿Puede haber dos verdades incompatibles y ambas válidas? ¿Es honesto creer una cosa como científico y otra como persona?",
   "enjuego": "La unidad de la verdad, la libertad de la investigación frente a la autoridad, y el nacimiento de la separación entre saber y creer.",
   "escuelas": [
    {
-    "quien": "Averroes y los averroístas latinos (Siger de Brabante)",
+    "quien": "Los averroístas latinos (Siger de Brabante), según sus acusadores",
     "elige": "A",
-    "porque": "La filosofía es el saber demostrativo; la religión, el mismo contenido en imágenes para el pueblo. Cada una habla a su público; el conflicto es aparente."
+    "porque": "Como filósofos exponen lo que concluye la razón; como creyentes creen lo que enseña la fe. El obispo les reprochó admitir dos verdades contrarias, aunque no consta que lo defendieran así."
+   },
+   {
+    "quien": "Averroes",
+    "elige": "B",
+    "porque": "La verdad no contradice a la verdad. Si una demostración choca con la letra de un texto sagrado, hay que interpretar el texto. Hay una sola verdad y varios caminos hacia ella.",
+    "biografia": "averroes"
    },
    {
     "quien": "Tomás de Aquino",
@@ -289,8 +295,8 @@ const DILEMAS = [
    },
    {
     "quien": "Galileo, siglos después",
-    "elige": "A",
-    "porque": "«La Escritura enseña cómo se va al cielo, no cómo va el cielo»: dos libros, el de la revelación y el de la naturaleza, con dos lenguajes. La doble verdad se convierte en la carta de libertad de la ciencia."
+    "elige": "B",
+    "porque": "«La Escritura enseña cómo se va al cielo, no cómo va el cielo»: hay dos libros, el de la revelación y el de la naturaleza, con dos lenguajes. Pero los dos dicen verdad y no pueden contradecirse. Si parece que chocan, hay que interpretar mejor la Escritura."
    }
   ],
   "debate": {
@@ -524,14 +530,14 @@ const DILEMAS = [
   "titulo": "Solo cumplía órdenes",
   "situacion": "Jerusalén, 1961. Adolf Eichmann, el funcionario que organizó los trenes hacia los campos de exterminio, se defiende: no odiaba a nadie, no mató a nadie con sus manos, cumplió las leyes de su Estado y las órdenes de sus superiores; desobedecer habría sido, en su mundo, lo inmoral. Hannah Arendt, que asiste al juicio, escribe que no era un monstruo sino un hombre que había dejado de pensar. Tú formas parte del jurado.",
   "a": "Culpable sin atenuantes: obedecer no exime; cada persona es responsable de lo que hace, y «cumplir órdenes» es la excusa de todos los verdugos.",
-  "b": "Culpable, pero el veredicto no basta: si un ser humano normal pudo hacer esto solo por no pensar, el problema no es él sino un sistema que fabrica obedientes; juzgarlo a él es demasiado cómodo.",
+  "b": "Culpable, pero el veredicto no basta: si un ser humano normal pudo hacer esto solo por no pensar, hay que preguntarse también qué sistema fabrica obedientes; juzgarlo solo a él es demasiado cómodo.",
   "pregunta": "¿Puede una persona ser responsable del mal que comete obedeciendo? ¿Es el mal una elección o una ausencia de pensamiento?",
   "enjuego": "La banalidad del mal, la responsabilidad individual dentro de un sistema, y la relación entre pensar y actuar bien.",
   "escuelas": [
    {
     "quien": "Hannah Arendt",
     "elige": "B",
-    "porque": "Eichmann era culpable y debía morir; pero lo terrible era su normalidad: la incapacidad de pensar desde el punto de vista de otro. El mal radical no requiere maldad, solo dejar de juzgar. Y eso puede pasarle a cualquiera.",
+    "porque": "Eichmann era culpable y debía morir; pero lo terrible era su normalidad: la incapacidad de pensar desde el punto de vista de otro. Un mal enorme no requiere maldad: basta con dejar de pensar. Y eso puede pasarle a cualquiera.",
     "biografia": "arendt"
    },
    {

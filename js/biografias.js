@@ -164,10 +164,12 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-preso",
    "hf-renacimiento-magia",
+   "hf-racionalismo",
    "hf-kant"
   ],
   "primeros": [
-   "hf-renacimiento-magia"
+   "hf-renacimiento-magia",
+   "hf-racionalismo"
   ]
  },
  "jenofanes": {
@@ -369,7 +371,9 @@ const BIOGRAFIAS = {
   "subjects": [
    "hf"
   ],
-  "temas": []
+  "temas": [
+   "hf-preso"
+  ]
  },
  "protagoras": {
   "name": "Protágoras de Abdera",
@@ -394,6 +398,7 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-beefs",
    "hf-sofistas",
+   "hf-ap",
    "hf-fe-razon",
    "hf-kant-juicios",
    "hf-posmodernidad"
@@ -934,7 +939,6 @@ const BIOGRAFIAS = {
    "hf-modernidad",
    "hf-montaigne-ensayos",
    "hf-renacimiento-magia",
-   "hf-racionalismo",
    "hf-kant-juicios",
    "hf-descartes-makro"
   ]
@@ -1484,6 +1488,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-ap",
    "hf-platon",
    "hf-medieval",
    "hf-platon-agustin",
@@ -1726,6 +1731,7 @@ const BIOGRAFIAS = {
   ],
   "primeros": [
    "hf-medieval",
+   "hf-fe-razon",
    "hf-cinco-vias"
   ]
  },
@@ -1895,9 +1901,9 @@ const BIOGRAFIAS = {
   "place": "Córdoba (al-Ándalus)",
   "role": "filósofo, jurista y médico andalusí",
   "idea": "La verdad no puede contradecir a la verdad: la demostración filosófica y la revelación coinciden, aunque cada una se dirige a un tipo distinto de personas.",
-  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, conocido en Occidente como Averroes, nació en Córdoba en 1126. Fue cadí (juez) de Sevilla y de Córdoba y médico de la corte almohade. Por encargo del califa comentó las obras de Aristóteles, lo que le valió el sobrenombre de <strong>el Comentador</strong>. Hacia 1195 cayó en desgracia y fue desterrado a Lucena; aunque después fue rehabilitado, murió en Marrakech en 1198.</p>\n<p>Averroes quiso recuperar al Aristóteles auténtico y defendió la filosofía frente a quienes la acusaban de contraria al islam, como al-Ghazali. En su <em>Doctrina decisiva</em> sostuvo que la razón y la revelación no pueden contradecirse, porque la verdad no se opone a la verdad. Cuando un texto sagrado parece chocar con una demostración, debe interpretarse de forma alegórica. Distinguía además entre quienes se convencen por demostraciones (los filósofos) y quienes lo hacen por argumentos retóricos o dialécticos. De ahí surgió la teoría de la <strong>doble verdad</strong>, una para la fe y otra para la razón. Sin embargo, esta formulación se debe sobre todo a sus seguidores latinos, los <strong>averroístas</strong>, más que al propio Averroes.</p>\n<p>Sus comentarios, traducidos al latín, fueron decisivos para que el Occidente cristiano conociera a Aristóteles en el siglo XIII. Tomás de Aquino lo leyó con atención, aunque rechazó algunas de sus tesis, como la de un único intelecto para toda la humanidad.</p>",
+  "bio": "<p>Abu-l-Walid Muhammad ibn Rushd, conocido en Occidente como Averroes, nació en Córdoba en 1126. Fue cadí (juez) de Sevilla y de Córdoba y médico de la corte almohade. Por encargo del califa comentó las obras de Aristóteles, lo que le valió el sobrenombre de <strong>el Comentador</strong>. Hacia 1195 cayó en desgracia y fue desterrado a Lucena; aunque después fue rehabilitado, murió en Marrakech en 1198.</p>\n<p>Averroes quiso recuperar al Aristóteles auténtico y defendió la filosofía frente a quienes la acusaban de contraria al islam, como al-Ghazali. En su <em>Tratado decisivo</em> (traducido también como <em>Doctrina decisiva</em>) sostuvo que la razón y la revelación no pueden contradecirse, porque la verdad no se opone a la verdad. Cuando un texto sagrado parece chocar con una demostración, debe interpretarse de forma alegórica. Distinguía además entre quienes se convencen por demostraciones (los filósofos) y quienes lo hacen por argumentos retóricos o dialécticos. Más tarde se le atribuyó la teoría de la <strong>doble verdad</strong>, una para la fe y otra para la razón, pero él sostenía lo contrario. A sus seguidores latinos, los <strong>averroístas</strong>, se la reprochó el obispo de París en 1277, y tampoco consta que ellos la defendieran así.</p>\n<p>Sus comentarios, traducidos al latín, fueron decisivos para que el Occidente cristiano conociera a Aristóteles en el siglo XIII. Tomás de Aquino lo leyó con atención, aunque rechazó algunas de sus tesis, como la de un único intelecto para toda la humanidad.</p>",
   "obras": [
-   "Doctrina decisiva",
+   "Tratado decisivo",
    "La incoherencia de la incoherencia",
    "Comentarios a Aristóteles",
    "Libro de las generalidades de la medicina"
@@ -2267,6 +2273,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-medieval",
    "hf-utopias-autoras",
    "hf-filosofas-dialogo"
   ]
@@ -3109,6 +3116,7 @@ const BIOGRAFIAS = {
    "hf"
   ],
   "temas": [
+   "hf-racionalismo",
    "hf-filosofas-dialogo",
    "hf-descartes-makro"
   ]
@@ -3922,6 +3930,7 @@ const BIOGRAFIAS = {
    "hf-etica-deber",
    "hf-sospecha",
    "hf-filosofas-dialogo",
+   "hf-capitalismo",
    "hf-existencialismo",
    "hf-descartes-makro"
   ],
@@ -4268,7 +4277,8 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-utopias-autoras",
    "hf-ilustracion",
-   "hf-filosofas-dialogo"
+   "hf-filosofas-dialogo",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-ilustracion"
@@ -4432,10 +4442,12 @@ const BIOGRAFIAS = {
    "hf-canon",
    "hf-beefs",
    "hf-utopias-autoras",
+   "hf-contrato",
    "hf-ilustracion",
    "hf-marx-biblioteca",
    "hf-filosofas-dialogo",
-   "hf-corazon-piedra"
+   "hf-corazon-piedra",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-ilustracion"
@@ -5175,7 +5187,8 @@ const BIOGRAFIAS = {
    "hf-utilitarismo",
    "hf-etica-deber",
    "hf-sospecha",
-   "hf-corazon-piedra"
+   "hf-corazon-piedra",
+   "hf-beauvoir"
   ],
   "primeros": [
    "hf-sospecha"
@@ -5665,7 +5678,6 @@ const BIOGRAFIAS = {
    "hf-posmodernidad"
   ],
   "primeros": [
-   "hf-ilustracion",
    "hf-sospecha"
   ]
  },
@@ -6524,8 +6536,7 @@ const BIOGRAFIAS = {
    "hf-beauvoir"
   ],
   "primeros": [
-   "hf-beefs",
-   "hf-fe-razon"
+   "hf-beefs"
   ]
  },
  "arendt": {
@@ -6616,7 +6627,9 @@ const BIOGRAFIAS = {
    "hf-existencialismo",
    "hf-beauvoir"
   ],
-  "primeros": []
+  "primeros": [
+   "hf-ilustracion"
+  ]
  },
  "weil": {
   "name": "Simone Weil",
@@ -7376,6 +7389,7 @@ const BIOGRAFIAS = {
   "temas": [
    "hf-descartes-simulacion",
    "hf-descartes-makro"
-  ]
+  ],
+  "primeros": []
  }
 };

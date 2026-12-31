@@ -91,7 +91,7 @@ const PARADOJAS = [
     enunciado: "Los atenienses conservaban el barco de Teseo y cambiaban las tablas podridas por otras nuevas, hasta que no quedó ni una de las originales. ¿Sigue siendo el barco de Teseo? Y si alguien hubiera guardado las tablas viejas y las montara de nuevo, ¿cuál de los dos sería el barco de Teseo?",
     problema: "Si la identidad depende de la materia, el barco reconstruido con las tablas viejas es el de Teseo. Si depende de la continuidad (nunca dejó de navegar y de ser cuidado), lo es el reparado. No pueden ser los dos, porque son dos barcos.",
     salidas: "<ul><li>La identidad depende de la <strong>forma y la función</strong>, no de la materia (una idea cercana a Aristóteles).</li><li>La identidad depende de la <strong>continuidad</strong> en el tiempo.</li><li>«Ser el mismo» es en parte una <strong>convención</strong>: depende de para qué lo preguntamos (un museo, un registro de barcos, un juicio).</li></ul>",
-    pensar: "Las células de tu cuerpo se renuevan casi todas cada pocos años. ¿Qué es lo que hace que sigas siendo tú?" },
+    pensar: "Muchas células de tu cuerpo se renuevan cada pocos años, pero casi todas tus neuronas duran toda la vida. ¿Qué es lo que hace que sigas siendo tú?" },
 
   { id: "sivispacem", grupo: "accion", nivel: 7, titulo: "«Si vis pacem, para bellum»",
     origen: "«Si quieres la paz, prepara la guerra.» La idea viene de Vegecio, escritor militar romano (siglos IV-V): <em>qui desiderat pacem, praeparet bellum</em>. La fórmula breve es posterior.",

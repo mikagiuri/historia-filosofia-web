@@ -374,8 +374,8 @@ const DECKS = {
    ],
    [
     "💡",
-    "«La razón y la fe, ambas, conducen a la verdad; no puede haber oposición entre lo verdadero revelado y lo verdadero demostrado.»",
-    "Averroes — La verdad no contradice a la verdad (Tahafut al-Tahafut I)"
+    "«La verdad no contradice a la verdad, sino que concuerda con ella y da testimonio a su favor.»",
+    "Averroes — Una sola verdad (Tratado decisivo, 12)"
    ],
    [
     "💡",
@@ -5398,7 +5398,7 @@ const QUIZZES = {
     "fb": "La ética del cuidado revela que, tras la imagen abstracta de la autonomía, la vida se sostiene sobre la interdependencia y un trabajo de cuidados invisibilizado (sección «La ética del cuidado y la interdependencia»)."
    },
    {
-    "q": "¿Qué reivindicaba la primera ola feminista (el sufragismo)?",
+    "q": "¿Qué reivindicaba el sufragismo, dentro de la primera ola feminista?",
     "o": [
      "Que el género es una construcción social y cultural, no un mero dato biológico.",
      "El derecho al voto de las mujeres y la igualdad jurídica.",
@@ -5406,7 +5406,7 @@ const QUIZZES = {
      "Que la libertad no es abstracta, sino condicionada por condiciones materiales y sociales."
     ],
     "a": 1,
-    "fb": "La primera ola, el sufragismo, centró sus reivindicaciones en el derecho al voto y la igualdad jurídica de las mujeres (concepto «Las olas»)."
+    "fb": "La primera ola nace en la Ilustración y llega hasta el sufragismo, que centró sus reivindicaciones en el derecho al voto y la igualdad jurídica de las mujeres (concepto «Las olas»)."
    },
    {
     "q": "¿Qué significa para Butler que el género es performativo?",
@@ -6693,7 +6693,7 @@ const QUIZZES = {
      "la razón es inútil."
     ],
     "a": 1,
-    "fb": "Separa los ámbitos: verdad de fe y verdad de razón por su cuenta."
+    "fb": "Separa los ámbitos: verdad de fe y verdad de razón por su cuenta. No consta que nadie la defendiera así, y Averroes, a quien se le atribuyó, sostenía lo contrario."
    },
    {
     "q": "Para san Agustín, «creer para comprender» significa que…",
@@ -11396,7 +11396,7 @@ const QUIZZES = {
     "o": [
      "Con la síntesis de fe y razón de Tomás de Aquino.",
      "Con el «cree para entender» de Agustín.",
-     "Con la «doble verdad» atribuida a Averroes.",
+     "Con la «doble verdad» que se reprochó a los averroístas.",
      "Con el «creo porque es absurdo» de Tertuliano."
     ],
     "a": 3,
@@ -11461,7 +11461,7 @@ const QUIZZES = {
     "q": "Una científica tiene dos teorías que explican igual de bien un fenómeno y elige la que supone menos entidades. ¿Qué principio aplica?",
     "o": [
      "La teoría agustiniana de la iluminación.",
-     "La doble verdad averroísta.",
+     "La «doble verdad» que se reprochó a los averroístas.",
      "La navaja de Ockham.",
      "La vía tomista de la contingencia."
     ],
@@ -11529,7 +11529,7 @@ const QUIZZES = {
      "La de Tertuliano: la fe no necesita la razón.",
      "La de Tomás: la razón prepara y defiende la fe.",
      "La de Ockham: la razón no alcanza la fe.",
-     "La de Averroes: cada ámbito tiene su verdad."
+     "La que se reprochó a los averroístas: cada ámbito tiene su verdad."
     ],
     "a": 1,
     "fb": "Tomás defiende que fe y razón colaboran: la razón prepara el camino a la fe y la defiende de sus críticos."
@@ -11540,10 +11540,10 @@ const QUIZZES = {
      "El «cree para entender» de Agustín.",
      "La colaboración tomista entre fe y razón.",
      "El «creo porque es absurdo» de Tertuliano.",
-     "La «doble verdad» atribuida a Averroes."
+     "La «doble verdad» que se reprochó a los averroístas."
     ],
     "a": 3,
-    "fb": "La «doble verdad» atribuida a Averroes por sus seguidores latinos admite una verdad para la fe y otra para la razón, aunque no coincidan."
+    "fb": "La «doble verdad» admite una verdad para la fe y otra para la razón, aunque no coincidan. Se les reprochó a los averroístas; el propio Averroes sostenía que la verdad no contradice a la verdad."
    },
    {
     "q": "¿Por qué la creación cristiana supone un Dios personal y no un principio impersonal?",
@@ -11592,7 +11592,7 @@ const QUIZZES = {
    {
     "q": "En la enseñanza medieval, ¿qué eran el trivium y el quadrivium?",
     "o": [
-     "Las cinco vías de Tomás y las dos verdades de Averroes.",
+     "Las cinco vías de Tomás y los comentarios de Averroes.",
      "Las etapas que recorre el alma en su ascenso hacia Dios.",
      "Las siete artes liberales, de gramática a astronomía.",
      "Los grados de perfección de las criaturas, según Tomás."
@@ -11645,7 +11645,7 @@ const QUIZZES = {
     "fb": "Es la tesis de Plotino; Agustín la corrige al afirmar que la materia, creada por Dios, es buena."
    },
    {
-    "q": "¿Qué distingue la postura de Tomás de Aquino de la «doble verdad» atribuida a Averroes?",
+    "q": "¿Qué distingue la postura de Tomás de Aquino de la «doble verdad» que se reprochó a los averroístas?",
     "o": [
      "Para Tomás no hay dos verdades: fe y razón colaboran.",
      "Tomás admite dos verdades opuestas, una por ámbito.",
@@ -11653,12 +11653,12 @@ const QUIZZES = {
      "Tomás sostiene que la razón no alcanza nada de Dios."
     ],
     "a": 0,
-    "fb": "La «doble verdad» atribuida a Averroes admite una verdad para la fe y otra para la razón; Tomás sostiene que ambas colaboran y la razón prepara y defiende la fe."
+    "fb": "La «doble verdad» admite una verdad para la fe y otra para la razón; Tomás sostiene que ambas colaboran y la razón prepara y defiende la fe. También Averroes, a quien se le atribuyó esa tesis, defendía una sola verdad."
    },
    {
     "q": "Una catequista explica que primero hay que aceptar la fe y que después la razón ayuda a comprender lo que se cree. ¿Qué postura sigue?",
     "o": [
-     "La «doble verdad» atribuida a Averroes.",
+     "La «doble verdad» que se reprochó a los averroístas.",
      "La separación de Ockham.",
      "El «creo porque es absurdo» de Tertuliano.",
      "El «cree para entender» de Agustín."
@@ -13719,7 +13719,7 @@ const QUIZZES = {
      "Proponen una educación distinta para cada sexo según su función."
     ],
     "a": 2,
-    "fb": "Ambas son la primera ola feminista: toman en serio la universalidad ilustrada y exigen que incluya también a las mujeres."
+    "fb": "Con ellas empieza la primera ola feminista: toman en serio la universalidad ilustrada y exigen que incluya también a las mujeres."
    },
    {
     "q": "¿Qué relación guarda la Declaración de los Derechos de la Mujer (1791) con la Declaración de 1789?",
@@ -21302,7 +21302,7 @@ const QUIZZES = {
     "fb": "Para Arendt, el terror no es solo un instrumento para mantener el poder: es el mecanismo para lograr el control total, sembrando miedo y aislamiento."
    },
    {
-    "q": "En el juicio a Eichmann, Arendt observó que no era un monstruo sádico, sino un burócrata que se limitaba a cumplir órdenes. ¿Qué conclusión extrajo de ello?",
+    "q": "En el juicio a Eichmann, Arendt observó que no era un monstruo sádico, sino un burócrata que no se paraba a pensar en lo que hacía. ¿Qué conclusión extrajo de ello?",
     "o": [
      "Que el mal siempre nace de una intención deliberadamente malvada",
      "Que solo los fanáticos ideológicos cometen atrocidades",
