@@ -1326,7 +1326,9 @@ const CITAS = [
   "o": "Sobre la república (54-51 a. C.), libro VI, 26 («Sueño de Escipión»), trad. propia",
   "e": "antigua",
   "sen": "En el sueño de Escipión, Cicerón sostiene que el verdadero yo es la mente o el alma, no el cuerpo mortal que se ve: el cuerpo muere, pero el alma es lo que somos de verdad.",
-  "uso": "Para explicar la herencia platónica en Roma y la relación entre alma y cuerpo, o en una disertación sobre la identidad personal."
+  "uso": "Para explicar la herencia platónica en Roma y la relación entre alma y cuerpo, o en una disertación sobre la identidad personal.",
+  "id": "ciceron",
+  "img": "media/retratos/biografias/ciceron.jpg"
  },
  {
   "c": "No vayas fuera; regresa a ti mismo: en el interior del hombre habita la verdad. Y si descubres que tu naturaleza es mudable, ve también más allá de ti mismo.",
@@ -1565,7 +1567,8 @@ const CITAS = [
   "e": "contemporanea",
   "img": "media/retratos/museo2/weil.jpg",
   "sen": "Para Simone Weil, ayudar a quien sufre empieza por algo sencillo y difícil: prestarle atención de verdad, interesarse por su desgracia concreta en vez de verlo como un caso más.",
-  "uso": "Para presentar la ética de la atención de Simone Weil, o en una disertación sobre la compasión, el cuidado y el amor al prójimo."
+  "uso": "Para presentar la ética de la atención de Simone Weil, o en una disertación sobre la compasión, el cuidado y el amor al prójimo.",
+  "id": "weil"
  },
  {
   "c": "Si todos los hombres nacen libres, ¿por qué todas las mujeres nacen esclavas?, como sin duda nacen si estar sometidas a la voluntad inconstante, incierta, desconocida y arbitraria de los hombres es la condición perfecta de la esclavitud.",
@@ -1673,7 +1676,8 @@ const CITAS = [
   "id": "morelly",
   "sen": "Morelly propone una sociedad sin propiedad privada: cada uno solo tendría derecho a lo que usa en ese momento, y lo demás sería común. Lo considera la ley natural que la sociedad ha corrompido.",
   "uso": "Para presentar el comunismo utópico del siglo XVIII y la crítica de la propiedad, como antecedente del socialismo.",
-  "trampa": "El Código de la naturaleza se atribuyó durante mucho tiempo a Diderot, pero hoy se sabe que su autor es Morelly."
+  "trampa": "El Código de la naturaleza se atribuyó durante mucho tiempo a Diderot, pero hoy se sabe que su autor es Morelly.",
+  "img": "media/retratos/biografias/morelly.jpg"
  },
  {
   "c": "La Revolución francesa no es más que la precursora de otra revolución mucho más grande, mucho más solemne, y que será la última.",
