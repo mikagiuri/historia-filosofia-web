@@ -503,7 +503,7 @@ const DILEMAS = [
   "debate": {
    "epoca": "1887",
    "texto": "«La rebelión de los esclavos en la moral comienza cuando el resentimiento mismo se vuelve creador y engendra valores. […] Mientras toda moral noble nace de un triunfante sí a sí misma, la moral de los esclavos dice no a lo que está fuera.»",
-   "fuente": "Nietzsche, La genealogía de la moral, I, 10 (texto de la PAU).",
+   "fuente": "Nietzsche, La genealogía de la moral, I, 10.",
    "unidad": "hf-sospecha"
   },
   "preguntas": [

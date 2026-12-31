@@ -1,15 +1,13 @@
-// Generado por tools/build_eje_cronologico.py (PERIODS y EVENTS). NO editar a mano.
-// 5 periodos · 5 acontecimientos · 37 representantes. events[i] abre periods[i].
+// Generado por tools/build_eje_cronologico.py (PERIODS). NO editar a mano.
+// 5 periodos · 37 representantes. Sin acontecimientos (regla del profesor, docs/36).
 const EJE_CRONOLOGICO = {
  "subject": "hf",
  "title": "Historia de la Filosofía",
- "sub": "Periodos, acontecimientos y autores",
+ "sub": "Periodos y autores",
  "txt": {
   "filtro": "Eje general",
   "siglos": "Siglos",
-  "evento": "Acontecimiento que lo abre",
   "reps": "Representantes",
-  "leyenda": "Acontecimientos que marcan el paso de un periodo a otro",
   "desliza": "Desliza para ver todo el eje →"
  },
  "ticks": [
@@ -295,43 +293,6 @@ const EJE_CRONOLOGICO = {
      ]
     }
    ]
-  }
- ],
- "events": [
-  {
-   "name": "El paso del mito al logos",
-   "date": "s. VI a. C.",
-   "year": -600,
-   "fila": 0,
-   "lado": 1
-  },
-  {
-   "name": "Caída de Roma",
-   "date": "476",
-   "year": 476,
-   "fila": 0,
-   "lado": 0
-  },
-  {
-   "name": "Colón en América",
-   "date": "1492",
-   "year": 1492,
-   "fila": 0,
-   "lado": -1
-  },
-  {
-   "name": "Revolución Científica",
-   "date": "s. XVI – XVII",
-   "year": 1600,
-   "fila": 1,
-   "lado": -1
-  },
-  {
-   "name": "Crisis de la razón ilustrada",
-   "date": "c. 1800",
-   "year": 1800,
-   "fila": 0,
-   "lado": 1
   }
  ]
 };

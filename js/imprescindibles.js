@@ -1203,7 +1203,7 @@ const IMPRESCINDIBLES = {
   ],
   "2": [
    5,
-   "El alma en Platón: el epígrafe que más ha caído en la PAU"
+   "El alma en Platón: su epígrafe que más ha caído en la PAU"
   ],
   "3": [
    5,

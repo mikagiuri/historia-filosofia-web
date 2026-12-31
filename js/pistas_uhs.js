@@ -502,7 +502,7 @@ const PISTAS = [
   "unidad": "hf-antropologia",
   "materia": "Filosofía · Platón",
   "titulo": "¿Cómo es el alma según Platón y qué es ser justo?",
-  "lede": "El epígrafe que más ha caído en la PAU: las tres partes del alma, sus virtudes y su reflejo en la ciudad. Pide solo las pistas que necesites.",
+  "lede": "El epígrafe de Platón que más ha caído en la PAU: las tres partes del alma, sus virtudes y su reflejo en la ciudad. Pide solo las pistas que necesites.",
   "ciclos": [
    {
     "fase": "Fase 1 · Recuperación",

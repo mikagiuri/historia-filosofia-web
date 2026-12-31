@@ -80,7 +80,7 @@ const LABMP = {
     altTeorema: "Captura de Isabelle: el teorema {t} y su prueba",
     altCaptura: "Captura de pantalla de Isabelle: {t}",
     gElige: "Elige una teoría", gNRetos: "{n} retos", gEmpieza: "para empezar",
-    gQTiempo: "¿Quién crea algo tiene que haber empezado antes?", gQReloj: "¿Qué es empezar, durar y sobrevivir, con instantes?",
+    gQTiempo: "¿Quien crea algo tiene que haber empezado antes?", gQReloj: "¿Qué es empezar, durar y sobrevivir, con instantes?",
     gQSpinoza: "¿Puede haber más de una sustancia?", gQVias: "¿Qué prueban de verdad las cinco vías de Tomás?",
     gQAnt: "¿Tiene comienzo el mundo? ¿Hay libertad?", gQCosmos: "¿Puede algo cambiar? ¿Quién hizo el cosmos?", gQTract: "¿El mundo son las cosas o los hechos?",
     gSobre: "Sobre esta teoría: de qué va y sus definiciones",

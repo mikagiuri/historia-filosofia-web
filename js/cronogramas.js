@@ -1,5 +1,5 @@
 // Generado por tools/cronogramas_extract.js desde zmos.txt (canónico LTFH) + cronogramas_extra.json. NO editar a mano.
-// 21 cronogramas · 20 timeline / 1 épocas.
+// 18 cronogramas · 17 timeline / 1 épocas.
 const CRONOGRAMAS = [
  {
   "id": "A1-OS-KRO-01",
@@ -703,13 +703,6 @@ const CRONOGRAMAS = [
     "note": "Museo y Biblioteca, fundados por los Ptolomeos (c. 295 a.C.); el barrio del Museo se destruye en el 272 d.C."
    },
    {
-    "name": "Cátedras de Atenas",
-    "start": 176,
-    "end": null,
-    "grp": 2,
-    "note": "Marco Aurelio dota en Atenas cuatro cátedras: platónica, aristotélica, estoica y epicúrea (176 d.C.)"
-   },
-   {
     "name": "Escuela de Plotino en Roma",
     "start": 244,
     "end": 270,
@@ -722,37 +715,6 @@ const CRONOGRAMAS = [
     "end": 610,
     "grp": 2,
     "note": "Neoplatónicos de Alejandría: de Hipatia (m. 415) a Esteban de Alejandría, que pasa a Constantinopla (c. 610)"
-   }
-  ],
-  "events": []
- },
- {
-  "id": "A9-KRO-01",
-  "code": "A9-KRO-01",
-  "title": "A9 · Recorrido cronológico",
-  "type": "timeline",
-  "start": -508,
-  "end": -322,
-  "axes": [
-   {
-    "name": "La democracia ateniense",
-    "start": -508,
-    "end": -322
-   },
-   {
-    "name": "Platón",
-    "start": -427,
-    "end": -347
-   },
-   {
-    "name": "Aristóteles",
-    "start": -384,
-    "end": -322
-   },
-   {
-    "name": "La crisis de la polis",
-    "start": -431,
-    "end": -322
    }
   ],
   "events": []
@@ -782,9 +744,6 @@ const CRONOGRAMAS = [
    },
    {
     "name": "Pensamiento político"
-   },
-   {
-    "name": "Acontecimientos"
    }
   ],
   "axes": [
@@ -922,81 +881,6 @@ const CRONOGRAMAS = [
     "end": 1342,
     "note": "El defensor de la paz",
     "grp": 5
-   },
-   {
-    "name": "Cristianismo, oficial",
-    "start": 380,
-    "note": "Edicto de Tesalónica, del emperador Teodosio I",
-    "grp": 6
-   },
-   {
-    "name": "Saqueo de Roma",
-    "start": 410,
-    "note": "Agustín responde con La ciudad de Dios",
-    "grp": 6
-   },
-   {
-    "name": "Cae Roma de Occidente",
-    "start": 476,
-    "note": "Final del Imperio romano de Occidente",
-    "grp": 6
-   },
-   {
-    "name": "Regla de san Benito",
-    "start": 530,
-    "note": "Hacia el 530: la base de los monasterios de Occidente",
-    "grp": 6
-   },
-   {
-    "name": "El islam, en la Península",
-    "start": 711,
-    "note": "Comienza al-Ándalus",
-    "grp": 6
-   },
-   {
-    "name": "Carlomagno, emperador",
-    "start": 800,
-    "note": "Escuelas, latín cuidado y copia de libros en todo su reino",
-    "grp": 6
-   },
-   {
-    "name": "Cisma de Oriente",
-    "start": 1054,
-    "note": "Se separan las Iglesias de Roma y de Constantinopla",
-    "grp": 6
-   },
-   {
-    "name": "Cruzadas",
-    "start": 1096,
-    "end": 1291,
-    "note": "De la primera cruzada a la pérdida de Acre",
-    "grp": 6
-   },
-   {
-    "name": "Universidad de París",
-    "start": 1215,
-    "note": "Año de sus estatutos; ya enseñaba antes",
-    "grp": 6
-   },
-   {
-    "name": "Condena de París",
-    "start": 1277,
-    "note": "El obispo Tempier condena 219 tesis",
-    "grp": 6
-   },
-   {
-    "name": "Los papas, en Aviñón",
-    "start": 1309,
-    "end": 1377,
-    "note": "El papado deja Roma",
-    "grp": 6
-   },
-   {
-    "name": "Peste negra",
-    "start": 1347,
-    "end": 1351,
-    "note": "Muere una parte enorme de la población europea",
-    "grp": 6
    }
   ],
   "events": [],
@@ -1667,6 +1551,12 @@ const CRONOGRAMAS = [
     "grp": 0
    },
    {
+    "name": "La Enciclopedia",
+    "start": 1751,
+    "end": 1772,
+    "grp": 0
+   },
+   {
     "name": "David Hume",
     "start": 1711,
     "end": 1776,
@@ -1742,68 +1632,6 @@ const CRONOGRAMAS = [
   ],
   "events": [],
   "groupsLabel": "Corrientes"
- },
- {
-  "id": "B2-KRO-01",
-  "code": "B2-KRO-01",
-  "title": "B2 · Recorrido cronológico",
-  "type": "timeline",
-  "start": 354,
-  "end": 1347,
-  "axes": [
-   {
-    "name": "Agustín",
-    "start": 354,
-    "end": 430
-   },
-   {
-    "name": "La recepción latina de Aristóteles",
-    "start": 1120,
-    "end": 1270
-   },
-   {
-    "name": "Tomás de Aquino",
-    "start": 1225,
-    "end": 1274
-   },
-   {
-    "name": "Ockham",
-    "start": 1287,
-    "end": 1347
-   }
-  ],
-  "events": []
- },
- {
-  "id": "B7-KRO-01",
-  "code": "B7-KRO-01",
-  "title": "B7 · Recorrido cronológico",
-  "type": "timeline",
-  "start": 1650,
-  "end": 1800,
-  "axes": [
-   {
-    "name": "La Ilustración temprana",
-    "start": 1650,
-    "end": 1750
-   },
-   {
-    "name": "La Enciclopedia",
-    "start": 1751,
-    "end": 1772
-   },
-   {
-    "name": "Rousseau",
-    "start": 1712,
-    "end": 1778
-   },
-   {
-    "name": "La Revolución francesa",
-    "start": 1789,
-    "end": 1799
-   }
-  ],
-  "events": []
  },
  {
   "id": "C-XIX-KRO-01",
@@ -2607,14 +2435,9 @@ const CRONOGRAMAS = [
   "code": "C10-KRO-01",
   "title": "Cronograma de los retos del siglo XXI",
   "type": "timeline",
-  "start": 1980,
+  "start": 1985,
   "end": 2026,
   "axes": [
-   {
-    "name": "La globalización neoliberal",
-    "start": 1980,
-    "end": 2026
-   },
    {
     "name": "La crítica del capitalismo de Klein",
     "start": 1999,

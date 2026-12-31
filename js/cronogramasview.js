@@ -11,7 +11,7 @@ function cronoTitle(c){ return (typeof CRONO_TITULOS !== "undefined" && CRONO_TI
 
 /* (12-10) época de cada cronograma del libro por su código (periodo/autores). Los de apertura (A1-OS «Viaje
    histórico», A2-OS «métodos») abarcan todas las épocas y van a «Todos» (int); el resto, a su época. */
-const CRONO_EPOCH = { "A1-OS": "int", "A2-OS": "int", "A-GRECIA": "ant", "A9": "ant", "B-MED": "med", "B-REN": "mod", "B-MOD": "mod", "B-ILU": "ilu", "B2": "med", "B7": "ilu", "C-XIX": "con", "C-XX": "con", "C5": "con", "C7": "con", "C8": "con", "C9": "con", "C10": "con" };
+const CRONO_EPOCH = { "A1-OS": "int", "A2-OS": "int", "A-GRECIA": "ant", "B-MED": "med", "B-REN": "mod", "B-MOD": "mod", "B-ILU": "ilu", "C-XIX": "con", "C-XX": "con", "C5": "con", "C7": "con", "C8": "con", "C9": "con", "C10": "con" };
 function cronoEpochOf(c){ const code = (c && c.code) || ""; for (const p of Object.keys(CRONO_EPOCH)) if (code.indexOf(p + "-") === 0 || code === p) return CRONO_EPOCH[p]; return "int"; }
 /* (24-09) el eje cronológico del curso (eje_cronologico.js, solo HF) va primero y es la portada de la sección */
 const EJE_ID = "eje";
@@ -99,7 +99,7 @@ function drawCrono(){
 /* (11-10) al pie de cada cronograma, la ficha (o fichas) de época que le corresponden (epocas_fichas.js, en Biografías):
    por el código (A-GRECIA, B-MED…) o por el tema de HF de su unidad (A9, B2, C5…); el A1 recorre toda la historia. */
 const CRONO_FICHAS = { "A1-OS": "*", "A-GRECIA": ["ant"], "B-MED": ["med"], "B-REN": ["ren"], "B-MOD": ["mod"], "B-ILU": ["ilu"], "C-XIX": ["con"], "C-XX": ["con2"],
-  "B2": ["med"], "B7": ["ilu"], "C5": ["con", "con2"], "C8": ["con", "con2"], "C9": ["ilu", "con", "con2"] };
+  "C5": ["con", "con2"], "C8": ["con", "con2"], "C9": ["ilu", "con", "con2"] };
 const CRONO_EPOCA_TIT = "Fichas de época";
 function cronoFichasHtml(c){
   if (typeof EPOCAS_FICHAS === "undefined" || typeof bioNombreFicha !== "function" || !document.getElementById("biografias")) return "";
@@ -274,16 +274,13 @@ function cronoEpochs(c){
 
 /* ---------- Eje cronológico del curso (24-09) ----------
    Datos: eje_cronologico.js (generado por tools/build_eje_cronologico.py, el mismo de la lámina
-   en Word). Periodos como barras en flecha sobre un eje lineal de años, acontecimientos en
-   etiquetas verdes bajo el eje y, debajo, una ficha por periodo (siglos, acontecimiento y
-   representantes). El ancho de las etiquetas se mide con la fuente de la página, así que
+   en Word). Periodos como barras en flecha sobre un eje lineal de años y, debajo, una
+   ficha por periodo (siglos y representantes). Sin acontecimientos (regla del profesor, 31-12). El ancho de los rótulos se mide con la fuente de la página, así que
    vale también para la versión en euskera. */
 const EJE = { W: 1100, AX0: -700, AX1: 2100, X0: 40, X1: 1060, LBL: 14, LEAD: 16, BAR_Y: 46, BAR_H: 20, TIP: 10, GAP: 3,
-  AXIS_Y: 92, YEAR_Y: 115, PILL_Y0: 128, PILL_H: 34, PILL_DY: 40, PN: 13, PD: 12 };
-EJE.H = EJE.PILL_Y0 + EJE.PILL_DY + EJE.PILL_H + 6;
-/* (30-12) en árabe, en espejo (véase cronoRtl): un punto y el borde izquierdo de una caja */
+  AXIS_Y: 92, YEAR_Y: 115, H: 128 };
+/* (30-12) en árabe, en espejo (véase cronoRtl) */
 function ejeM(x){ return cronoRtl() ? EJE.W - x : x; }
-function ejeR(x, w){ return cronoRtl() ? EJE.W - x - w : x; }
 function ejeX(y){ return EJE.X0 + (y - EJE.AX0) * (EJE.X1 - EJE.X0) / (EJE.AX1 - EJE.AX0); }
 /* colores del periodo: barra, texto en claro (ink) y texto en oscuro (dk, o la barra) */
 function ejeVars(p){ return "--pbar:" + p.bar + ";--pl:" + p.ink + ";--pd:" + (p.dk || p.bar); }
@@ -325,13 +322,6 @@ function ejeLabelX(periods){
   }
   return boxes.map(b => (b[0] + b[1]) / 2);
 }
-function ejePill(e){
-  const x = ejeX(e.year), w = Math.max(ejeTextW(e.name, EJE.PN, true), ejeTextW(e.date, EJE.PD, false)) + 22;
-  let left = e.lado > 0 ? x - 12 : e.lado < 0 ? x + 12 - w : x - w / 2;
-  left = Math.max(6, Math.min(left, EJE.W - 6 - w));
-  return { x: x, left: left, w: w, top: EJE.PILL_Y0 + (e.fila || 0) * EJE.PILL_DY };
-}
-
 function ejeSvg(E){
   const P = E.periods, esc = escapeCrono, f = v => v.toFixed(1);
   const label = escapeCrono(E.title + ": " + P.map(p => p.name).join(", ")).replace(/"/g, "");
@@ -343,36 +333,16 @@ function ejeSvg(E){
       '<text class="lbl" x="' + f(ejeM(lx[i])) + '" y="' + (EJE.BAR_Y - 10 - (ls.length - 1) * EJE.LEAD) + '" text-anchor="middle">' +
       ls.map((l, k) => '<tspan x="' + f(ejeM(lx[i])) + '"' + (k ? ' dy="' + EJE.LEAD + '"' : '') + '>' + esc(l) + '</tspan>').join("") + '</text></g>';
   });
-  const pills = E.events.map(ejePill);
-  // líneas de los acontecimientos: de la barra al eje y de debajo de los años a la etiqueta
-  pills.forEach(q => {
-    s += '<line class="lead" x1="' + f(ejeM(q.x)) + '" y1="' + (EJE.BAR_Y + EJE.BAR_H + 2) + '" x2="' + f(ejeM(q.x)) + '" y2="' + EJE.AXIS_Y + '"/>' +
-      '<line class="lead" x1="' + f(ejeM(q.x)) + '" y1="' + (EJE.YEAR_Y + 6) + '" x2="' + f(ejeM(q.x)) + '" y2="' + q.top + '"/>';
-  });
-  // eje con flechas y marcas cada 100 años (sin las que caen pegadas a un rombo)
-  const ay = EJE.AXIS_Y;
+  const ay = EJE.AXIS_Y;   // eje con flechas y marcas cada 100 años
   s += '<line class="axis" x1="14" y1="' + ay + '" x2="' + (EJE.W - 14) + '" y2="' + ay + '"/>' +
     '<polyline class="axis" points="26,' + (ay - 7) + ' 14,' + ay + ' 26,' + (ay + 7) + '"/>' +
     '<polyline class="axis" points="' + (EJE.W - 26) + ',' + (ay - 7) + ' ' + (EJE.W - 14) + ',' + ay + ' ' + (EJE.W - 26) + ',' + (ay + 7) + '"/>';
   for (let y = EJE.AX0 + 100; y < EJE.AX1; y += 100){
     const x = ejeX(y);
-    if (pills.some(q => Math.abs(q.x - x) < 10)) continue;
     const big = y % 500 === 0, d = big ? 7 : 4;
     s += '<line class="tick' + (big ? ' big' : '') + '" x1="' + f(ejeM(x)) + '" y1="' + (ay - d) + '" x2="' + f(ejeM(x)) + '" y2="' + (ay + d) + '"/>';
   }
-  pills.forEach(q => { s += '<rect class="dia" x="' + f(ejeM(q.x) - 5) + '" y="' + (ay - 5) + '" width="10" height="10" transform="rotate(45 ' + f(ejeM(q.x)) + ' ' + ay + ')"/>'; });
   (E.ticks || []).forEach(t => { s += '<text class="yr" x="' + f(ejeM(ejeX(t.year))) + '" y="' + EJE.YEAR_Y + '" text-anchor="middle">' + esc(t.label) + '</text>'; });
-  // etiquetas de los acontecimientos
-  E.events.forEach((e, i) => {
-    const q = pills[i];
-    s += '<rect class="pill" x="' + f(ejeR(q.left, q.w)) + '" y="' + q.top + '" width="' + f(q.w) + '" height="' + EJE.PILL_H + '" rx="5"/>' +
-      '<text class="pill-n" x="' + f(ejeM(q.left + 11)) + '" y="' + (q.top + 15) + '">' + esc(e.name) + '</text>' +
-      '<text class="pill-d" x="' + f(ejeM(q.left + 11)) + '" y="' + (q.top + 29) + '">' + esc(e.date) + '</text>';
-  });
-  // leyenda en la segunda fila, al principio
-  const ly = EJE.PILL_Y0 + EJE.PILL_DY + 10;
-  s += '<rect class="pill" x="' + ejeR(EJE.X0, 18) + '" y="' + ly + '" width="18" height="12" rx="3"/>' +
-    '<text class="leg" x="' + ejeM(EJE.X0 + 26) + '" y="' + (ly + 11) + '">' + esc(E.txt.leyenda) + '</text>';
   return s + '</svg>';
 }
 
@@ -394,12 +364,9 @@ function ejeReps(p){
 function ejeGrid(E){
   const T = E.txt;
   return '<div class="eje-grid">' + E.periods.map((p, i) => {
-    const ev = E.events[i] || {};
     return '<div class="eje-col eje-c" style="' + ejeVars(p) + '">' +
       '<h3 class="eje-per">' + (ejeFicha(i) ? '<button type="button" class="eje-per-btn" data-eje-epoca="' + ejeFicha(i) + '" title="' + escapeCrono(EJE_VER_EPOCA) + '">' + escapeCrono(p.name) + ' <span aria-hidden="true">›</span></button>' : escapeCrono(p.name)) + '</h3>' +
       '<p class="eje-k">' + escapeCrono(T.siglos) + '</p><p class="eje-siglos">' + escapeCrono(p.siglos) + '</p>' +
-      '<p class="eje-k">' + escapeCrono(T.evento) + '</p><p class="eje-evt"><span class="eje-pill">' + escapeCrono(ev.name) +
-      '</span> <span class="eje-dt">' + escapeCrono(ev.date) + '</span></p>' +
       '<p class="eje-k">' + escapeCrono(T.reps) + '</p>' + ejeReps(p) + '</div>';
   }).join("") + '</div>';
 }
@@ -422,7 +389,7 @@ function ejeFiltered(E, range){
   if (!range) return E;
   const [a, b] = range;
   const keep = E.periods.map(p => p.end >= a && p.start <= b);
-  return { ...E, periods: E.periods.filter((_, i) => keep[i]), events: E.events.filter((_, i) => keep[i]) };
+  return { ...E, periods: E.periods.filter((_, i) => keep[i]) };
 }
 function ejeCard(E, range){
   const F = ejeFiltered(E, range);
@@ -458,60 +425,138 @@ function loadCrono(k){
 function escapeCrono(s){ return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 
 /* ---------- init ---------- */
-/* ===== Nombres de pensadores → su ficha en «Biografías» (25-09) =====
-   Tras dibujar un cronograma (líneas de tiempo SVG, fichas por épocas o eje del curso) se buscan en su
+/* ===== Nombres de pensadores → su ficha en «Biografías» (25-09; reglas de nombres, 31-12) =====
+   Tras dibujar un cronograma (líneas de tiempo SVG, fichas por épocas o eje del curso) o los «Esquemas de autor» se buscan en su
    texto los nombres de los pensadores con ficha y se convierten en enlaces (#biografias/<id>).
-   Alias: los de tools/biografias_autores.txt (CRONO_ILU_ALIAS, generado; regenerar si cambia esa lista)
-   + el nombre de la ficha tal como está en esta web (en euskera, «Platon», «Tomas Akinokoa»…) y su forma
-   corta. Un alias que valga para dos pensadores se descarta (mejor sin enlace que con uno equivocado). */
-const CRONO_ILU_ALIAS = {"homero":["Homero"],"hesiodo":["Hesíodo"],"tales":["Tales de Mileto","Tales"],"anaximandro":["Anaximandro"],"anaximenes":["Anaxímenes"],"pitagoras":["Pitágoras de Samos","Pitágoras"],"jenofanes":["Jenófanes de Colofón","Jenófanes"],"heraclito":["Heráclito de Éfeso","Heráclito"],"parmenides":["Parménides de Elea","Parménides"],"anaxagoras":["Anaxágoras de Clazómenas","Anaxágoras"],"empedocles":["Empédocles de Agrigento","Empédocles"],"solon":["Solón"],"protagoras":["Protágoras de Abdera","Protágoras"],"gorgias":["Gorgias de Leontinos","Gorgias"],"policleto":["Policleto"],"socrates":["Sócrates"],"aspasia":["Aspasia de Mileto","Aspasia"],"democrito":["Demócrito de Abdera","Demócrito"],"hipias":["Hipias de Élide","Hipias"],"antistenes":["Antístenes"],"aristipo":["Aristipo de Cirene","Aristipo"],"platon":["Platón"],"diogenes":["Diógenes de Sinope","Diógenes"],"aristoteles":["Aristóteles"],"pirron":["Pirrón de Elis","Pirrón"],"epicuro":["Epicuro"],"zenon":["Zenón de Citio"],"filolao":["Filolao de Crotona","Filolao"],"arquitas":["Arquitas de Tarento","Arquitas"],"zenon_elea":["Zenón de Elea"],"meliso":["Meliso de Samos","Meliso"],"leucipo":["Leucipo"],"trasimaco":["Trasímaco de Calcedonia","Trasímaco"],"espeusipo":["Espeusipo"],"arcesilao":["Arcesilao de Pitane","Arcesilao"],"carneades":["Carnéades de Cirene","Carnéades"],"teofrasto":["Teofrasto de Ereso","Teofrasto"],"straton":["Estratón de Lámpsaco","Estratón"],"crates":["Crates de Tebas","Crates"],"timon":["Timón de Fliunte"],"cleantes":["Cleantes de Aso","Cleantes"],"crisipo":["Crisipo de Solos","Crisipo"],"seneca":["Séneca"],"tertuliano":["Tertuliano"],"plotino":["Plotino"],"hipatia":["Hipatia de Alejandría","Hipatia"],"agustin":["Agustín de Hipona","San Agustín","S. Agustín","Agustín"],"anselmo":["Anselmo de Canterbury","Anselmo"],"abelardo":["Pedro Abelardo","Abelardo"],"hildegarda":["Hildegarda de Bingen","Hildegarda"],"averroes":["Averroes"],"tomas":["Tomás de Aquino","Santo Tomás","S. Tomás"],"ockham":["Guillermo de Ockham","Ockham"],"maquiavelo":["Nicolás Maquiavelo","Maquiavelo"],"copernico":["Nicolás Copérnico","Copérnico"],"lutero":["Martín Lutero","Lutero"],"calvino":["Juan Calvino","Calvino"],"galileo":["Galileo Galilei","Galileo"],"kepler":["Johannes Kepler","Kepler"],"harvey":["William Harvey","Harvey"],"hobbes":["Thomas Hobbes","Hobbes"],"descartes":["René Descartes","Descartes"],"isabel":["Isabel de Bohemia"],"spinoza":["Baruch Spinoza","Spinoza"],"locke":["John Locke","Locke"],"malebranche":["Nicolas Malebranche","Malebranche"],"newton":["Isaac Newton","Newton"],"leibniz":["Gottfried Wilhelm Leibniz","Leibniz"],"berkeley":["George Berkeley","Berkeley"],"montesquieu":["Montesquieu"],"voltaire":["Voltaire"],"hume":["David Hume","Hume"],"lamettrie":["Julien Offray de La Mettrie","La Mettrie"],"rousseau":["Jean-Jacques Rousseau","Rousseau"],"diderot":["Denis Diderot","Diderot"],"dalembert":["Jean le Rond d'Alembert","D'Alembert","d'Alembert"],"baumgarten":["Alexander Baumgarten","Baumgarten"],"smith":["Adam Smith"],"kant":["Immanuel Kant","Kant"],"lamarck":["Jean-Baptiste Lamarck","Lamarck"],"bentham":["Jeremy Bentham","Bentham"],"gouges":["Olympe de Gouges","De Gouges"],"wollstonecraft":["Mary Wollstonecraft","Wollstonecraft"],"hegel":["Georg Wilhelm Friedrich Hegel","Hegel"],"comte":["Auguste Comte","Comte"],"feuerbach":["Ludwig Feuerbach","Feuerbach"],"mill":["John Stuart Mill","Stuart Mill"],"darwin":["Charles Darwin","Darwin"],"boole":["George Boole","Boole"],"marx":["Karl Marx","Marx"],"mendel":["Gregor Mendel","Mendel"],"wallace":["Alfred Russel Wallace","Wallace"],"kropotkin":["Piotr Kropotkin","Kropotkin"],"tylor":["Edward B. Tylor","Tylor"],"nietzsche":["Friedrich Nietzsche","Nietzsche"],"james":["William James"],"freud":["Sigmund Freud","Freud"],"frege":["Gottlob Frege","Frege"],"unamuno":["Miguel de Unamuno","Unamuno"],"whitehead":["Alfred North Whitehead","Whitehead"],"weber":["Max Weber","Weber"],"curie":["Marie Curie","Curie"],"russell":["Bertrand Russell","Russell"],"moore":["George Edward Moore","Moore"],"scheler":["Max Scheler","Scheler"],"schlick":["Moritz Schlick","Schlick"],"einstein":["Albert Einstein","Einstein"],"ortega":["José Ortega y Gasset","Ortega"],"sapir":["Edward Sapir","Sapir"],"duchamp":["Marcel Duchamp","Duchamp"],"wittgenstein":["Ludwig Wittgenstein","Wittgenstein"],"heidegger":["Martin Heidegger","Heidegger"],"carnap":["Rudolf Carnap","Carnap"],"horkheimer":["Max Horkheimer","Horkheimer"],"benjamin":["Walter Benjamin"],"whorf":["Benjamin Lee Whorf","Whorf"],"gadamer":["Hans-Georg Gadamer","Gadamer"],"ryle":["Gilbert Ryle","Ryle"],"popper":["Karl Popper","Popper"],"adorno":["Theodor W. Adorno","Adorno"],"zambrano":["María Zambrano","Zambrano"],"sartre":["Jean-Paul Sartre","Sartre"],"arendt":["Hannah Arendt","Arendt"],"beauvoir":["Simone de Beauvoir","Beauvoir"],"turing":["Alan Turing","Turing"],"camus":["Albert Camus","Camus"],"shannon":["Claude Shannon","Shannon"],"franklin":["Rosalind Franklin"],"ricoeur":["Paul Ricoeur","Ricoeur"],"rawls":["John Rawls","Rawls"],"kuhn":["Thomas Kuhn","Kuhn"],"lyotard":["Jean-François Lyotard","Lyotard"],"bauman":["Zygmunt Bauman","Bauman"],"danto":["Arthur Danto","Danto"],"foucault":["Michel Foucault","Foucault"],"dickie":["George Dickie","Dickie"],"habermas":["Jürgen Habermas","Habermas"],"wilson":["Edward O. Wilson"],"txillardegi":["Txillardegi"],"baudrillard":["Jean Baudrillard","Baudrillard"],"debord":["Guy Debord","Debord"],"derrida":["Jacques Derrida","Derrida"],"vattimo":["Gianni Vattimo","Vattimo"],"azurmendi":["Joxe Azurmendi","Azurmendi"],"ingham":["Geoffrey Ingham","Ingham"],"nussbaum":["Martha Nussbaum","Nussbaum"],"butler":["Judith Butler","Butler"],"han":["Byung-Chul Han"],"herrero":["Yayo Herrero"],"chalmers":["David Chalmers","Chalmers"],"klein":["Naomi Klein"],"preciado":["Paul B. Preciado","Preciado"],"bostrom":["Nick Bostrom","Bostrom"]};
-let _cronoIluRe = null, _cronoIluMap = null;
-function cronoIluIndex(){
-  if (_cronoIluMap || typeof BIOGRAFIAS === "undefined") return _cronoIluMap;
-  const cand = {};                                   /* alias → conjunto de ids */
-  const add = (a, id) => { a = (a || "").trim(); if (a.length < 4) return; (cand[a] = cand[a] || new Set()).add(id); };
-  Object.keys(BIOGRAFIAS).forEach(id => {
-    (CRONO_ILU_ALIAS[id] || []).forEach(a => add(a, id));
-    const n = BIOGRAFIAS[id].name || ""; add(n, id);
-    const w = n.split(/\s+/);
-    if (w.length > 1){
-      if (/\s(de|del|d'|von|van)\s/i.test(n) || /[kg]oa$/i.test(n)) add(w[0], id);   /* «Tales de Mileto», «Tales Miletokoa», «Xenofanes Kolofongoa» → Tales, Xenofanes */
-      else add(w[w.length - 1], id);                                                 /* «Immanuel Kant» → Kant */
-    }
-  });
-  _cronoIluMap = new Map();
-  Object.keys(cand).forEach(a => { if (cand[a].size === 1) _cronoIluMap.set(a, [...cand[a]][0]); });
-  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const keys = [..._cronoIluMap.keys()].sort((a, b) => b.length - a.length);   /* el más largo primero */
-  /* (29-09) un nombre seguido de «de» + mayúscula que no es su alias completo es otro pensador
-     («Zenón de Elea» no es Zenón de Citio): sin enlace */
-  _cronoIluRe = keys.length ? new RegExp("(?<![\\p{L}\\p{N}])(" + keys.map(esc).join("|") + ")(?![\\p{L}\\p{N}])(?! de \\p{Lu})", "gu") : null;
-  return _cronoIluMap;
+   Qué formas valen (CRONO_ILU, lo escribe tools/build_biografias.js con tools/biografias_autores.txt; no se toca a mano):
+   · a: las formas de esa lista, más el nombre de la ficha tal como está en esta web («Platon», «Tomas Akinokoa»…);
+   · c: qué parte del nombre basta sola en las demás lenguas: p1 = la primera palabra (Tales), u1 = la última (Kant), u2 = las dos últimas;
+   · o: otras personas que se llaman igual: «Ramiro de Maeztu» no es María de Maeztu.
+   Una forma que valga para dos pensadores se descarta. Y se mira el nombre ENTERO que la rodea, aunque esté partido en dos líneas:
+   si lleva otro nombre o apellido que no es de ese pensador, es otra persona y no se enlaza («Harriet Taylor Mill» no es John Stuart
+   Mill; «Juan Damasceno» no es Juan Ginés de Sepúlveda); si es suyo, se subraya entero («Duns Escoto», «Johann G. Fichte»).
+   Lo comprueba tools/check_biografias_temas.js. */
+const CRONO_ILU = {"homero":{"a":["Homero"]},"hesiodo":{"a":["Hesíodo"]},"tales":{"a":["Tales de Mileto","Tales"],"c":"p1"},"anaximandro":{"a":["Anaximandro"]},"anaximenes":{"a":["Anaxímenes"]},"pitagoras":{"a":["Pitágoras de Samos","Pitágoras"],"c":"p1"},"filolao":{"a":["Filolao de Crotona","Filolao"],"c":"p1"},"arquitas":{"a":["Arquitas de Tarento","Arquitas"],"c":"p1"},"jenofanes":{"a":["Jenófanes de Colofón","Jenófanes"],"c":"p1"},"heraclito":{"a":["Heráclito de Éfeso","Heráclito"],"c":"p1"},"parmenides":{"a":["Parménides de Elea","Parménides"],"c":"p1"},"zenon_elea":{"a":["Zenón de Elea"]},"meliso":{"a":["Meliso de Samos","Meliso"],"c":"p1"},"anaxagoras":{"a":["Anaxágoras de Clazómenas","Anaxágoras"],"c":"p1"},"empedocles":{"a":["Empédocles de Agrigento","Empédocles"],"c":"p1"},"leucipo":{"a":["Leucipo"]},"solon":{"a":["Solón"]},"protagoras":{"a":["Protágoras de Abdera","Protágoras"],"c":"p1"},"gorgias":{"a":["Gorgias de Leontinos","Gorgias"],"c":"p1"},"trasimaco":{"a":["Trasímaco de Calcedonia","Trasímaco"],"c":"p1"},"policleto":{"a":["Policleto"]},"socrates":{"a":["Sócrates"],"o":["Sócrates Escolástico"]},"aspasia":{"a":["Aspasia de Mileto","Aspasia"],"c":"p1"},"democrito":{"a":["Demócrito de Abdera","Demócrito"],"c":"p1"},"hipias":{"a":["Hipias de Élide","Hipias"],"c":"p1"},"antistenes":{"a":["Antístenes"]},"aristipo":{"a":["Aristipo de Cirene","Aristipo"],"c":"p1"},"platon":{"a":["Platón"]},"espeusipo":{"a":["Espeusipo"]},"diogenes":{"a":["Diógenes de Sinope","Diógenes"],"c":"p1","o":["Diógenes Laercio","Diógenes e Isidoro","Diógenes de Fenicia"]},"crates":{"a":["Crates de Tebas","Crates"],"c":"p1"},"aristoteles":{"a":["Aristóteles"]},"teofrasto":{"a":["Teofrasto de Ereso","Teofrasto"],"c":"p1"},"straton":{"a":["Estratón de Lámpsaco","Estratón"],"c":"p1"},"pirron":{"a":["Pirrón de Elis","Pirrón"],"c":"p1"},"timon":{"a":["Timón de Fliunte","Timón"],"c":"p1"},"arcesilao":{"a":["Arcesilao de Pitane","Arcesilao"],"c":"p1"},"carneades":{"a":["Carnéades de Cirene","Carnéades"],"c":"p1"},"epicuro":{"a":["Epicuro"]},"zenon":{"a":["Zenón de Citio"]},"cleantes":{"a":["Cleantes de Aso","Cleantes"],"c":"p1"},"crisipo":{"a":["Crisipo de Solos","Crisipo"],"c":"p1"},"seneca":{"a":["Séneca"]},"tertuliano":{"a":["Tertuliano"]},"plotino":{"a":["Plotino"]},"hipatia":{"a":["Hipatia de Alejandría","Hipatia"],"c":"p1"},"agustin":{"a":["Agustín de Hipona","San Agustín","S. Agustín","Agustín"],"c":"p1"},"escoto_erigena":{"a":["Juan Escoto Erígena","Escoto Erígena","Erígena"],"c":"u1 u2"},"anselmo":{"a":["Anselmo de Canterbury","Anselmo"],"c":"p1"},"avicena":{"a":["Avicena"]},"abelardo":{"a":["Pedro Abelardo","Abelardo"],"c":"u1"},"eloisa":{"a":["Eloísa"]},"alberto_magno":{"a":["Alberto Magno"]},"roger_bacon":{"a":["Roger Bacon"]},"hildegarda":{"a":["Hildegarda de Bingen","Hildegarda"],"c":"p1"},"averroes":{"a":["Averroes"]},"avempace":{"a":["Avempace"]},"maimonides":{"a":["Maimónides"]},"tomas":{"a":["Tomás de Aquino","Santo Tomás","santo Tomás","S. Tomás","Tomás"],"c":"p1"},"dante":{"a":["Dante Alighieri","Dante"],"c":"p1"},"llull":{"a":["Ramon Llull","Llull","Raimundo Lulio"],"c":"u1"},"duns_escoto":{"a":["Juan Duns Escoto","Duns Escoto"],"c":"u2"},"ockham":{"a":["Guillermo de Ockham","Ockham"],"c":"u1"},"nicolas_cusa":{"a":["Nicolás de Cusa","Cusano"]},"maquiavelo":{"a":["Nicolás Maquiavelo","Maquiavelo"],"c":"u1"},"erasmo":{"a":["Erasmo de Róterdam","Erasmo"],"c":"p1"},"pico":{"a":["Giovanni Pico della Mirandola","Pico della Mirandola"]},"tomas_moro":{"a":["Tomás Moro"]},"giordano_bruno":{"a":["Giordano Bruno"]},"francis_bacon":{"a":["Francis Bacon","Bacon"],"c":"u1","o":["Roger Bacon"]},"copernico":{"a":["Nicolás Copérnico","Copérnico"],"c":"u1"},"lutero":{"a":["Martín Lutero","Lutero"],"c":"u1"},"calvino":{"a":["Juan Calvino","Calvino"],"c":"u1"},"galileo":{"a":["Galileo Galilei","Galileo"],"c":"p1"},"kepler":{"a":["Johannes Kepler","Kepler"],"c":"u1"},"harvey":{"a":["William Harvey","Harvey"],"c":"u1","o":["David Harvey"]},"hobbes":{"a":["Thomas Hobbes","Hobbes"],"c":"u1"},"descartes":{"a":["René Descartes","Descartes"],"c":"u1"},"isabel":{"a":["Isabel de Bohemia"]},"spinoza":{"a":["Baruch Spinoza","Spinoza"],"c":"u1"},"locke":{"a":["John Locke","Locke"],"c":"u1"},"malebranche":{"a":["Nicolas Malebranche","Malebranche"],"c":"u1"},"newton":{"a":["Isaac Newton","Newton"],"c":"u1"},"leibniz":{"a":["Gottfried Wilhelm Leibniz","Leibniz"],"c":"u1"},"berkeley":{"a":["George Berkeley","Berkeley"],"c":"u1"},"montesquieu":{"a":["Montesquieu"]},"helvetius":{"a":["Claude-Adrien Helvétius","Helvétius","Helvecio"],"c":"u1"},"holbach":{"a":["Barón d'Holbach","Holbach","d'Holbach","D'Holbach"],"c":"u1"},"hamilton":{"a":["Alexander Hamilton"]},"voltaire":{"a":["Voltaire"]},"hume":{"a":["David Hume","Hume"],"c":"u1"},"lamettrie":{"a":["Julien Offray de La Mettrie","La Mettrie"],"c":"u2"},"rousseau":{"a":["Jean-Jacques Rousseau","Rousseau"],"c":"u1"},"diderot":{"a":["Denis Diderot","Diderot"],"c":"u1"},"dalembert":{"a":["Jean le Rond d'Alembert","D'Alembert","d'Alembert"],"c":"u1"},"baumgarten":{"a":["Alexander Baumgarten","Baumgarten"],"c":"u1"},"smith":{"a":["Adam Smith","Smith"],"c":"u1"},"kant":{"a":["Immanuel Kant","Kant"],"c":"u1"},"lamarck":{"a":["Jean-Baptiste Lamarck","Lamarck"],"c":"u1"},"bentham":{"a":["Jeremy Bentham","Bentham"],"c":"u1"},"gouges":{"a":["Olympe de Gouges","De Gouges"]},"wollstonecraft":{"a":["Mary Wollstonecraft","Wollstonecraft"],"c":"u1"},"hegel":{"a":["Georg Wilhelm Friedrich Hegel","Hegel"],"c":"u1"},"comte":{"a":["Auguste Comte","Comte"],"c":"u1"},"feuerbach":{"a":["Ludwig Feuerbach","Feuerbach"],"c":"u1"},"mill":{"a":["John Stuart Mill","Stuart Mill","Mill"],"c":"u1 u2"},"darwin":{"a":["Charles Darwin","Darwin"],"c":"u1"},"euler":{"a":["Leonhard Euler","Euler"],"c":"u1"},"de_morgan":{"a":["Augustus De Morgan","De Morgan"],"c":"u2"},"boole":{"a":["George Boole","Boole"],"c":"u1"},"venn":{"a":["John Venn","Venn"],"c":"u1"},"marx":{"a":["Karl Marx","Marx"],"c":"u1"},"mendel":{"a":["Gregor Mendel","Mendel"],"c":"u1"},"wallace":{"a":["Alfred Russel Wallace","Wallace"],"c":"u1"},"kropotkin":{"a":["Piotr Kropotkin","Kropotkin"],"c":"u1"},"tylor":{"a":["Edward B. Tylor","Tylor"],"c":"u1"},"nietzsche":{"a":["Friedrich Nietzsche","Nietzsche"],"c":"u1"},"james":{"a":["William James"]},"freud":{"a":["Sigmund Freud","Freud"],"c":"u1"},"frege":{"a":["Gottlob Frege","Frege"],"c":"u1"},"unamuno":{"a":["Miguel de Unamuno","Unamuno"],"c":"u1"},"whitehead":{"a":["Alfred North Whitehead","Whitehead"],"c":"u1"},"weber":{"a":["Max Weber","Weber"],"c":"u1","o":["Ernst Weber","Loewenstein y Weber"]},"curie":{"a":["Marie Curie","Curie"],"c":"u1","o":["laboratorio Curie"]},"russell":{"a":["Bertrand Russell","Russell"],"c":"u1","o":["Stuart Russell"]},"moore":{"a":["George Edward Moore","Moore"],"c":"u1"},"scheler":{"a":["Max Scheler","Scheler"],"c":"u1"},"schlick":{"a":["Moritz Schlick","Schlick"],"c":"u1"},"einstein":{"a":["Albert Einstein","Einstein"],"c":"u1"},"ortega":{"a":["José Ortega y Gasset","Ortega"]},"sapir":{"a":["Edward Sapir","Sapir"],"c":"u1"},"duchamp":{"a":["Marcel Duchamp","Duchamp"],"c":"u1"},"wittgenstein":{"a":["Ludwig Wittgenstein","Wittgenstein"],"c":"u1"},"heidegger":{"a":["Martin Heidegger","Heidegger"],"c":"u1"},"carnap":{"a":["Rudolf Carnap","Carnap"],"c":"u1"},"horkheimer":{"a":["Max Horkheimer","Horkheimer"],"c":"u1"},"benjamin":{"a":["Walter Benjamin"]},"whorf":{"a":["Benjamin Lee Whorf","Whorf"],"c":"u1"},"gadamer":{"a":["Hans-Georg Gadamer","Gadamer"],"c":"u1"},"ryle":{"a":["Gilbert Ryle","Ryle"],"c":"u1"},"popper":{"a":["Karl Popper","Popper"],"c":"u1"},"adorno":{"a":["Theodor W. Adorno","Adorno"],"c":"u1"},"zambrano":{"a":["María Zambrano","Zambrano"],"c":"u1"},"sartre":{"a":["Jean-Paul Sartre","Sartre"],"c":"u1"},"arendt":{"a":["Hannah Arendt","Arendt"],"c":"u1"},"beauvoir":{"a":["Simone de Beauvoir","Beauvoir"],"c":"u1"},"turing":{"a":["Alan Turing","Turing"],"c":"u1"},"camus":{"a":["Albert Camus","Camus"],"c":"u1"},"shannon":{"a":["Claude Shannon","Shannon"],"c":"u1"},"franklin":{"a":["Rosalind Franklin"]},"ricoeur":{"a":["Paul Ricoeur","Ricoeur"],"c":"u1"},"rawls":{"a":["John Rawls","Rawls"],"c":"u1"},"kuhn":{"a":["Thomas Kuhn","Kuhn"],"c":"u1"},"lyotard":{"a":["Jean-François Lyotard","Lyotard"],"c":"u1"},"bauman":{"a":["Zygmunt Bauman","Bauman"],"c":"u1"},"danto":{"a":["Arthur Danto","Danto"],"c":"u1"},"foucault":{"a":["Michel Foucault","Foucault"],"c":"u1"},"dickie":{"a":["George Dickie","Dickie"],"c":"u1"},"habermas":{"a":["Jürgen Habermas","Habermas"],"c":"u1"},"wilson":{"a":["Edward O. Wilson","Wilson"],"c":"u1"},"txillardegi":{"a":["Txillardegi"]},"baudrillard":{"a":["Jean Baudrillard","Baudrillard"],"c":"u1"},"debord":{"a":["Guy Debord","Debord"],"c":"u1"},"derrida":{"a":["Jacques Derrida","Derrida"],"c":"u1"},"vattimo":{"a":["Gianni Vattimo","Vattimo"],"c":"u1"},"azurmendi":{"a":["Joxe Azurmendi","Azurmendi"],"c":"u1"},"ingham":{"a":["Geoffrey Ingham","Ingham"],"c":"u1"},"nussbaum":{"a":["Martha Nussbaum","Nussbaum"],"c":"u1"},"butler":{"a":["Judith Butler","Butler"],"c":"u1","o":["Joseph Butler"]},"han":{"a":["Byung-Chul Han"]},"herrero":{"a":["Yayo Herrero"]},"chalmers":{"a":["David Chalmers","Chalmers"],"c":"u1","o":["Alan Chalmers"]},"klein":{"a":["Naomi Klein","Klein"],"c":"u1"},"preciado":{"a":["Paul B. Preciado","Preciado"],"c":"u1"},"bostrom":{"a":["Nick Bostrom","Bostrom"],"c":"u1"},"campanella":{"a":["Tommaso Campanella","Campanella"],"c":"u1"},"morelly":{"a":["Étienne-Gabriel Morelly","Morelly"],"c":"u1"},"mably":{"a":["Gabriel Bonnot de Mably","Mably"],"c":"u1"},"babeuf":{"a":["François-Noël Babeuf","Babeuf"],"c":"u1"},"buonarroti":{"a":["Filippo Buonarroti","Buonarroti"],"c":"u1"},"hebert":{"a":["Jacques-René Hébert","Hébert"],"c":"u1"},"roux":{"a":["Jacques Roux","Roux"],"c":"u1"},"leclerc":{"a":["Théophile Leclerc","Leclerc"],"c":"u1"},"godwin":{"a":["William Godwin","Godwin"],"c":"u1"},"jefferson":{"a":["Thomas Jefferson","Jefferson"],"c":"u1"},"malthus":{"a":["Thomas Robert Malthus","Malthus"],"c":"u1"},"laborde":{"a":["Alexandre de Laborde","Laborde"],"c":"u1"},"saint-simon":{"a":["Henri de Saint-Simon","Saint-Simon"],"c":"u1"},"fourier":{"a":["Charles Fourier","Fourier"],"c":"u1"},"owen":{"a":["Robert Owen","Owen"],"c":"u1"},"thompson":{"a":["William Thompson","Thompson"],"c":"u1","o":["Dennis Thompson","E. P. Thompson","Varela, Thompson y Rosch"]},"considerant":{"a":["Victor Considerant","Considerant"],"c":"u1"},"cabet":{"a":["Étienne Cabet","Cabet"],"c":"u1"},"lamennais":{"a":["Félicité de Lamennais","Lamennais"],"c":"u1"},"dezamy":{"a":["Théodore Dézamy","Dézamy"],"c":"u1"},"gay":{"a":["Jules Gay"]},"proudhon":{"a":["Pierre-Joseph Proudhon","Proudhon"],"c":"u1"},"lessing":{"a":["Gotthold Ephraim Lessing","Lessing"],"c":"u1"},"mendelssohn":{"a":["Moses Mendelssohn","Mendelssohn"],"c":"u1"},"jacobi":{"a":["Friedrich Heinrich Jacobi","Jacobi"],"c":"u1"},"hamann":{"a":["Johann Georg Hamann","Hamann"],"c":"u1"},"herder":{"a":["Johann Gottfried Herder","Herder"],"c":"u1"},"goethe":{"a":["Johann Wolfgang von Goethe","Goethe"],"c":"u1"},"schiller":{"a":["Friedrich Schiller","Schiller"],"c":"u1"},"fichte":{"a":["Johann Gottlieb Fichte","Fichte"],"c":"u1"},"schelling":{"a":["Friedrich Wilhelm Joseph Schelling","Schelling"],"c":"u1"},"holderlin":{"a":["Friedrich Hölderlin","Hölderlin"],"c":"u1"},"novalis":{"a":["Novalis"]},"schlegel":{"a":["Friedrich Schlegel"]},"schleiermacher":{"a":["Friedrich Schleiermacher","Schleiermacher"],"c":"u1"},"heine":{"a":["Heinrich Heine","Heine"],"c":"u1"},"balzac":{"a":["Honoré de Balzac","Balzac"],"c":"u1"},"dickens":{"a":["Charles Dickens","Dickens"],"c":"u1"},"buchner":{"a":["Georg Büchner","Büchner"],"c":"u1"},"confucio":{"a":["Confucio"]},"mencio":{"a":["Mencio"]},"epicteto":{"a":["Epicteto"]},"marco_aurelio":{"a":["Marco Aurelio"]},"montaigne":{"a":["Michel de Montaigne","Montaigne"],"c":"u1"},"pascal":{"a":["Blaise Pascal","Pascal"],"c":"u1"},"schopenhauer":{"a":["Arthur Schopenhauer","Schopenhauer"],"c":"u1"},"kierkegaard":{"a":["Søren Kierkegaard","Kierkegaard"],"c":"u1"},"buda":{"a":["Siddhartha Gautama, el Buda","Buda","Siddhartha Gautama"],"c":"u1"},"lao_zi":{"a":["Lao Zi","Laozi","Lao Tse"]},"leonardo":{"a":["Leonardo da Vinci"]},"du_chatelet":{"a":["Émilie du Châtelet","Du Châtelet"]},"bergson":{"a":["Henri Bergson","Bergson"],"c":"u1"},"husserl":{"a":["Edmund Husserl","Husserl"],"c":"u1"},"jaspers":{"a":["Karl Jaspers","Jaspers"],"c":"u1"},"marcuse":{"a":["Herbert Marcuse","Marcuse"],"c":"u1"},"gramsci":{"a":["Antonio Gramsci","Gramsci"],"c":"u1"},"luxemburgo":{"a":["Rosa Luxemburgo","Luxemburgo","Luxemburg"],"c":"u1"},"kollontai":{"a":["Aleksandra Kollontái","Kollontai","Kollontái"],"c":"u1"},"weil":{"a":["Simone Weil","Weil"],"c":"u1"},"dewey":{"a":["John Dewey","Dewey"],"c":"u1"},"rorty":{"a":["Richard Rorty","Rorty"],"c":"u1"},"deleuze":{"a":["Gilles Deleuze","Deleuze"],"c":"u1"},"feyerabend":{"a":["Paul Feyerabend","Feyerabend"],"c":"u1"},"bayle":{"a":["Pierre Bayle","Bayle"],"c":"u1"},"quintiliano":{"a":["Quintiliano","Marco Fabio Quintiliano"]},"isidoro":{"a":["Isidoro de Sevilla","Isidoro","San Isidoro"],"c":"p1","o":["Diógenes e Isidoro","Isidoro de Gaza"]},"vives":{"a":["Juan Luis Vives","Vives"],"c":"u1"},"vitoria":{"a":["Francisco de Vitoria"]},"las_casas":{"a":["Bartolomé de las Casas","Las Casas"]},"sepulveda":{"a":["Juan Ginés de Sepúlveda","Sepúlveda"],"c":"u1"},"servet":{"a":["Miguel Servet","Servet"],"c":"u1"},"suarez":{"a":["Francisco Suárez","Suárez"],"c":"u1"},"gracian":{"a":["Baltasar Gracián","Gracián"],"c":"u1"},"feijoo":{"a":["Benito Jerónimo Feijoo","Feijoo"],"c":"u1"},"jovellanos":{"a":["Gaspar Melchor de Jovellanos","Jovellanos"],"c":"u1"},"balmes":{"a":["Jaime Balmes","Balmes","Jaume Balmes"],"c":"u1"},"gaos":{"a":["José Gaos","Gaos"],"c":"u1"},"hiparquia":{"a":["Hiparquía de Maronea","Hiparquía"],"c":"p1"},"porete":{"a":["Margarita Porete","Porete"],"c":"u1"},"pizan":{"a":["Christine de Pizan","Pizan"],"c":"u1"},"maeztu":{"a":["María de Maeztu","Maeztu"],"c":"u1","o":["Ramiro de Maeztu"]},"salome":{"a":["Lou Andreas-Salomé","Salomé"]},"heller":{"a":["Ágnes Heller","Heller"],"c":"u1"},"ciceron":{"a":["Marco Tulio Cicerón","Cicerón","Tulio"],"c":"u1"},"boecio":{"a":["Boecio","Severino Boecio"]},"al_kindi":{"a":["Al-Kindi","al-Kindi","Alkindi"]},"al_ghazali":{"a":["Al-Ghazali","al-Ghazali","Algazel","Algacel"]},"buenaventura":{"a":["Buenaventura","san Buenaventura","San Buenaventura","Juan de Fidanza"]},"paley":{"a":["William Paley","Paley"],"c":"u1"},"copleston":{"a":["Frederick Copleston","Copleston","F. C. Copleston"],"c":"u1"},"condorcet":{"a":["Nicolas de Condorcet","Condorcet"],"c":"u1"},"zetkin":{"a":["Clara Zetkin","Zetkin"],"c":"u1"}};
+const cronoIluNorma = t => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/^[^\p{L}]+|[^\p{L}]+$/gu, "");
+/* palabras que van con mayúscula por abrir la frase y no son un nombre: «Para Kant», «De Marx a Freud» (es, eu, fr, en, nl) */
+const CRONO_ILU_NEXOS = new Set(("a al ante antes como con contra cuando de del desde después e el en entre era es esto frente hacia hasta la las lo los mientras ni no o para pero por porque primer que qué quién según segundo si sin sobre solo también tras un una y ya " +
+  "baina bigarren edo eta ez ere lehen nola zergatik " + "après au aux avant avec ce ces chez comme contre dans des du en est et il le les mais ou où par pour pourquoi premier puis quand sans second selon si sous sur un une vers " +
+  "after against and as at before but by first for from how if in is like of on or second the then to why with " + "bij door eerste het hoe maar met na naar om op over tegen tweede uit van voor waarom " +
+  "عند من في مع إلى على عن بين ضد حسب بحسب لدى أما كما ثم أكاديمية حديقة مدرسة").split(" ").map(cronoIluNorma));
+const CRONO_ILU_TITULOS = new Set("san santo santa s saint sainte sankt sint st sir القديس".split(" ").map(cronoIluNorma));   // «San Anselmo» sigue siendo Anselmo
+/* ficha: { id, name } → sus formas: [texto, ¿basta sola?] */
+function cronoIluFormas(name, dato){
+  const w = (name || "").split(/\s+/), n = w.length, out = (dato.a || []).map(a => [a, true]);
+  out.push([name, true]);
+  if (n > 1) [1, 2].forEach(k => { if (k < n){
+    out.push([w.slice(0, k).join(" "), (dato.c || "").includes("p" + k)]);
+    out.push([w.slice(-k).join(" "), (dato.c || "").includes("u" + k)]);
+  } });
+  return out.filter(([a, sola]) => a && a.trim().length >= 4 && (sola || !/^\p{Ll}|\s\p{Ll}\S*$/u.test(a)));   // no «de Ockham» ni «Hiparquia de»
 }
+/* índice para una lista de fichas; separado de la página para poder comprobarlo sin navegador */
+function cronoIluCrear(fichas, datos, lengua){
+  const cand = new Map(), quien = {};
+  Object.keys(fichas).forEach(id => {
+    const d = datos[id] || {}, name = fichas[id].name || "", piezas = new Set();
+    [name].concat(d.a || []).forEach(x => x.split(/[\s-]+/).forEach(p => { p = cronoIluNorma(p); if (p) piezas.add(p); const q = p.replace(/^[dl]['’]/, ""); if (q) piezas.add(q); }));
+    quien[id] = { piezas, otros: d.o || [] };
+    cronoIluFormas(name, d).forEach(([a, sola]) => { if (!cand.has(a)) cand.set(a, new Map()); const m = cand.get(a); m.set(id, m.get(id) || sola); });
+  });
+  const formas = new Map(), conocidos = [];
+  cand.forEach((m, a) => {
+    const solas = [...m].filter(x => x[1]), l = solas.length ? solas : [...m];
+    if (l.length === 1){ formas.set(a, { id: l[0][0], sola: l[0][1] }); if (l[0][1]) conocidos.push(cronoIluNorma(a)); }
+  });
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), claves = [...formas.keys()].sort((a, b) => b.length - a.length);   /* la más larga primero */
+  return { formas, quien, conocidos, eu: lengua === "eu", re: claves.length ? new RegExp("(?<![\\p{L}\\p{N}])(" + claves.map(esc).join("|") + ")(?![\\p{L}\\p{N}])", "gu") : null };
+}
+/* tramos de un texto que nombran a un pensador con ficha: [{ i, f, id }]. rotulo: el texto entero es el nombre de una fila */
+function cronoIluTramos(ix, txt, rotulo){
+  const out = []; if (!ix || !ix.re) return out;
+  const mayus = t => /^\p{Lu}/u.test(t), siglas = t => /^[\p{Lu}\d]{2,}$/u.test(t), arabe = t => /^\p{Script=Arabic}/u.test(t);
+  const inicial = t => /^(?:[\p{Lu}\p{Lo}]\.-?)+$/u.test(t);
+  /* ¿es esa palabra parte del nombre de este pensador? 2 = una palabra suya; 1 = una inicial suya; 0 = no */
+  const suya = (t, q) => {
+    if (inicial(t) && arabe(t)) return 1;   // en árabe la inicial depende de cómo se translitere: no decide
+    if (inicial(t)) return t.split(/[.-]+/).filter(Boolean).every(l => [...q.piezas].some(p => p[0] === cronoIluNorma(l))) ? 1 : 0;
+    const ps = t.split("-").map(cronoIluNorma).filter(Boolean);
+    const una = p => q.piezas.has(p) || q.piezas.has(p.replace(/^[dl]['’]/, "")) || (arabe(p) && q.piezas.has(p.slice(1))) ||
+      (ix.eu && [...q.piezas].some(x => x.length > 4 && p.startsWith(x.slice(0, -1))));   // euskera: «Akinokoarengana»
+    return ps.length && ps.every(una) ? 2 : 0;
+  };
+  const conocido = t => { const n = cronoIluNorma(t); return ix.conocidos.some(c => n === c || (ix.eu && n.startsWith(c))); };   // «Humek Kant…»: otro pensador, no un nombre de pila
+  const ajena = t => {   // ¿un nombre o apellido de otra persona?
+    if (t === "قبل") return true;   // «ما قبل سقراط»: los presocráticos, no Sócrates
+    if (arabe(t)) return !!rotulo && !CRONO_ILU_NEXOS.has(cronoIluNorma(t));   // el árabe no tiene mayúsculas: solo se sabe en el nombre de una fila
+    if (!mayus(t) && !/^d['’]\p{Lu}/u.test(t)) return false;
+    return !siglas(t) && !/^K\.\s?[ao]\.?$/.test(t) && !CRONO_ILU_NEXOS.has(cronoIluNorma(t)) && !CRONO_ILU_TITULOS.has(cronoIluNorma(t)) && !conocido(t);
+  };
+  let hasta = 0, m; ix.re.lastIndex = 0;
+  while ((m = ix.re.exec(txt))){
+    const forma = ix.formas.get(m[1]), q = ix.quien[forma.id];
+    let i = m.index, f = i + m[1].length, entero = forma.sola, otra = false;
+    if (q.otros.some(o => { for (let k = txt.indexOf(o); k >= 0; k = txt.indexOf(o, k + 1)) if (k <= i && f <= k + o.length) return true; return false; })){ ix.re.lastIndex = i + 1; continue; }
+    /* hacia atrás */
+    for (;;){
+      const p = /(?:^|[\s(«"“'‘¿¡])([^\s(«"“¿¡]+)[ \u00a0]$/u.exec(txt.slice(hasta, i)); if (!p) break;
+      const t = p[1], ini = hasta + p.index + p[0].indexOf(t);
+      if (/[,;:!?)»”…]$/.test(t) || (/\.$/.test(t) && !inicial(t))) break;
+      const s = suya(t, q);
+      if (s && (mayus(t) || arabe(t))){ i = ini; if (s === 2) entero = true; continue; }
+      if (s){   // «de», «von» en medio de su nombre
+        const pp = /(?:^|[\s(«"“¿¡])([^\s(«"“¿¡]+)[ \u00a0]$/u.exec(txt.slice(hasta, ini));
+        if (pp && mayus(pp[1]) && suya(pp[1], q)){ i = hasta + pp.index + pp[0].indexOf(pp[1]); entero = true; continue; }
+        break;
+      }
+      otra = ajena(t); break;
+    }
+    /* hacia delante */
+    while (!otra){
+      const p = /^[ \u00a0]([^\s,;:.!?)»”…(]+(?:\.(?:\p{L}\.)*)?)/u.exec(txt.slice(f)); if (!p) break;
+      let t = p[1].replace(/['’]s$/, ""); if (/\.$/.test(t) && !inicial(t)) t = t.slice(0, -1);
+      const s = suya(t, q);
+      if (s && (mayus(t) || arabe(t) || /^d['’]/.test(t))){ f += 1 + t.length; if (s === 2) entero = true; continue; }
+      const pp = new RegExp("^[ \\u00a0]" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[ \\u00a0]([^\\s,;:.!?)»”…(]+)", "u").exec(txt.slice(f));
+      if (s && pp && (mayus(pp[1]) || arabe(pp[1])) && suya(pp[1], q)){ f += pp[0].length; entero = true; continue; }   // «Ortega y Gasset»
+      if (/^(?:de|del|von|van)$/.test(t)){ otra = !!pp && mayus(pp[1]); break; }   // «Zenón de Elea» no es Zenón de Citio
+      otra = ajena(t); break;
+    }
+    if (otra || !entero){ ix.re.lastIndex = m.index + 1; continue; }
+    out.push({ i, f, id: forma.id }); hasta = f; ix.re.lastIndex = f;
+  }
+  return out;
+}
+let _cronoIluIx = null;
 function cronoIlu(root){   /* root: otra caja que enlazar (29-09: «Esquemas de autor») */
   const box = root || document.getElementById("cronobox") || document.querySelector("#cronogramas .crono-card, #cronogramas");
-  if (!box || !cronoIluIndex() || !_cronoIluRe) return;
+  if (!box || typeof BIOGRAFIAS === "undefined") return;
+  _cronoIluIx = _cronoIluIx || cronoIluCrear(BIOGRAFIAS, CRONO_ILU, document.documentElement.lang);
   const SVGNS = "http://www.w3.org/2000/svg";
   const walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, { acceptNode: t =>
-    t.nodeValue.trim() && !(t.parentNode && t.parentNode.closest && t.parentNode.closest("a, button, h1, h2, h3, .crono-bio, style, script")) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
-  const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
-  nodes.forEach(t => {
-    const txt = t.nodeValue; _cronoIluRe.lastIndex = 0;
-    if (!_cronoIluRe.test(txt)) return;
-    _cronoIluRe.lastIndex = 0;
-    const inSvg = t.parentNode.namespaceURI === SVGNS;
-    const frag = document.createDocumentFragment(); let last = 0, m;
-    while ((m = _cronoIluRe.exec(txt))){
-      if (m.index > last) frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
-      const id = _cronoIluMap.get(m[1]);
-      const el = inSvg ? document.createElementNS(SVGNS, "tspan") : document.createElement("a");
-      el.setAttribute("class", "crono-bio"); el.setAttribute("data-biografia", id);
-      if (!inSvg){ el.setAttribute("href", "#biografias/" + id); }
-      el.setAttribute("role", "link"); el.setAttribute("tabindex", "0");
-      el.textContent = m[1]; frag.appendChild(el); last = m.index + m[1].length;
-    }
-    if (last < txt.length) frag.appendChild(document.createTextNode(txt.slice(last)));
-    t.parentNode.replaceChild(frag, t);
+    t.nodeValue.trim() && !(t.parentNode && t.parentNode.closest && t.parentNode.closest("a, button, h1, h2, h3, .crono-bio, style, script, title")) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
+  /* un rótulo del dibujo puede ir en varias líneas (un <tspan> cada una): se lee entero */
+  const grupos = new Map(); while (walker.nextNode()){ const t = walker.currentNode, g = t.parentNode.closest("text") || t; if (!grupos.has(g)) grupos.set(g, []); grupos.get(g).push(t); }
+  grupos.forEach(nodes => {
+    const txt = nodes.map(t => t.nodeValue).join(" "), tramos = cronoIluTramos(_cronoIluIx, txt, !!nodes[0].parentNode.closest(".lane-lbl, .cm-nom"));
+    if (!tramos.length) return;
+    let base = 0; const vistos = new Set();
+    nodes.forEach(t => {
+      const v = t.nodeValue, inSvg = t.parentNode.namespaceURI === SVGNS, frag = document.createDocumentFragment(); let last = 0;
+      tramos.forEach(r => {
+        const i = Math.max(0, r.i - base), f = Math.min(v.length, r.f - base); if (f <= i) return;
+        if (i > last) frag.appendChild(document.createTextNode(v.slice(last, i)));
+        const el = inSvg ? document.createElementNS(SVGNS, "tspan") : document.createElement("a");
+        el.setAttribute("class", "crono-bio"); el.setAttribute("data-biografia", r.id);
+        if (!inSvg){ el.setAttribute("href", "#biografias/" + r.id); }
+        el.setAttribute("role", "link"); el.setAttribute("tabindex", vistos.has(r) ? "-1" : "0"); vistos.add(r);   // partido en dos líneas: un solo alto con el tabulador
+        el.textContent = v.slice(i, f); frag.appendChild(el); last = f;
+      });
+      base += v.length + 1;
+      if (!last) return;
+      if (last < v.length) frag.appendChild(document.createTextNode(v.slice(last)));
+      t.parentNode.replaceChild(frag, t);
+    });
   });
   box.querySelectorAll(".crono-bio:not([data-wired])").forEach(el => {
     el.setAttribute("data-wired", "1");
