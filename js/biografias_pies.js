@@ -2,7 +2,9 @@
 /* ===== Pies de retrato de Biografías con texto en castellano (20-10) =====
    Generado por documentación interna desde biografias_retratos.js.
    Está en DATA_FILES para que se traduzca; biografiasview.js lo prefiere al pie de BIOGRAFIAS_RETRATOS.
-   Si cambian los pies en tools/build_biografias.js, hay que volver a generarlo. */
+   Si cambian los pies en tools/build_biografias.js, hay que volver a generarlo.
+   (30-12-2026) Añadidos a mano los siete últimos, que se veían en castellano en las demás lenguas (Policleto, Cicerón, Buda…). Si aparece
+   otro pie en castellano que no esté aquí, lo dice npm run check:castellano. */
 const BIOGRAFIAS_PIES = {
  "confucio": "Confucius Tang Dynasty · Wu Daozi (atribuido), 685-758 · Public domain",
  "meliso": "Meliso de Samos (retrato imaginario, 1493) · Hartmann Schedel, Crónica de Núremberg · Public domain",
@@ -63,5 +65,12 @@ const BIOGRAFIAS_PIES = {
  "ryle": "La biblioteca de Gilbert Ryle en el Linacre College de Oxford (no hay retrato suyo de uso libre) · D Wells · CC BY-SA 4.0",
  "dickie": "La Fuente de Duchamp fotografiada por Alfred Stieglitz (1917), el ejemplo clásico de la teoría institucional del arte (no hay retrato de Dickie de uso libre) · Marcel Duchamp / Alfred Stieglitz · Public domain",
  "vattimo": "Gianni Vattimo - Participante del Foro Internacional por la Emancipación y la Igualdad (16106465993) · Ministerio de Cultura de la Nación Argentina · CC BY-SA 2.0",
- "ingham": "Tarjas medievales de deuda, imagen clásica del dinero como crédito, la tesis de Ingham (no hay retrato suyo de uso libre) · Winchester City Council Museums · CC BY-SA 2.0"
+ "ingham": "Tarjas medievales de deuda, imagen clásica del dinero como crédito, la tesis de Ingham (no hay retrato suyo de uso libre) · Winchester City Council Museums · CC BY-SA 2.0",
+ "policleto": "Estatua de Policleto (s. XIX, figura imaginada), Nuevo Hermitage, San Petersburgo · Александр Сигачёв · CC BY-SA 4.0",
+ "ciceron": "Marco Tulio Cicerón · Busto romano (mediados del siglo I d. C.), Museos Capitolinos; foto de Wilfredo Rodríguez · CC0 (Siglo I d. C.)",
+ "buda": "Gandhara Buddha (Museo Nacional de Tokio) · Escultura de Gandhara, s. I-II · Public domain",
+ "marcuse": "Herbert Marcuse in Newton, Massachusetts 1955 · Familia Marcuse (Harold Marcuse) · CC BY-SA 3.0",
+ "holbach": "Paul Heinrich Dietrich, barón d'Holbach · Alexander Roslin (1785) · Public domain",
+ "rorty": "Richard Rorty (dibujo a lápiz, 2013) · Manuel Redondo Dueñas · CC BY-SA 3.0",
+ "carnap": "Rudolf Carnap en 1907 · PD-US"
 };

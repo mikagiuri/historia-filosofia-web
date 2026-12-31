@@ -3513,7 +3513,7 @@ const QUIZZES = {
     "fb": "El humanismo desarrolla la conciencia histórica: los clásicos son autores concretos que deben entenderse en su época y contexto verdadero."
    },
    {
-    "q": "¿Por qué prepara B3 la pregunta de Descartes y de la epistemología moderna?",
+    "q": "¿Por qué prepara la revolución científica la pregunta de Descartes y de la epistemología moderna?",
     "o": [
      "Porque la filosofía descarta la observación.",
      "Porque el método, el sujeto y la certeza pasan a primer plano.",
@@ -3521,7 +3521,7 @@ const QUIZZES = {
      "Porque la ciencia no se convierte en problema filosófico."
     ],
     "a": 1,
-    "fb": "El éxito de la ciencia nueva pone en primer plano el método, el sujeto y la certeza, que serán la pregunta central de Descartes y de B4."
+    "fb": "El éxito de la ciencia nueva pone en primer plano el método, el sujeto y la certeza, que serán la pregunta central de Descartes, del racionalismo y del empirismo."
    },
    {
     "q": "¿Qué es el humanismo renacentista?",
@@ -3988,7 +3988,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "¿Cuál es la pregunta central de B4?",
+    "q": "¿Cuál es la pregunta central del racionalismo y el empirismo?",
     "o": [
      "Explicar cronológicamente todas las obras de Hume.",
      "Reconstruir la biografía completa de Descartes.",
@@ -3996,7 +3996,7 @@ const QUIZZES = {
      "Cerrar el debate medieval de fe y razón."
     ],
     "a": 2,
-    "fb": "B4 no repite a los autores, sino que pone en el centro el mismo problema moderno: cómo puede lograrse un conocimiento fiable."
+    "fb": "Racionalistas y empiristas comparten el mismo problema moderno: cómo puede lograrse un conocimiento fiable."
    },
    {
     "q": "¿Qué subraya el racionalismo?",
@@ -4032,7 +4032,7 @@ const QUIZZES = {
     "fb": "La crítica de Hume es clave porque muestra que no percibimos directamente la conexión necesaria, sino la sucesión de acontecimientos."
    },
    {
-    "q": "¿Qué hace Kant ante el choque de B4?",
+    "q": "¿Qué hace Kant ante el choque entre racionalismo y empirismo?",
     "o": [
      "Repetir solo el método de Descartes.",
      "Descartar racionalismo y empirismo sin tomar nada.",
@@ -4083,7 +4083,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "¿Cuál es la pregunta central de B5?",
+    "q": "¿Cuál es la pregunta central de la metafísica moderna?",
     "o": [
      "Memorizar las fechas de nacimiento de los filósofos modernos.",
      "Cómo organizar la realidad: cómo se anudan la mente, el cuerpo, la naturaleza y Dios.",
@@ -4091,7 +4091,7 @@ const QUIZZES = {
      "Trabajar solo el problema humeano de la inducción."
     ],
     "a": 1,
-    "fb": "B5 pregunta cómo organizar la realidad —cómo se anudan mente, cuerpo, naturaleza y Dios— en torno al concepto de sustancia."
+    "fb": "La metafísica moderna pregunta cómo organizar la realidad —cómo se anudan mente, cuerpo, naturaleza y Dios— en torno al concepto de sustancia."
    },
    {
     "q": "¿Cuál es el problema principal del dualismo?",
@@ -4127,7 +4127,7 @@ const QUIZZES = {
     "fb": "La naturaleza mecánica es importante porque la ciencia nueva (Galileo, Newton) explica los fenómenos mediante leyes, medición y movimiento."
    },
    {
-    "q": "¿Por qué B5 no es una lista de nombres?",
+    "q": "¿Por qué la metafísica moderna no es una lista de nombres?",
     "o": [
      "Porque la unidad cuenta la biografía de un solo autor.",
      "Porque los pensadores deben entenderse como respuestas a un problema común.",
@@ -4135,7 +4135,7 @@ const QUIZZES = {
      "Porque la metafísica no prepara ninguna pregunta actual."
     ],
     "a": 1,
-    "fb": "Los autores de B5 deben entenderse como distintas respuestas a un problema común: pensar a la vez el sujeto y la naturaleza mecánica."
+    "fb": "Los autores de la metafísica moderna deben entenderse como distintas respuestas a un problema común: pensar a la vez el sujeto y la naturaleza mecánica."
    },
    {
     "q": "¿Qué es la sustancia en este contexto?",
@@ -4167,7 +4167,7 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "¿Cuál es la pregunta central de B6?",
+    "q": "¿Cuál es la pregunta central de las teorías del contrato social?",
     "o": [
      "Trabajar el problema de la sustancia en la metafísica moderna.",
      "Reconstruir cronológicamente las vidas privadas de los gobernantes.",
@@ -4175,7 +4175,7 @@ const QUIZZES = {
      "Explicar la crítica humeana de la causalidad."
     ],
     "a": 2,
-    "fb": "B6 se centra en el origen y la legitimidad del poder político: por qué y cuándo es legítimo obedecer a la autoridad."
+    "fb": "Las teorías del contrato social se centran en el origen y la legitimidad del poder político: por qué y cuándo es legítimo obedecer a la autoridad."
    },
    {
     "q": "¿Qué es el contrato social en esta unidad?",
@@ -4273,15 +4273,15 @@ const QUIZZES = {
   "block": "B",
   "items": [
    {
-    "q": "¿Cuál es el eje central de B7?",
+    "q": "¿Cuál es el eje central del utilitarismo y el liberalismo?",
     "o": [
      "Explicar la biografía completa de Rawls.",
      "Pensar juntos el bienestar, la libertad y la justicia.",
      "Demostrar que el capitalismo es natural.",
-     "Repetir de nuevo el contrato social de B6."
+     "Repetir de nuevo el contrato social."
     ],
     "a": 1,
-    "fb": "El eje de B7 es pensar juntos el bienestar, la libertad y la justicia como tres caras de un mismo problema."
+    "fb": "El eje es pensar juntos el bienestar, la libertad y la justicia como tres caras de un mismo problema."
    },
    {
     "q": "¿Qué subraya el utilitarismo?",
@@ -4368,7 +4368,7 @@ const QUIZZES = {
   "block": "C",
   "items": [
    {
-    "q": "¿Qué expresa el lema kantiano \"Sapere aude\" en C1?",
+    "q": "¿Qué expresa el lema kantiano \"Sapere aude\"?",
     "o": [
      "Separar del todo la ciencia de la política.",
      "Obedecer ciegamente a la autoridad religiosa.",
@@ -5449,7 +5449,7 @@ const QUIZZES = {
   "block": "C",
   "items": [
    {
-    "q": "¿Por qué es la inteligencia artificial un problema filosófico-político en C10?",
+    "q": "¿Por qué es la inteligencia artificial un problema filosófico-político?",
     "o": [
      "Porque demuestra que toda la tecnología es neutra.",
      "Porque abre las preguntas de los datos, el poder, la responsabilidad y la discriminación.",
@@ -5504,7 +5504,7 @@ const QUIZZES = {
     "fb": "Chomsky denuncia que los medios y el poder económico moldean la opinión pública seleccionando la información e imponiendo marcos (sección «Chomsky: lenguaje, poder y opinión pública»)."
    },
    {
-    "q": "¿Por qué es la IA un problema filosófico en C10?",
+    "q": "¿Por qué es la IA un problema filosófico?",
     "o": [
      "Abre las preguntas de los datos, el poder, la responsabilidad y la discriminación.",
      "Porque la tecnología es neutra.",
@@ -6323,7 +6323,7 @@ const QUIZZES = {
     "fb": "La epojé es la suspensión del juicio ante las certezas dogmáticas, actitud central del escepticismo para alcanzar la serenidad."
    },
    {
-    "q": "¿Por qué es importante Alejandría en A10?",
+    "q": "¿Por qué es importante Alejandría en el helenismo?",
     "o": [
      "Porque la Academia de Platón se fundó allí.",
      "Porque organizó el saber, la ciencia y la cultura cosmopolitas.",
