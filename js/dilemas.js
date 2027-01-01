@@ -612,7 +612,7 @@ const DILEMAS = [
   "debate": {
    "epoca": "1949",
    "texto": "«No se nace mujer: se llega a serlo. Ningún destino biológico, psíquico o económico define la figura que reviste en el seno de la sociedad la hembra humana; es el conjunto de la civilización el que elabora ese producto intermedio.»",
-   "fuente": "Simone de Beauvoir, El segundo sexo, II, 1 (1949; texto de la PAU).",
+   "fuente": "Simone de Beauvoir, El segundo sexo, II, 1 (1949).",
    "unidad": "hf-beauvoir"
   },
   "preguntas": [

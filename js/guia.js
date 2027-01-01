@@ -162,7 +162,7 @@ const GUIA = {
 
     { type: "h", x: "Preguntas frecuentes" },
     { type: "list", rows: [
-      { nombre: "¿Necesito una cuenta?", texto: "No. La web es abierta y no pide ningún dato." },
+      { nombre: "¿Necesito una cuenta?", texto: "No. La web es abierta y no te pide ningún dato. Solo cuenta cómo se usa, de forma anónima: en «Fuentes y aviso» tienes qué cuenta y cómo apagarlo." },
       { nombre: "¿Dónde se guarda mi avance?", texto: "Solo en tu navegador. Si cambias de dispositivo o borras los datos de navegación, se pierde." },
       { nombre: "¿Puedo imprimir un tema?", texto: "Sí: abre el tema, pulsa «Ver el tema entero» y usa la opción de imprimir del navegador." },
       { nombre: "¿La web sustituye a las clases o al libro?", texto: "No. Es un apoyo para estudiar y repasar." },
