@@ -5141,7 +5141,7 @@ const ESQUEMAS = {
      "t": "La transvaloración de los valores",
      "k": true,
      "a": "Nietzsche",
-     "d": "Invertir los valores que niegan la vida y crear otros que la afirmen.",
+     "d": "Cambiar el criterio con el que se valora y crear valores que afirmen la vida.",
      "c": [
       {
        "rel": "parte de",

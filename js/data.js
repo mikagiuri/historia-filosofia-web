@@ -2978,7 +2978,7 @@ const QUIZZES = {
     "q": "¿Qué novedad aportaron los milesios (Tales, Anaximandro y Anaxímenes)?",
     "o": [
      "Poner por primera vez la ética y la política en el centro.",
-     "Buscar la explicación de la naturaleza mediante un principio interno a la propia naturaleza.",
+     "Explicar la naturaleza por un principio que está en ella misma.",
      "Demostrar que el mito es más sólido que la razón.",
      "Fundamentar la ciencia moderna en la experimentación."
     ],
@@ -2988,8 +2988,8 @@ const QUIZZES = {
    {
     "q": "¿Por qué es importante el ápeiron de Anaximandro?",
     "o": [
-     "Porque muestra que el principio no tiene por qué identificarse con un elemento concreto.",
-     "Porque demuestra que el agua es el único principio.",
+     "Porque muestra que el principio no tiene que ser un elemento concreto.",
+     "Porque demuestra que el agua es el principio del que salen todas las cosas.",
      "Porque niega el devenir.",
      "Porque establece que el número es el fundamento de todo."
     ],
@@ -2999,7 +2999,7 @@ const QUIZZES = {
    {
     "q": "¿Qué es lo fundamental para los pitagóricos?",
     "o": [
-     "Que la realidad se compone de átomos y vacío.",
+     "Explicar la realidad como un choque de átomos en el vacío, sin ningún plan.",
      "Demostrar que el movimiento es imposible.",
      "Entender la realidad mediante los números, las proporciones y la armonía.",
      "Que el origen de todo es el agua."
@@ -3023,7 +3023,7 @@ const QUIZZES = {
     "o": [
      "Que el movimiento es imposible.",
      "Que la realidad está compuesta de átomos indivisibles y de vacío.",
-     "Que el número es la única sustancia.",
+     "Que el número es la sustancia de la que están hechas todas las cosas.",
      "Que no hay ningún elemento permanente."
     ],
     "a": 1,
@@ -3032,8 +3032,8 @@ const QUIZZES = {
    {
     "q": "¿En qué sentido usan los presocráticos el término physis?",
     "o": [
-     "Como la totalidad de los seres del universo, entendida como un cosmos ordenado, no un caos.",
-     "Como la naturaleza humana, la esencia de una clase.",
+     "Como la totalidad de los seres, que forman un cosmos ordenado.",
+     "Como la naturaleza humana, es decir, lo que nos hace ser personas.",
      "Solo como el conjunto de los seres vivos.",
      "Como lo fabricado por el ser humano."
     ],
@@ -3045,8 +3045,8 @@ const QUIZZES = {
     "o": [
      "El dios que crea el universo desde fuera.",
      "La primera ley escrita de la polis.",
-     "La sustancia primordial de la que proceden y están hechas las cosas, y que explica sus cambios.",
-     "El primer relato mítico sobre el origen del mundo."
+     "La sustancia primordial de la que proceden y están hechas las cosas.",
+     "El primer relato mítico que contó el origen del mundo y de los dioses."
     ],
     "a": 2,
     "fb": "El arché es a la vez origen, sustrato permanente y causa de las transformaciones."
@@ -3055,12 +3055,12 @@ const QUIZZES = {
     "q": "Para Anaxímenes, ¿cómo se forma la tierra a partir del aire?",
     "o": [
      "Por rarefacción: el aire se dispersa hasta convertirse en tierra.",
-     "Por combustión.",
-     "Por mezcla del aire con el agua.",
-     "Por condensación máxima: el aire comprimido se vuelve agua y, en el grado máximo, tierra."
+     "Por combustión: el aire arde y deja unas cenizas, que son la tierra.",
+     "Por mezcla: el aire se une al agua y juntos forman la tierra.",
+     "Por condensación: el aire comprimido se vuelve agua y luego tierra."
     ],
     "a": 3,
-    "fb": "Rarefacción da fuego; condensación da agua y, en el grado máximo, tierra. El aire es el elemento fundamental en toda transformación."
+    "fb": "Al enrarecerse, el aire se hace fuego. Al condensarse se hace viento, nubes, agua, tierra y, en el grado máximo, piedra."
    },
    {
     "q": "¿Cuál de estas es una característica del Ser según Parménides?",
@@ -3076,9 +3076,9 @@ const QUIZZES = {
    {
     "q": "¿Cómo intentan los pluralistas conciliar a Heráclito y a Parménides?",
     "o": [
-     "Aceptan varios principios eternos e inmutables (Parménides) cuya mezcla y separación explica el cambio (Heráclito).",
+     "Aceptan varios principios eternos; su mezcla y separación explica el cambio.",
      "Niegan el cambio y dicen que todo es ilusión.",
-     "Afirman que todo es fuego en lucha de contrarios.",
+     "Afirman que todo es fuego: cambia sin cesar, pero siempre con la misma medida.",
      "Sostienen que el cosmos es número y proporción."
     ],
     "a": 0,
@@ -3095,7 +3095,7 @@ const QUIZZES = {
     "q": "¿Qué caracteriza a la explicación mítica de la realidad frente al logos?",
     "o": [
      "Busca leyes naturales necesarias que expliquen el orden del mundo.",
-     "Personifica las fuerzas de la naturaleza: los fenómenos dependen de la voluntad caprichosa de los dioses.",
+     "Personifica la naturaleza: todo depende del capricho de los dioses.",
      "Exige justificación racional, coherencia y, cuando es posible, prueba.",
      "Surge de la reflexión crítica de los primeros filósofos de Mileto."
     ],
@@ -3105,7 +3105,7 @@ const QUIZZES = {
    {
     "q": "En el paso del mito al logos, ¿qué idea sustituye a la arbitrariedad de los dioses?",
     "o": [
-     "La idea de necesidad: las cosas suceden cuando y como tienen que suceder, según leyes naturales.",
+     "La idea de necesidad: las cosas suceden como tienen que suceder.",
      "La idea de destino: todo está decidido de antemano por el oráculo.",
      "La idea de azar: nada tiene explicación.",
      "La idea de revelación: la verdad la transmiten los poetas."
@@ -3117,7 +3117,7 @@ const QUIZZES = {
     "q": "Tales de Mileto (siglo VI a. C.) es considerado el primer filósofo occidental porque…",
     "o": [
      "escribió el primer tratado de lógica.",
-     "buscó el arché o principio de todas las cosas y dio una respuesta no mitológica: el agua.",
+     "buscó el arché y dio una respuesta no mitológica: el agua.",
      "fundó la democracia en Atenas.",
      "defendió que el arché es el aire, que se condensa y se rarifica."
     ],
@@ -3129,8 +3129,8 @@ const QUIZZES = {
     "o": [
      "«Lo húmedo», porque todo lo comestible es húmedo.",
      "«El número», porque las notas musicales siguen proporciones.",
-     "«Lo indefinido o ilimitado», porque el origen de todo debe ser distinto de las cosas, que son limitadas y concretas.",
-     "«El fuego», porque es la ley oculta que gobierna el cambio."
+     "«Lo indefinido», porque el origen debe ser distinto de las cosas limitadas.",
+     "«El fuego», porque es la ley oculta que gobierna todos los cambios."
     ],
     "a": 2,
     "fb": "Ápeiron = lo indefinido: el origen debe ser distinto de las cosas, que son limitadas."
@@ -3139,7 +3139,7 @@ const QUIZZES = {
     "q": "Según Anaxímenes, ¿cómo se originan las demás cosas a partir del aire?",
     "o": [
      "Por la mezcla y separación de cuatro raíces movidas por el Amor y el Odio.",
-     "Por condensación (el aire comprimido se convierte en agua y en tierra) y rarefacción (el aire disperso se convierte en fuego).",
+     "Por condensación (agua y tierra) y por rarefacción (fuego).",
      "Por el choque de átomos en el vacío.",
      "Por un torbellino puesto en marcha por el Nous."
     ],
@@ -3150,7 +3150,7 @@ const QUIZZES = {
     "q": "¿Qué dos ideas de los pitagóricos influirán después en Platón?",
     "o": [
      "El agua como arché y la Tierra rodeada de agua.",
-     "La importancia de las matemáticas (la verdad matemática) y el dualismo antropológico: el cuerpo es la cárcel del alma inmortal, que transmigra.",
+     "La verdad matemática y el cuerpo como cárcel de un alma inmortal.",
      "El relativismo de los valores y la enseñanza de la retórica.",
      "El atomismo y el mecanicismo."
     ],
@@ -3161,7 +3161,7 @@ const QUIZZES = {
     "q": "Según Heráclito, la realidad…",
     "o": [
      "es un ser único, eterno e inmutable; el cambio es una ilusión.",
-     "está sometida a un cambio permanente («todo fluye») porque las cosas están constituidas por contrarios en lucha.",
+     "cambia sin cesar («todo fluye»), por la lucha de contrarios.",
      "se reduce a átomos que se mueven y chocan en el vacío.",
      "es un caos sin ninguna ley."
     ],
@@ -3182,10 +3182,10 @@ const QUIZZES = {
    {
     "q": "«El ser es, el no ser no es.» A partir de este principio, Parménides concluye que…",
     "o": [
-     "el cambio y el movimiento son una ilusión de los sentidos, y solo la razón (vía de la verdad) conoce el ser: eterno, inmutable, único.",
-     "todo fluye y nada permanece.",
-     "hay tantas verdades como personas.",
-     "el ser está formado por infinitas semillas."
+     "el cambio es una ilusión y solo la razón conoce el ser, único y eterno.",
+     "todo fluye y nada permanece: el ser no es más que cambio continuo.",
+     "cada persona tiene su verdad, porque el ser es como a cada uno le parece.",
+     "el ser está formado por infinitas semillas que se mezclan y se separan."
     ],
     "a": 0,
     "fb": "Solo el ser es; el cambio es apariencia y solo la razón conoce el ser."
@@ -3193,8 +3193,8 @@ const QUIZZES = {
    {
     "q": "¿Qué tienen en común los pluralistas (Empédocles, Anaxágoras y Demócrito)?",
     "o": [
-     "Defienden un único arché, como los milesios.",
-     "Aceptan de Parménides que los principios son eternos e inmutables, pero afirman que son múltiples; el cambio se explica por su mezcla y separación.",
+     "Defienden un único arché, como los milesios, que se transforma en todo.",
+     "Aceptan principios eternos, pero múltiples: su mezcla explica el cambio.",
      "Niegan la existencia del cambio.",
      "Creen que la naturaleza tiene una finalidad inteligente."
     ],
@@ -3227,7 +3227,7 @@ const QUIZZES = {
     "q": "Para Demócrito, el arché son los átomos. ¿Cuál de estas afirmaciones describe correctamente su explicación?",
     "o": [
      "Los átomos están vivos y tienden hacia un fin.",
-     "Los átomos se mueven en el vacío y chocan sin plan ni finalidad; todo es materia y movimiento, sin ninguna ordenación inteligente (mecanicismo).",
+     "Los átomos se mueven en el vacío y chocan sin plan ni finalidad.",
      "Los átomos son cualitativamente distintos y cada cosa contiene semillas de todo.",
      "Un Nous ordena los átomos según un plan."
     ],
@@ -3237,7 +3237,7 @@ const QUIZZES = {
    {
     "q": "Para los presocráticos, la physis es…",
     "o": [
-     "la totalidad de los seres del universo, concebida como un todo ordenado (un cosmos, no un caos) sometido a leyes necesarias.",
+     "la totalidad ordenada de los seres, sometida a leyes necesarias.",
      "la ley social que cada ciudad se da a sí misma.",
      "solo la naturaleza humana, es decir, la esencia del ser humano.",
      "el conjunto de las cosas producidas por el ser humano."
@@ -3260,7 +3260,7 @@ const QUIZZES = {
     "q": "¿Qué sostienen los sofistas sobre el origen de las leyes y de los valores morales?",
     "o": [
      "Son creados por los dioses y por eso son universales e inmutables.",
-     "Son convenciones: fruto de un acuerdo entre los seres humanos, y por tanto relativos y modificables.",
+     "Son convenciones humanas y, por tanto, relativas y modificables.",
      "Derivan necesariamente de la naturaleza del universo.",
      "Las leyes justas son las que dictan los filósofos."
     ],
@@ -3270,8 +3270,8 @@ const QUIZZES = {
    {
     "q": "¿Cuál de estos hechos usan los sofistas como razón para afirmar que el nomos (la cultura) es creación humana?",
     "o": [
-     "La revelación del oráculo de Delfos.",
-     "El contacto de Atenas con otros pueblos (relativismo cultural), los cambios de la legislación ateniense y el mecanicismo atomista, que niega toda finalidad en la naturaleza.",
+     "La revelación del oráculo de Delfos, que dictó las leyes de cada ciudad.",
+     "El contacto con otros pueblos y los cambios de las leyes de Atenas.",
      "La condena a muerte de Sócrates.",
      "La victoria en las Guerras Médicas."
     ],
@@ -3281,9 +3281,9 @@ const QUIZZES = {
    {
     "q": "«El hombre es la medida de todas las cosas.» ¿Quién lo afirmó y qué expresa la frase?",
     "o": [
-     "Sócrates; expresa el intelectualismo moral.",
+     "Sócrates; expresa el intelectualismo: quien conoce el bien hace el bien.",
      "Gorgias; expresa que nada existe.",
-     "Protágoras; expresa el relativismo: no hay una verdad, un bien o una justicia únicos, sino que dependen del ser humano (individual o colectivo).",
+     "Protágoras; expresa el relativismo: la verdad depende del ser humano.",
      "Parménides; expresa que solo el ser es."
     ],
     "a": 2,
@@ -3315,7 +3315,7 @@ const QUIZZES = {
     "q": "Para Gorgias, ¿qué es el lenguaje?",
     "o": [
      "Un instrumento fiel para expresar lo que las cosas son.",
-     "Un instrumento de persuasión y manipulación: como no puede expresar la realidad, sirve para sugestionar e imponerse a los demás; de ahí la importancia de la retórica.",
+     "Un instrumento de persuasión: no puede expresar la realidad.",
      "El camino para descubrir definiciones universales.",
      "Un don de los dioses transmitido por los poetas."
     ],
@@ -3326,8 +3326,8 @@ const QUIZZES = {
     "q": "La ironía socrática (parte destructiva del método) consiste en…",
     "o": [
      "burlarse de los sofistas en la asamblea.",
-     "hacer preguntas que lleven al interlocutor a descubrir su propia ignorancia: sus respuestas se refutan hasta llegar a un callejón sin salida (aporía).",
-     "transmitir directamente una doctrina a los discípulos.",
+     "hacer preguntas hasta que el otro descubre su propia ignorancia.",
+     "transmitir una doctrina ya acabada a los discípulos, sin preguntas.",
      "cobrar por enseñar retórica."
     ],
     "a": 1,
@@ -3336,10 +3336,10 @@ const QUIZZES = {
    {
     "q": "La mayéutica (parte constructiva del método socrático) consiste en…",
     "o": [
-     "ayudar, mediante preguntas, a que el interlocutor «dé a luz» la verdad que lleva dentro y llegue a una definición universal.",
+     "ayudar con preguntas a «dar a luz» la verdad que uno lleva dentro.",
      "imponer el punto de vista de Sócrates.",
      "enseñar a hacer parecer justo lo injusto.",
-     "demostrar que cada persona tiene su propia verdad."
+     "demostrar con ejemplos que cada persona tiene su propia verdad."
     ],
     "a": 0,
     "fb": "La mayéutica ayuda a «dar a luz» la verdad y a alcanzar una definición universal."
@@ -3348,7 +3348,7 @@ const QUIZZES = {
     "q": "¿Cuál de estas afirmaciones sobre Sócrates es correcta?",
     "o": [
      "Acepta el relativismo de los sofistas: cada uno tiene su verdad.",
-     "Rechaza el relativismo: existen verdades y valores universales (justicia, bien, virtud) que hay que definir mediante el diálogo; conocer el bien lleva a obrar bien (intelectualismo moral).",
+     "Hay valores universales, y quien conoce el bien obra bien.",
      "Cobraba por sus enseñanzas, como los sofistas.",
      "Enseñaba retórica para triunfar en los tribunales."
     ],
@@ -3359,7 +3359,7 @@ const QUIZZES = {
     "q": "Aspasia de Mileto…",
     "o": [
      "fue una ciudadana ateniense con derecho a voto en la asamblea.",
-     "fue una maestra de retórica y logógrafa (escribía discursos), considerada incluso una sofista; enseñaba a hombres y a mujeres, y Sócrates la llama «mi maestra» en el Menéxeno de Platón.",
+     "fue maestra de retórica y escribía discursos.",
      "fue la esposa de Sócrates.",
      "fue una filósofa neoplatónica de Alejandría."
     ],
@@ -3494,7 +3494,7 @@ const QUIZZES = {
     "q": "¿Qué significa la interioridad agustiniana?",
     "o": [
      "Limitar la filosofía a la política.",
-     "Aceptar solo los datos de los sentidos.",
+     "Aceptar solamente los datos de los sentidos, que no nos engañan nunca.",
      "Acudir a la experiencia interior del sujeto para buscar la verdad.",
      "Negar la existencia de Dios."
     ],
@@ -3540,7 +3540,7 @@ const QUIZZES = {
      "Porque descarta por completo el problema del tiempo.",
      "Porque demuestra que el tiempo es pura ilusión.",
      "Porque dice que el tiempo es solo movimiento astronómico.",
-     "Porque examina la experiencia del tiempo mediante la memoria, la atención y la esperanza."
+     "Porque lo explica desde la memoria, la atención y la esperanza."
     ],
     "a": 3,
     "fb": "Agustín sitúa el tiempo en la vida interior del sujeto, donde la memoria retiene el pasado, la atención sostiene el presente y la esperanza abre el futuro."
@@ -3549,45 +3549,45 @@ const QUIZZES = {
     "q": "¿Qué diferencia hay entre creación y emanación?",
     "o": [
      "La creación es libre y de la nada; la emanación es desbordamiento necesario.",
-     "Son exactamente lo mismo.",
-     "La emanación es libre y voluntaria.",
-     "La creación es necesaria e inconsciente."
+     "Ninguna: las dos explican cómo Dios ordena una materia que ya existía.",
+     "La creación ocurre dentro del alma; la emanación, en el mundo de los cuerpos.",
+     "La creación es necesaria e inconsciente; la emanación, libre y voluntaria."
     ],
     "a": 0,
     "fb": "Agustín opone la creación libre de un Dios personal a la emanación necesaria de Plotino."
    },
    {
-    "q": "¿Qué papel juega el tiempo en Agustín?",
+    "q": "Un escéptico dice que nada es seguro, ni siquiera que existimos. ¿Qué le respondería Agustín?",
     "o": [
-     "El tiempo es una medida del alma: memoria, atención y esperanza.",
-     "El tiempo es puramente objetivo y medible por los astros.",
-     "El tiempo no existe.",
-     "El tiempo es solo el movimiento circular del universo."
+     "Que tiene razón, y que por eso solo nos queda la fe.",
+     "Que, si se engaña, existe: quien no existe no puede equivocarse.",
+     "Que confíe en los sentidos, porque ellos nunca se equivocan.",
+     "Que estudie las matemáticas, porque solo en ellas hay alguna verdad."
     ],
-    "a": 0,
-    "fb": "Agustín sitúa el tiempo en el alma: la memoria retiene el pasado, la atención sostiene el presente y la esperanza abre el futuro."
+    "a": 1,
+    "fb": "«Si me engaño, existo»: hasta quien se equivoca en todo puede estar seguro de que existe. Siglos después, Descartes seguirá un camino parecido con el cogito."
    },
    {
-    "q": "¿Qué postura adopta Agustín sobre el mal?",
+    "q": "Dios ya sabe lo que harás mañana. Según Agustín, ¿eres libre al hacerlo?",
     "o": [
-     "El mal es carencia o desorden del bien, no una sustancia junto a Dios.",
-     "El mal es una sustancia creada por Dios.",
-     "El mal es la materia misma.",
-     "El mal es puramente físico."
+     "No: si Dios ya lo sabe, todo está decidido de antemano.",
+     "No, porque la voluntad humana solo es capaz de hacer el mal.",
+     "Sí, porque Dios no puede saber nada de lo que aún no ha pasado.",
+     "Sí: que alguien sepa lo que harás no te obliga a hacerlo."
     ],
-    "a": 0,
-    "fb": "Frente al maniqueísmo, Agustín niega que el mal sea una sustancia: es privación o corrupción del bien."
+    "a": 3,
+    "fb": "Agustín lo compara con la memoria: recordar lo que hiciste ayer no te obligó a hacerlo; saber lo que harás mañana tampoco te obliga."
    },
    {
-    "q": "¿Por qué Agustín sitúa la verdad en el interior?",
+    "q": "¿Qué separa, según Agustín, la ciudad de Dios de la ciudad terrena?",
     "o": [
-     "Porque volviéndose al interior el alma halla la verdad inmutable que la ilumina.",
-     "Porque la verdad está en los sentidos.",
-     "Porque la verdad es exterior y cambiante.",
-     "Porque no existe verdad alguna."
+     "Lo que se ama: a Dios, en una; a uno mismo, en la otra.",
+     "El lugar: una está en Jerusalén y la otra, en Roma.",
+     "El tiempo: una es del pasado y la otra, del futuro.",
+     "La riqueza: una es la de los pobres y la otra, la de los ricos."
     ],
     "a": 0,
-    "fb": "«No salgas fuera, vuelve a ti mismo; en el interior del hombre habita la verdad.»"
+    "fb": "«Dos amores fundaron dos ciudades»: no son dos lugares del mapa, sino dos maneras de vivir según lo que se ama."
    }
   ]
  },
@@ -3622,7 +3622,7 @@ const QUIZZES = {
     "q": "¿Cómo logra Hildegarda autoridad intelectual?",
     "o": [
      "Mediante un método geométrico.",
-     "Solo mediante una cátedra universitaria oficial.",
+     "Solo mediante una cátedra oficial en la universidad de París.",
      "Mediante las visiones proféticas y el lenguaje simbólico.",
      "Solo mediante experimentos mecánicos."
     ],
@@ -3652,26 +3652,26 @@ const QUIZZES = {
     "fb": "Hildegarda importa porque muestra que el saber medieval no se reduce a la forma escolástica y universitaria, mayoritariamente masculina."
    },
    {
-    "q": "¿Qué significa la viriditas?",
+    "q": "¿Qué quiere decir Hildegarda al llamar al ser humano «microcosmos»?",
     "o": [
-     "El verdor y la fuerza viva que anuda la naturaleza, la salud y la fuerza de Dios.",
-     "La pura sustancia pensante.",
-     "La firma del contrato social.",
-     "La suspensión del juicio."
+     "Que es tan pequeño que no importa nada en el universo.",
+     "Que es solo una máquina más, movida por leyes matemáticas.",
+     "Que es un mundo pequeño, reflejo del orden del universo.",
+     "Que está fuera de la naturaleza y debe dominarla."
     ],
-    "a": 0,
-    "fb": "La viriditas expresa la fecundidad y fuerza de la vida, clave del mundo integral de Hildegarda."
+    "a": 2,
+    "fb": "El ser humano es un «pequeño mundo» que refleja el macrocosmos, el universo ordenado y creado por Dios: por eso no está fuera de la naturaleza."
    },
    {
-    "q": "¿Por qué Hildegarda no encaja en el modelo escolástico?",
+    "q": "¿Cómo entiende Hildegarda el pecado, además de como romper una norma?",
     "o": [
-     "Alcanzó autoridad por la vía mística y simbólica, no por una cátedra universitaria.",
-     "Era la única mujer con cátedra universitaria.",
-     "Rechazó todo saber religioso.",
-     "Solo se dedicó a la política."
+     "Como un error de cálculo que se corrige con la lógica.",
+     "Como una pérdida de armonía, que afecta también a la salud.",
+     "Como una simple invención de la Iglesia para asustar a la gente.",
+     "Como algo que solo toca al alma y nunca al cuerpo."
     ],
-    "a": 0,
-    "fb": "Como mujer del siglo XII, Hildegarda logró autoridad por las visiones proféticas y el simbolismo, fuera del modelo académico."
+    "a": 1,
+    "fb": "Para ella, el desorden moral rompe la armonía del cosmos; por eso la salud, la ética y la espiritualidad aparecen juntas."
    },
    {
     "q": "¿Qué campos cultivó Hildegarda?",
@@ -3685,15 +3685,15 @@ const QUIZZES = {
     "fb": "Hildegarda unió fe, ciencia y arte: escribió de medicina y ciencias naturales y compuso música."
    },
    {
-    "q": "¿Qué muestra la figura de Hildegarda sobre el saber medieval?",
+    "q": "¿En qué se distingue la manera de pensar de Hildegarda de la escolástica?",
     "o": [
-     "Que el saber medieval rebasó la forma escolástica masculina universitaria.",
-     "Que las mujeres no participaron del saber medieval.",
-     "Que toda la filosofía medieval fue escolástica universitaria.",
-     "Que el saber medieval fue solo cosa de hombres."
+     "Hildegarda razona con fórmulas; la escolástica, con experimentos.",
+     "Hildegarda rechaza la fe; la escolástica se apoya solo en ella.",
+     "Hildegarda escribe contra la Biblia; la escolástica la comenta.",
+     "Hildegarda piensa con imágenes; la escolástica, con argumentos y objeciones."
     ],
-    "a": 0,
-    "fb": "El caso de Hildegarda demuestra que hubo saberes no escolásticos y que las mujeres los cultivaron."
+    "a": 3,
+    "fb": "Hildegarda usa imágenes, colores, luz y música. No va contra la razón: es otra forma de razonar, simbólica. La escolástica avanza con preguntas, argumentos y objeciones."
    }
   ]
  },
@@ -3741,7 +3741,7 @@ const QUIZZES = {
      "Poniendo las bases de la ciencia experimental.",
      "Implantando el nominalismo y negando los universales.",
      "Transmitiendo la distinción esencia/existencia y las enseñanzas de Aristóteles.",
-     "Descartando el debate entre Platón y Aristóteles."
+     "Descartando todo lo que Platón y Aristóteles habían dicho sobre el ser."
     ],
     "a": 2,
     "fb": "Traducido al latín, Avicena transmitió a la escolástica la distinción esencia/existencia y el legado aristotélico que Tomás hubo de tomar en serio."
@@ -3758,26 +3758,26 @@ const QUIZZES = {
     "fb": "Avicena desarrolló su filosofía en el mundo islámico, tendiendo puentes entre razón y fe antes de que Europa recuperara a Aristóteles."
    },
    {
-    "q": "¿Cuál es la distinción metafísica más célebre de Avicena?",
+    "q": "¿Qué le pasa a un ser contingente, según Avicena?",
     "o": [
-     "La distinción entre esencia y existencia.",
-     "La de materia y forma aristotélica.",
-     "La de sensación e intuición.",
-     "La de cuerpo y alma."
+     "Que no existe: es solo una idea de la mente.",
+     "Que existe, pero no tiene en sí la razón de existir.",
+     "Que existe siempre y no puede dejar nunca de existir.",
+     "Que es lo mismo que Dios, visto desde otro lado."
     ],
-    "a": 0,
-    "fb": "Avicena distingue la esencia (qué es algo) de la existencia (que realmente es)."
+    "a": 1,
+    "fb": "Un ser contingente puede ser o no ser: depende de otra cosa. De ahí pasa Avicena al ser necesario, que existe por sí mismo."
    },
    {
-    "q": "¿En qué contexto se desarrolló el pensamiento de Avicena?",
+    "q": "¿En qué se parecen el hombre volador de Avicena y el cogito de Descartes?",
     "o": [
-     "En el mundo islámico, antes de que Europa recuperara a Aristóteles.",
-     "En la universidad de París.",
-     "En la Grecia clásica.",
-     "En el Imperio Romano."
+     "En que los dos demuestran que el mundo exterior existe.",
+     "En que los dos prueban que el cuerpo mueve al alma.",
+     "En que los dos muestran que existo sin contar con el cuerpo.",
+     "En que los dos parten de la experiencia de los sentidos."
     ],
-    "a": 0,
-    "fb": "Avicena trabajó en el mundo islámico, tendiendo puentes entre razón y fe antes de la recepción latina de Aristóteles."
+    "a": 2,
+    "fb": "Suspendido en el aire y sin usar los sentidos, ese ser humano seguiría sabiendo que existe. Siglos después, el cogito recuerda esta idea."
    }
   ]
  },
@@ -3790,7 +3790,7 @@ const QUIZZES = {
     "q": "¿Qué defiende el nominalismo sobre los universales?",
     "o": [
      "Que los universales existen fuera de las cosas, al modo de Platón.",
-     "Que los universales son nombres o conceptos generales, no realidades independientes.",
+     "Que los universales son nombres o conceptos, no realidades aparte.",
      "Que los universales son formas reales dentro de los cuerpos.",
      "Que los universales están solo en las ideas de Dios."
     ],
@@ -3811,7 +3811,7 @@ const QUIZZES = {
    {
     "q": "¿Cómo cambia Ockham la relación entre fe y razón?",
     "o": [
-     "Separándolas más: la razón no basta para demostrar todas las verdades de la teología.",
+     "Separándolas más: la razón no demuestra todo lo que enseña la fe.",
      "Uniéndolas del todo, por la vía de la síntesis tomista.",
      "Diciendo que solo debe usarse la razón, apartando la fe.",
      "Mostrando que la fe puede demostrarse mediante la ciencia."
@@ -3834,7 +3834,7 @@ const QUIZZES = {
     "q": "¿En qué sentido es Ockham \"la puerta hacia la modernidad\"?",
     "o": [
      "Porque creó directamente la ciencia experimental.",
-     "Porque subraya la importancia de los individuos, la economía de la explicación y los límites de la razón.",
+     "Porque subraya el valor de lo individual y los límites de la razón.",
      "Porque formuló las bases económicas del capitalismo moderno.",
      "Porque creó el método geométrico del racionalismo."
     ],
@@ -3852,7 +3852,7 @@ const QUIZZES = {
     "q": "¿Cuál es el proyecto principal de Tomás?",
     "o": [
      "Formular el contrato social moderno.",
-     "Negar toda experiencia e implantar el fideísmo.",
+     "Negar el valor de la experiencia y defender que solo vale la fe.",
      "Entender la filosofía de Aristóteles y el cristianismo en una síntesis.",
      "Reducir la causalidad a mero hábito."
     ],
@@ -3874,7 +3874,7 @@ const QUIZZES = {
     "q": "¿De dónde parten las cinco vías de Tomás?",
     "o": [
      "Solo del puro concepto o definición de Dios, sin experiencia.",
-     "Del movimiento, la causa, la contingencia, la perfección y la finalidad del mundo.",
+     "Del movimiento, las causas, el orden y otros rasgos del mundo.",
      "De la idea hipotética de un contrato social entre los ciudadanos.",
      "De las meras impresiones y sentimientos psicológicos interiores."
     ],
@@ -3913,10 +3913,10 @@ const QUIZZES = {
    {
     "q": "¿Cuál es la novedad del Renacimiento?",
     "o": [
-     "Repetir la tradición sin cambios.",
+     "Repetir la tradición medieval sin ningún cambio y con más cuidado.",
      "Releer activamente al ser humano, la naturaleza y los clásicos.",
-     "Dejar de lado la política.",
-     "Renunciar al método científico."
+     "Alejar a la filosofía del arte y de la vida de las ciudades.",
+     "Renunciar a los autores paganos y leer solo la Biblia."
     ],
     "a": 1,
     "fb": "El Renacimiento supone una relectura activa de los clásicos, del ser humano y de la naturaleza (ad fontes), no una mera repetición de la tradición."
@@ -3925,7 +3925,7 @@ const QUIZZES = {
     "q": "¿Qué influencia filosófico-política puede tener el protestantismo?",
     "o": [
      "Prohíbe el método experimental.",
-     "Refuerza la autoridad única.",
+     "Refuerza la autoridad única del papa sobre las conciencias.",
      "Replantea la autoridad, la conciencia y la interpretación.",
      "Hace desaparecer el humanismo."
     ],
@@ -3936,7 +3936,7 @@ const QUIZZES = {
     "q": "¿Qué cambia la revolución científica?",
     "o": [
      "Devuelve la ciencia a los modelos medievales.",
-     "Descarta la observación de la naturaleza.",
+     "Descarta la observación y vuelve a los libros de los autores de la Antigüedad.",
      "Convierte la autoridad en única verdad.",
      "Consolida la investigación de la naturaleza con matemática y experimento."
     ],
@@ -3991,9 +3991,9 @@ const QUIZZES = {
     "q": "¿Qué novedad supone el heliocentrismo de Copérnico?",
     "o": [
      "Desplazar a la Tierra del centro y situar el Sol como centro.",
-     "Mantener a la Tierra en el centro.",
-     "Eliminar todo centro.",
-     "Confirmar el geocentrismo."
+     "Mantener la Tierra quieta y poner a los planetas a girar.",
+     "Poner la Luna en el centro y hacer girar al Sol a su alrededor.",
+     "Demostrar que Ptolomeo tenía razón sobre los planetas."
     ],
     "a": 0,
     "fb": "Copérnico propone el heliocentrismo, clave de la nueva imagen del universo."
@@ -4002,7 +4002,7 @@ const QUIZZES = {
     "q": "¿Qué defiende el mecanicismo como nueva visión de la naturaleza?",
     "o": [
      "Entender la naturaleza como una máquina regida por leyes físicas.",
-     "Entenderla como un organismo con fines.",
+     "Entenderla como un organismo vivo en el que cada cosa tiene un fin.",
      "Negar las leyes naturales.",
      "Subordinar la ciencia a la teología."
     ],
@@ -4013,7 +4013,7 @@ const QUIZZES = {
     "q": "¿Qué sostiene el positivismo de Comte?",
     "o": [
      "Solo es conocimiento verdadero lo verificable empíricamente.",
-     "La metafísica es la ciencia suprema.",
+     "La metafísica es la ciencia suprema y funda todas las demás.",
      "La ciencia se subordina a la teología.",
      "Las ideas innatas bastan."
     ],
@@ -4075,7 +4075,7 @@ const QUIZZES = {
     "q": "¿Para qué usa Descartes la garantía de Dios?",
     "o": [
      "Para poner el empirismo por encima del racionalismo.",
-     "Para mantener la duda metódica para siempre.",
+     "Para mantener abierta la duda metódica, sin llegar nunca a una certeza.",
      "Para demostrar que los cuerpos no existen.",
      "Para garantizar el valor de verdad de las ideas claras y distintas."
     ],
@@ -4083,59 +4083,59 @@ const QUIZZES = {
     "fb": "Un Dios perfecto no puede ser un engañador sistemático, y por eso garantiza la fiabilidad y verdad de las ideas claras y distintas."
    },
    {
-    "q": "¿Qué busca el proyecto cartesiano?",
+    "q": "Según Descartes, ¿qué clase de idea es la de una sirena?",
     "o": [
-     "Un conocimiento absolutamente seguro y cierto.",
-     "Aceptar la tradición sin dudas.",
-     "Negar toda certeza.",
-     "Solo sistematizar opiniones."
+     "Innata: la tenemos todos desde que nacemos.",
+     "Adventicia: nos llega de fuera por medio de los sentidos.",
+     "Clara y distinta: por eso sabemos que existe.",
+     "Facticia: la inventa la mente uniendo otras ideas."
     ],
-    "a": 0,
-    "fb": "Descartes busca una certeza radical desde la que reconstruir el saber."
+    "a": 3,
+    "fb": "Hay ideas adventicias (parecen venir de fuera, como el sol), facticias (las inventa la mente, como la sirena) e innatas (como la de Dios o la del triángulo)."
    },
    {
     "q": "¿Qué etapas recorre la duda metódica?",
     "o": [
-     "Dudar de los sentidos, del conocimiento y de las matemáticas.",
-     "Aceptar las matemáticas sin dudar.",
-     "Solo dudar de los sentidos.",
-     "No dudar de nada."
+     "Dudar de los sentidos, de la vigilia y de las matemáticas.",
+     "Dudar de los reyes, de las leyes y de las costumbres.",
+     "Dudar solo de los sentidos y dar por segura toda la matemática.",
+     "Dudar de todo a la vez, sin seguir ningún orden."
     ],
     "a": 0,
-    "fb": "La duda recorre los sentidos, el conocimiento cotidiano y hasta las matemáticas."
+    "fb": "La duda recorre los sentidos, la diferencia entre el sueño y la vigilia y hasta las matemáticas."
    },
    {
-    "q": "¿Qué papel juega la garantía de Dios en Descartes?",
+    "q": "¿Para qué imagina Descartes un genio maligno que nos engaña?",
     "o": [
-     "Garantiza la fiabilidad de las ideas claras y distintas.",
-     "Es el fundamento de la duda.",
-     "Niega la razón.",
-     "Solo sirve para la fe."
+     "Para llevar la duda al extremo y ver si algo la resiste.",
+     "Para explicar de dónde vienen el mal y todo el sufrimiento.",
+     "Para demostrar que la ciencia es obra del diablo.",
+     "Para probar que Dios no existe o que no es bueno."
     ],
     "a": 0,
-    "fb": "Un Dios no engañador garantiza el valor de verdad de lo claro y distinto."
+    "fb": "Es un experimento: si un ser muy poderoso me engañara en todo, ¿quedaría algo seguro? Sí: si me engaña, es que pienso y existo."
    },
    {
     "q": "¿Cómo define Descartes las dos sustancias?",
     "o": [
-     "La res cogitans (pensante) y la res extensa (extension).",
-     "La materia y la forma.",
-     "El alma y el átomo.",
-     "Dios y el mundo."
+     "La res cogitans (pensante) y la res extensa (extensión).",
+     "La materia de la que están hechas las cosas y su forma.",
+     "El alma racional y los átomos que se mueven en el vacío.",
+     "El mundo de las Ideas y el mundo de las cosas sensibles."
     ],
     "a": 0,
     "fb": "El dualismo cartesiano distingue la sustancia pensante de la extensa."
    },
    {
-    "q": "¿Cuál es el problema del dualismo cartesiano?",
+    "q": "Un problema te parece enorme y lo divides en partes pequeñas. ¿Qué regla de Descartes aplicas?",
     "o": [
-     "Explicar cómo interactúan la mente y el cuerpo.",
-     "Demostrar que solo existe una sustancia.",
-     "Probar el empirismo.",
-     "Explicar la percepción sensible."
+     "La evidencia: admitir solo lo claro y distinto.",
+     "La síntesis: ir de lo sencillo a lo complicado.",
+     "El análisis: separar lo difícil en partes simples.",
+     "La revisión: comprobar que no se nos olvida nada."
     ],
-    "a": 0,
-    "fb": "El nudo del dualismo es la interacción entre la res cogitans y la res extensa."
+    "a": 2,
+    "fb": "Las cuatro reglas son evidencia, análisis, síntesis y revisión. Dividir la dificultad en partes es el análisis; volver a unirlas en orden, la síntesis."
    }
   ]
  },
@@ -4147,7 +4147,7 @@ const QUIZZES = {
    {
     "q": "¿Qué significa la fórmula Deus sive Natura?",
     "o": [
-     "Que Dios está del todo fuera del mundo.",
+     "Que Dios creó la naturaleza y está fuera de ella.",
      "Que Dios o la Naturaleza son la única sustancia.",
      "Que la naturaleza es pura ilusión.",
      "Que no hay orden racional."
@@ -4159,7 +4159,7 @@ const QUIZZES = {
     "q": "¿Qué critica Spinoza del sistema cartesiano?",
     "o": [
      "Usar el modelo de la matemática.",
-     "Haber usado alguna vez la duda metódica.",
+     "Haber usado la duda metódica en lugar de confiar en los sentidos.",
      "Dejar el pensamiento y la extensión como dos sustancias separadas.",
      "Afirmar la existencia del sujeto."
     ],
@@ -4169,10 +4169,10 @@ const QUIZZES = {
    {
     "q": "¿Qué es el atributo en Spinoza?",
     "o": [
-     "La cuarta regla del método.",
-     "Una ley política externa a todos los seres.",
-     "Un mero hábito psicológico.",
-     "Uno de los modos principales de entender la sustancia única."
+     "Cada regla del método que lleva a las ideas claras.",
+     "Una cosa particular, como un árbol o una persona concreta.",
+     "Una costumbre de la mente, que espera que todo se repita.",
+     "Cada forma esencial de entender la sustancia, como el pensamiento."
     ],
     "a": 3,
     "fb": "El atributo es cada forma esencial de entender la sustancia única; para Spinoza, el pensamiento y la extensión."
@@ -4192,7 +4192,7 @@ const QUIZZES = {
     "q": "¿Cómo entiende Spinoza la libertad?",
     "o": [
      "Entender la necesidad y liberarse de las pasiones ciegas.",
-     "Actuar sin causa.",
+     "Actuar sin causa, por puro capricho de la propia voluntad.",
      "Estar fuera de las leyes de la naturaleza.",
      "Lograr el poder político."
     ],
@@ -4211,15 +4211,15 @@ const QUIZZES = {
     "fb": "De los infinitos atributos, el ser humano conoce el pensamiento y la extensión."
    },
    {
-    "q": "¿Qué critica Spinoza a Descartes?",
+    "q": "¿Qué son la alegría y la tristeza para Spinoza?",
     "o": [
-     "Dejar el pensamiento y la extensión como dos sustancias separadas.",
-     "Usar el método matemático.",
-     "Dudar de los sentidos.",
-     "Afirmar el cogito."
+     "Dos castigos que Dios envía según lo que hacemos.",
+     "Afectos que aumentan o disminuyen nuestra fuerza para actuar.",
+     "Errores que una persona sabia nunca llega a sentir.",
+     "Ideas innatas que no dependen de lo que nos ocurre."
     ],
-    "a": 0,
-    "fb": "Spinoza niega dos sustancias: pensamiento y extensión son atributos de una única sustancia."
+    "a": 1,
+    "fb": "Los afectos también tienen causas naturales. La alegría aumenta nuestra potencia de actuar y la tristeza la disminuye; comprender sus causas nos hace más libres."
    }
   ]
  },
@@ -4233,7 +4233,7 @@ const QUIZZES = {
     "o": [
      "Que la mente crea ideas por sí sola, sin experiencia.",
      "Que la mente humana tiene ideas innatas desde el nacimiento.",
-     "Que la mente humana es al nacer una hoja en blanco, y todas las ideas vienen de la experiencia.",
+     "Que la mente es al nacer una hoja en blanco, sin ideas.",
      "Que la mente está programada por Dios."
     ],
     "a": 2,
@@ -4265,8 +4265,8 @@ const QUIZZES = {
     "q": "Según la filosofía política de Locke, el poder del gobierno...",
     "o": [
      "Se logra por la fuerza y no tiene límites.",
-     "Viene de la voluntad de Dios y es absoluto.",
-     "Viene del consentimiento del pueblo y es limitado; el pueblo tiene derecho a destituir al gobierno.",
+     "Viene de la voluntad de Dios y solo ante Él responde.",
+     "Viene del consentimiento del pueblo, que puede retirarlo.",
      "Surge automáticamente de las leyes de la naturaleza."
     ],
     "a": 2,
@@ -4284,37 +4284,37 @@ const QUIZZES = {
     "fb": "Los derechos naturales que Locke reconoce a todos los seres humanos son la vida, la libertad y la propiedad."
    },
    {
-    "q": "¿Qué es la tabula rasa de Locke?",
+    "q": "Según Locke, el amarillo de un limón es…",
     "o": [
-     "La mente al nacer es una hoja en blanco que se llena con la experiencia.",
-     "La mente tiene ideas innatas.",
-     "La mente crea ideas sola.",
-     "La mente es una hoja ya escrita."
+     "una cualidad primaria: está en el limón tal como la vemos.",
+     "una idea innata: la teníamos antes de ver el limón.",
+     "una cualidad secundaria: un efecto en nuestros sentidos.",
+     "una sustancia: lo que el limón es por debajo de todo."
     ],
-    "a": 0,
-    "fb": "Para Locke no hay ideas innatas: todo conocimiento procede de la experiencia."
+    "a": 2,
+    "fb": "La forma o el tamaño están en el objeto (cualidades primarias); el color, el olor o el sabor son efectos en nuestros sentidos (cualidades secundarias)."
    },
    {
-    "q": "¿Cuáles son las dos fuentes de la experiencia en Locke?",
+    "q": "Para Locke, ¿en qué se diferencian las ideas simples de las complejas?",
     "o": [
-     "La sensación y la reflexión.",
-     "La razón y la fe.",
-     "La intuición y la memoria.",
-     "El hábito y la costumbre."
+     "Las simples las recibe la mente; las complejas las construye ella.",
+     "Las simples son innatas; las complejas vienen de los sentidos.",
+     "Las simples son falsas; las complejas, verdaderas.",
+     "Las simples las tienen los niños; las complejas, los adultos."
     ],
     "a": 0,
-    "fb": "Locke distingue sensación (externos) y reflexión (operaciones internas)."
+    "fb": "La mente no puede inventar una idea simple (un color, un sonido): la recibe. En cambio, combina ideas simples para formar las complejas."
    },
    {
-    "q": "¿Qué carácter tiene el poder político según Locke?",
+    "q": "Alguien recoge manzanas de un bosque que no es de nadie. Para Locke, ¿por qué pasan a ser suyas?",
     "o": [
-     "Limitado, procede del consentimiento y es revocable.",
-     "Absoluto e ilimitado.",
-     "Es natural y eterno.",
-     "Solo pertenece al rey."
+     "Porque el rey le ha dado permiso para recogerlas.",
+     "Porque las necesita más que los demás.",
+     "Porque llegó al bosque antes que ninguna otra persona.",
+     "Porque ha mezclado con ellas su trabajo."
     ],
-    "a": 0,
-    "fb": "El poder de Locke es limitado y deriva del consentimiento del pueblo."
+    "a": 3,
+    "fb": "Para Locke, cada persona es dueña de su trabajo; al mezclarlo con algo que la naturaleza ofrece en común, lo hace suyo."
    }
   ]
  },
@@ -4338,7 +4338,7 @@ const QUIZZES = {
     "q": "¿Qué critica Hume respecto a la causalidad?",
     "o": [
      "Que la causa y el efecto pueden verse siempre directamente.",
-     "Que no percibimos la conexión necesaria misma, sino la sucesión de acontecimientos.",
+     "Que no percibimos la conexión necesaria, sino solo la sucesión.",
      "Que la causalidad es una verdad de la matemática.",
      "Que el hábito no tiene ningún papel en el conocimiento."
     ],
@@ -4350,7 +4350,7 @@ const QUIZZES = {
     "o": [
      "Mostrar que hay una sola sustancia.",
      "Demostrar que todas las ideas vienen del nacimiento.",
-     "No poder probar lógicamente la conclusión sobre el futuro desde la experiencia pasada.",
+     "No poder probar el futuro a partir de la experiencia pasada.",
      "Explicar que la moral no tiene relación con los sentimientos."
     ],
     "a": 2,
@@ -4372,7 +4372,7 @@ const QUIZZES = {
     "o": [
      "Porque acepta sin más el racionalismo dogmático.",
      "Porque lleva hasta el extremo el problema de la causalidad y la necesidad.",
-     "Porque defiende que la experiencia no entra en el conocimiento.",
+     "Porque defiende que la experiencia no interviene nunca en el conocimiento.",
      "Porque creó la principal teoría de la política liberal."
     ],
     "a": 1,
@@ -4383,7 +4383,7 @@ const QUIZZES = {
     "o": [
      "Todo conocimiento procede de la experiencia.",
      "Hay ideas innatas.",
-     "La razón conoce sin experiencia.",
+     "La razón conoce la realidad sin ayuda de los sentidos.",
      "La metafísica es la ciencia suprema."
     ],
     "a": 0,
@@ -4392,35 +4392,35 @@ const QUIZZES = {
    {
     "q": "¿Qué son las impresiones en Hume?",
     "o": [
-     "Percepciones vivas recibidas por los sentidos.",
-     "Copias débiles de ideas.",
-     "Ideas innatas.",
-     "Verdades de la razón."
+     "Percepciones vivas: lo que vemos, oímos o sentimos.",
+     "Copias débiles que las ideas dejan en la memoria.",
+     "Ideas innatas que tenemos desde el nacimiento.",
+     "Verdades que la razón deduce sin los sentidos."
     ],
     "a": 0,
     "fb": "Las impresiones son percepciones vivas; las ideas, copias de ellas."
    },
    {
-    "q": "¿Qué dice Hume sobre la causalidad?",
+    "q": "«El sol saldrá mañana.» Según Hume, ¿qué clase de afirmación es?",
     "o": [
-     "No percibimos una conexión necesaria, solo la sucesión repetida por costumbre.",
-     "La causalidad es evidente a la razón.",
-     "Es una verdad matemática.",
-     "La percibimos directamente."
+     "Una relación de ideas: negarla es contradecirse.",
+     "Una cuestión de hecho: su contrario puede pensarse.",
+     "Una idea innata: la sabemos sin haber visto el sol.",
+     "Una frase sin sentido: no se puede comprobar hoy."
     ],
-    "a": 0,
-    "fb": "La expectativa causal nace del hábito tras observar la repetición."
+    "a": 1,
+    "fb": "Lo contrario («mañana no saldrá») puede pensarse sin contradicción. Solo la experiencia y la costumbre nos hacen esperar que salga."
    },
    {
-    "q": "¿Qué es el yo según Hume?",
+    "q": "«Siempre se ha hecho así; por tanto, debemos hacerlo así.» ¿Qué objetaría Hume?",
     "o": [
-     "Un haz o flujo de percepciones cambiantes.",
-     "Una sustancia inmutable.",
-     "Una idea innata.",
-     "El alma inmortal."
+     "Que las costumbres son siempre malas y hay que cambiarlas.",
+     "Que la razón ya demuestra por sí sola lo que es bueno.",
+     "Que de lo que es no se deduce lo que debe ser.",
+     "Que solo la religión puede decirnos qué debemos hacer."
     ],
-    "a": 0,
-    "fb": "No tenemos impresión de un yo permanente; solo percepciones sucesivas."
+    "a": 2,
+    "fb": "Es la ley de Hume: de las oraciones con «es» no se pasa lógicamente a las oraciones con «debe». Hace falta añadir un valor."
    }
   ]
  },
@@ -4479,43 +4479,43 @@ const QUIZZES = {
      "Repetir solo el método de Descartes.",
      "Descartar racionalismo y empirismo sin tomar nada.",
      "Convertir en dogma el escepticismo de Hume.",
-     "Reorganizar la pregunta: qué condiciones hacen posible la experiencia objetiva."
+     "Preguntar qué condiciones hacen posible la experiencia."
     ],
     "a": 3,
     "fb": "Kant reorganiza el problema y examina las condiciones que hacen posible la experiencia objetiva, en lugar de elegir uno de los dos caminos."
    },
    {
-    "q": "¿Cuál es la pregunta central del racionalismo y empirismo?",
+    "q": "«Nacemos ya con algunas ideas, como la de Dios.» ¿Quién lo negaría?",
     "o": [
-     "Cómo puede lograrse un conocimiento fiable.",
-     "Cómo organizar la ciudad justa.",
-     "Cómo demostrar la fe.",
-     "Cómo conocer la naturaleza sin método."
+     "Un empirista: sin experiencia, la mente está en blanco.",
+     "Un racionalista: todo lo que sabemos entra por los ojos.",
+     "Descartes: cada idea es una copia de una impresión.",
+     "Nadie: los dos grupos defienden las ideas innatas."
     ],
     "a": 0,
-    "fb": "La modernidad se pregunta por la fiabilidad del conocimiento."
+    "fb": "Los racionalistas admiten ideas innatas; los empiristas, como Locke, dicen que la mente es al nacer como un papel en blanco."
    },
    {
-    "q": "¿Qué aporta la crítica de Hume a la causalidad?",
+    "q": "¿Qué punto débil tiene cada corriente, según esta unidad?",
     "o": [
-     "Muestra que no percibimos la conexión necesaria.",
-     "Demuestra la causalidad evidente.",
-     "Funda la metafísica.",
-     "Niega la experiencia."
+     "El racionalismo no cree en la razón; el empirismo, en nada.",
+     "El racionalismo niega a Dios; el empirismo, la naturaleza.",
+     "El racionalismo desprecia la matemática; el empirismo, los sentidos.",
+     "El racionalismo descuida la experiencia; el empirismo, la necesidad."
     ],
-    "a": 0,
-    "fb": "Hume muestra que la conexión causal no se percibe, solo la sucesión."
+    "a": 3,
+    "fb": "Al racionalismo se le escapa el contenido de la experiencia. En el empirismo de Hume, la causalidad y la inducción no llegan a ser necesarias. De ahí parte Kant."
    },
    {
-    "q": "¿Qué propone Kant ante este choque?",
+    "q": "¿En qué se diferencian el yo de Descartes y el de Hume?",
     "o": [
-     "Reorganizar el problema examinando las condiciones de la experiencia objetiva.",
-     "Elegir el racionalismo.",
-     "Adoptar el empirismo sin más.",
-     "Negar toda posibilidad."
+     "El de Descartes es el cuerpo; el de Hume, el cerebro.",
+     "El de Descartes es una sustancia; el de Hume, un haz de percepciones.",
+     "El de Descartes cambia siempre; el de Hume es eterno.",
+     "En nada: los dos lo entienden como alma inmortal."
     ],
-    "a": 0,
-    "fb": "Kant supera el choque analizando las condiciones que hacen posible la objetividad."
+    "a": 1,
+    "fb": "Descartes ve en el yo una cosa que piensa. Hume mira dentro y solo encuentra percepciones que cambian, no una sustancia que permanezca."
    }
   ]
  },
@@ -4527,10 +4527,10 @@ const QUIZZES = {
    {
     "q": "¿Cuál es la pregunta central de la metafísica moderna?",
     "o": [
-     "Memorizar las fechas de nacimiento de los filósofos modernos.",
-     "Cómo organizar la realidad: cómo se anudan la mente, el cuerpo, la naturaleza y Dios.",
-     "Explicar la historia de las universidades medievales.",
-     "Trabajar solo el problema humeano de la inducción."
+     "Cuándo nacieron y cuándo murieron los filósofos de la Edad Moderna.",
+     "Cómo se relacionan la mente, el cuerpo, la naturaleza y Dios.",
+     "Cómo se organizaban las universidades de la Edad Media.",
+     "Cómo se justifica la inducción, según Hume."
     ],
     "a": 1,
     "fb": "La metafísica moderna pregunta cómo organizar la realidad —cómo se anudan mente, cuerpo, naturaleza y Dios— en torno al concepto de sustancia."
@@ -4550,7 +4550,7 @@ const QUIZZES = {
     "q": "¿Qué defiende el materialismo?",
     "o": [
      "Que Dios y la Naturaleza son necesariamente lo mismo.",
-     "Que el pensamiento está del todo fuera del cuerpo.",
+     "Que el pensamiento está del todo fuera del cuerpo y puede vivir sin él.",
      "Que la realidad puede explicarse mediante cuerpos y procesos naturales.",
      "Que no hay ciencia nueva."
     ],
@@ -4563,7 +4563,7 @@ const QUIZZES = {
      "Porque el sujeto moderno no aparece.",
      "Porque la filosofía deja de hablar del cuerpo.",
      "Porque el problema de la libertad desaparece automáticamente.",
-     "Porque la ciencia nueva explica la naturaleza mediante leyes, medición y movimiento."
+     "Porque la ciencia nueva explica la naturaleza con leyes y medidas."
     ],
     "a": 3,
     "fb": "La naturaleza mecánica es importante porque la ciencia nueva (Galileo, Newton) explica los fenómenos mediante leyes, medición y movimiento."
@@ -4574,7 +4574,7 @@ const QUIZZES = {
      "Porque la unidad cuenta la biografía de un solo autor.",
      "Porque los pensadores deben entenderse como respuestas a un problema común.",
      "Porque las tablas y los conceptos están prohibidos.",
-     "Porque la metafísica no prepara ninguna pregunta actual."
+     "Porque la metafísica moderna no trata ninguna pregunta que importe hoy."
     ],
     "a": 1,
     "fb": "Los autores de la metafísica moderna deben entenderse como distintas respuestas a un problema común: pensar a la vez el sujeto y la naturaleza mecánica."
@@ -4595,7 +4595,7 @@ const QUIZZES = {
     "o": [
      "El pensamiento como actividad del cerebro y la materia.",
      "Una sustancia espiritual.",
-     "Un principio inmaterial aparte.",
+     "Un principio inmaterial que sigue vivo sin el cuerpo.",
      "El alma como forma inmortal."
     ],
     "a": 0,
@@ -4625,7 +4625,7 @@ const QUIZZES = {
      "Una ley física de la ciencia mecánica.",
      "Un documento único hallado por los historiadores.",
      "La teoría de que el poder siempre debe heredarse.",
-     "El modelo para explicar el poder legítimo mediante un consentimiento o pacto teórico."
+     "Un modelo que explica el poder legítimo por un pacto."
     ],
     "a": 3,
     "fb": "El contrato social no es un hecho histórico, sino un modelo teórico que explica el poder legítimo mediante el consentimiento de los ciudadanos."
@@ -4647,7 +4647,7 @@ const QUIZZES = {
      "Que la libertad no es un problema político.",
      "Que el soberano no necesita ningún límite.",
      "Que el gobierno debe proteger los derechos naturales, no pisarlos.",
-     "Que el poder se legitima por pura tradición."
+     "Que el poder se legitima por la tradición y la herencia de los reyes."
     ],
     "a": 2,
     "fb": "Para Locke el gobierno es guardián, no dueño, de los derechos: debe proteger la vida, la libertad y la propiedad, no vulnerarlos."
@@ -4655,7 +4655,7 @@ const QUIZZES = {
    {
     "q": "¿Por qué es importante la división de poderes?",
     "o": [
-     "Para convertir el contrato social en metafísica.",
+     "Para convertir al rey en juez último de todos los conflictos.",
      "Para hacer desaparecer del todo el Estado.",
      "Para demostrar que los ciudadanos no tienen derechos.",
      "Para limitar el abuso del poder y proteger la libertad política."
@@ -4664,15 +4664,15 @@ const QUIZZES = {
     "fb": "Separar legislativo, ejecutivo y judicial (Montesquieu) hace que el poder frene al poder, limitando su abuso y garantizando la libertad política."
    },
    {
-    "q": "¿Cuál es la pregunta central del contrato social?",
+    "q": "¿Qué separa a Hobbes y a Locke al imaginar la vida sin Estado?",
     "o": [
-     "De dónde viene el poder político y cuándo es legítimo.",
-     "Cómo organizar la economía.",
-     "Cómo demostrar la fe.",
-     "Cómo explicar la causalidad."
+     "Hobbes la ve como un paraíso; Locke, como una guerra continua.",
+     "Hobbes cree que existió de verdad; Locke, que es un cuento.",
+     "Hobbes ve una guerra; Locke, derechos que nadie protege bien.",
+     "Nada: los dos piensan que entonces todo sería de todos."
     ],
-    "a": 0,
-    "fb": "El contrato pregunta por el origen y la legitimidad del poder."
+    "a": 2,
+    "fb": "Para Hobbes es una guerra de todos contra todos. Para Locke ya hay derechos (vida, libertad, propiedad), pero están poco seguros: por eso hace falta un gobierno."
    },
    {
     "q": "¿Qué es el estado de naturaleza según Hobbes?",
@@ -4686,23 +4686,23 @@ const QUIZZES = {
     "fb": "Hobbes parte de un estado de naturaleza egoísta y violento."
    },
    {
-    "q": "¿Qué protege el gobierno limitado de Locke?",
+    "q": "Si el ser humano es bueno por naturaleza, ¿cómo explica Rousseau que haya tanta maldad?",
     "o": [
-     "Los derechos naturales: vida, libertad y propiedad.",
-     "El poder absoluto.",
-     "La sumisión del pueblo.",
-     "Solo la seguridad."
+     "Por la vida en sociedad: la propiedad trae desigualdad y dependencia.",
+     "Por el pecado: el ser humano nace ya inclinado al mal.",
+     "Por la falta de un rey fuerte que dé miedo a los malvados.",
+     "Por la ignorancia: quien estudia ciencias se vuelve bueno."
     ],
     "a": 0,
-    "fb": "Locke limita el poder para proteger los derechos naturales."
+    "fb": "En el estado de naturaleza hay amor de sí y piedad. Con la propiedad llegan los ricos y los pobres, y todos pasan a depender de todos."
    },
    {
     "q": "¿Qué es la voluntad general en Rousseau?",
     "o": [
      "El interés común, no la suma de intereses particulares.",
-     "El interés privado.",
-     "La voluntad del monarca.",
-     "La opinión de la mayoría."
+     "El interés de quienes tienen más tierras y dinero.",
+     "La voluntad del monarca, que habla por su pueblo.",
+     "La opinión de la mayoría, que suma los votos de cada uno."
     ],
     "a": 0,
     "fb": "La voluntad general encarna el bien común."
@@ -4719,7 +4719,7 @@ const QUIZZES = {
     "o": [
      "Explicar la biografía completa de Rawls.",
      "Pensar juntos el bienestar, la libertad y la justicia.",
-     "Demostrar que el capitalismo es natural.",
+     "Demostrar que el capitalismo es el único sistema natural.",
      "Repetir de nuevo el contrato social."
     ],
     "a": 1,
@@ -4729,9 +4729,9 @@ const QUIZZES = {
     "q": "¿Qué subraya el utilitarismo?",
     "o": [
      "Que los derechos nunca deben tenerse en cuenta.",
-     "Que la libertad siempre puede limitarse sin daño.",
-     "Medir las consecuencias de acciones e instituciones según el bienestar.",
-     "Que el mercado no se relaciona con la sociedad."
+     "Que la libertad de cada persona importa más que cualquier consecuencia.",
+     "Que acciones e instituciones se miden por el bienestar que producen.",
+     "Que cada uno debe cumplir su deber sin pensar en el resultado."
     ],
     "a": 2,
     "fb": "El utilitarismo mide el valor de las acciones e instituciones por sus consecuencias en términos de bienestar o felicidad."
@@ -4752,8 +4752,8 @@ const QUIZZES = {
     "o": [
      "Porque el liberalismo económico no menciona la propiedad.",
      "Porque ambos son siempre adversarios absolutos.",
-     "Porque el liberalismo político niega la libertad.",
-     "Porque la defensa de los derechos políticos y la libertad de mercado no son siempre lo mismo."
+     "Porque el liberalismo político niega la libertad de las personas.",
+     "Porque los derechos políticos no exigen un mercado sin límites."
     ],
     "a": 3,
     "fb": "Se distinguen porque cabe defender los derechos políticos y la igualdad ante la ley y, a la vez, sostener que las desigualdades del mercado deben corregirse."
@@ -4763,41 +4763,41 @@ const QUIZZES = {
     "o": [
      "No examinar nunca las consecuencias.",
      "Sacrificar a minorías o individuos en nombre del bienestar total.",
-     "Proteger siempre demasiado la libertad.",
+     "Proteger siempre demasiado la libertad individual de las minorías.",
      "Cerrar automáticamente la pregunta por la justicia."
     ],
     "a": 1,
     "fb": "El riesgo del cálculo utilitarista es sacrificar a minorías o individuos en nombre del bienestar total de la mayoría."
    },
    {
-    "q": "¿Qué defiende el utilitarismo?",
+    "q": "Según Mill, ¿por qué leer un buen libro puede valer más que comer un dulce?",
     "o": [
-     "Medir las consecuencias de las acciones según el bienestar.",
-     "Los derechos absolutos.",
-     "La razón como fin.",
-     "La obediencia ciega."
+     "Porque leer es gratis y comer cuesta dinero.",
+     "Porque el placer del dulce dura menos minutos.",
+     "Porque los placeres del cuerpo son siempre malos.",
+     "Porque hay placeres superiores, los del espíritu."
     ],
-    "a": 0,
-    "fb": "El utilitarismo juzga las acciones por sus consecuencias en felicidad."
+    "a": 3,
+    "fb": "Bentham quería medir la cantidad de placer. Mill añade la calidad: los placeres del espíritu son superiores a los del cuerpo."
    },
    {
-    "q": "¿Por qué se distingue el liberalismo político del económico?",
+    "q": "Un adulto practica un deporte que solo es peligroso para él. ¿Qué diría Mill a quien quiere prohibírselo?",
     "o": [
-     "Porque cabe defender derechos políticos y, a la vez, corregir las desigualdades del mercado.",
-     "Son lo mismo.",
-     "El político niega la libertad.",
-     "El económico anula la propiedad."
+     "Que hace bien: hay que proteger a la gente de sí misma.",
+     "Que no puede: solo cabe prohibir lo que daña a otros.",
+     "Que lo decida la mayoría, porque siempre tiene razón.",
+     "Que lo decida el mercado, según lo que cueste el seguro."
     ],
-    "a": 0,
-    "fb": "Los derechos políticos y la libertad económica no siempre coinciden."
+    "a": 1,
+    "fb": "Es el principio del daño: la sociedad puede limitar mi libertad para evitar que dañe a otros, pero no por mi propio bien."
    },
    {
     "q": "¿Qué es la mano invisible de Smith?",
     "o": [
      "El mercado armoniza los intereses egoístas en beneficio social.",
-     "El Estado controla todo.",
-     "La cooperación es imposible.",
-     "El mercado siempre falla."
+     "El Estado corrige en secreto los precios para ayudar a los pobres.",
+     "Los comerciantes se ponen de acuerdo para fijar los precios.",
+     "La Providencia castiga a quien busca su propio interés."
     ],
     "a": 0,
     "fb": "Para Smith el interés propio conduce al bienestar general."
@@ -4813,8 +4813,8 @@ const QUIZZES = {
     "q": "¿Qué expresa el lema kantiano \"Sapere aude\"?",
     "o": [
      "Separar del todo la ciencia de la política.",
-     "Obedecer ciegamente a la autoridad religiosa.",
-     "El valor intelectual y cívico de usar el propio entendimiento.",
+     "Obedecer a la autoridad religiosa, que ya piensa por todos nosotros.",
+     "Atreverse a usar el propio entendimiento, sin tutela de otros.",
      "Repartir los derechos según la tradición."
     ],
     "a": 2,
@@ -4834,7 +4834,7 @@ const QUIZZES = {
    {
     "q": "¿Qué problema abre el lenguaje de los derechos naturales?",
     "o": [
-     "Dar todos los derechos según el estamento.",
+     "La obligación de repartir los derechos según el estamento de cada uno.",
      "La necesidad de probar para quién son realmente los derechos.",
      "Dejar la razón bajo la religión.",
      "Prohibir el debate público."
@@ -4848,7 +4848,7 @@ const QUIZZES = {
      "Deja la cuestión educativa fuera de la política.",
      "Descarta todos los principios de la Ilustración.",
      "Prueba la universalidad ilustrada frente a la exclusión de las mujeres.",
-     "Defiende los derechos como privilegio natural de los hombres."
+     "Defiende los derechos políticos como un privilegio natural de los hombres."
     ],
     "a": 2,
     "fb": "De Gouges vuelve la Declaración contra sí misma y pone a prueba la universalidad ilustrada al denunciar la exclusión política de las mujeres."
@@ -4857,42 +4857,42 @@ const QUIZZES = {
     "q": "Según Wollstonecraft, ¿de dónde viene la aparente inferioridad de las mujeres?",
     "o": [
      "De participar demasiado en el espacio público.",
-     "De rasgos inmutables impuestos por la naturaleza.",
-     "Del uso excesivo de la ciencia.",
-     "De la educación desequilibrada, las costumbres sociales y las dependencias históricas."
+     "De unos rasgos inmutables impuestos por la propia naturaleza.",
+     "De su falta de interés por aprender cosas fuera de casa.",
+     "De una educación desigual, las costumbres y la dependencia."
     ],
     "a": 3,
     "fb": "Para Wollstonecraft la subordinación femenina no es natural, sino fruto de una educación desigual, las costumbres y la dependencia económica."
    },
    {
-    "q": "¿Qué papel jugó el espacio público en la Ilustración?",
+    "q": "Un funcionario cumple una orden y después la critica en un artículo. ¿Qué diría Kant?",
     "o": [
-     "Es el lugar para argumentar, difundir y criticar las ideas.",
-     "Es un lujo innecesario.",
-     "Sirve solo para la propaganda.",
-     "No tiene relación con la razón."
+     "Que hace mal: quien critica una orden no debe cumplirla.",
+     "Que hace mal: un funcionario nunca puede opinar.",
+     "Que hace bien: obedece en su cargo y critica como estudioso.",
+     "Que hace bien, siempre que nadie llegue nunca a leer el artículo."
     ],
-    "a": 0,
-    "fb": "El espacio público es esencial porque en él las ideas se debaten y se ponen a prueba ante todos."
+    "a": 2,
+    "fb": "En el cargo (uso privado de la razón) se obedece; ante el público lector (uso público) la crítica ha de ser siempre libre."
    },
    {
-    "q": "¿Qué sostiene Wollstonecraft sobre la inferioridad de las mujeres?",
+    "q": "Según Kant, ¿por qué tanta gente sigue en la «minoría de edad»?",
     "o": [
-     "Que no es natural, sino fruto de una educación desigual y la dependencia.",
-     "Que es un hecho biológico inmutable.",
-     "Que responde a la razón femenina.",
-     "Que es un don de la naturaleza."
+     "Por pereza y cobardía: es cómodo que otros piensen por uno.",
+     "Por falta de inteligencia: pocas personas nacen con ella.",
+     "Por pobreza: quien no tiene dinero no puede aprender.",
+     "Por la edad: hasta los dieciocho años nadie es capaz de pensar."
     ],
     "a": 0,
-    "fb": "Para Wollstonecraft la subordinación femenina proviene de la educación y las costumbres, no de la naturaleza."
+    "fb": "La minoría de edad es «culpable»: no falta entendimiento, sino decisión y valor para usarlo sin la guía de otro."
    },
    {
     "q": "¿Qué es el deísmo ilustrado?",
     "o": [
-     "Una religión racional sin dogmas ni milagros, basada en un Dios como principio.",
+     "Una religión racional, sin dogmas ni milagros.",
      "La fe ciega en la autoridad religiosa.",
      "Una religión de milagros.",
-     "La negación de toda divinidad."
+     "La negación de toda divinidad y de toda religión."
     ],
     "a": 0,
     "fb": "El deísmo concibe un Dios racional que no interviene en milagros, acorde con la visión mecanicista ilustrada."
@@ -4921,7 +4921,7 @@ const QUIZZES = {
      "Describir directamente cómo es la cosa en sí.",
      "Preguntar cuáles son las condiciones que hacen posible la experiencia objetiva.",
      "Fundar la moral solo en los sentimientos.",
-     "Recuperar las pruebas dogmáticas de la metafísica."
+     "Recuperar las pruebas con que la metafísica demostraba la existencia de Dios."
     ],
     "a": 1,
     "fb": "La pregunta trascendental no indaga cómo es la cosa en sí, sino cuáles son las condiciones que hacen posible la experiencia objetiva."
@@ -4951,7 +4951,7 @@ const QUIZZES = {
    {
     "q": "¿Qué exige el imperativo categórico?",
     "o": [
-     "Probar si la máxima de la acción puede volverse ley universal y respeta a la persona como fin.",
+     "Probar si la máxima puede ser ley universal y respeta a la persona como fin.",
      "Elegir siempre la acción que produce las consecuencias más agradables.",
      "Obedecer ciegamente al mandato externo.",
      "Hacer de los intereses privados el fundamento último de la moral."
@@ -4963,23 +4963,23 @@ const QUIZZES = {
     "q": "¿Por qué son importantes los postulados prácticos?",
     "o": [
      "Porque son objetos experimentales ordinarios de la ciencia.",
-     "Porque son ideas que la razón teórica no puede demostrar pero que los horizontes de la moral necesitan.",
+     "Porque la moral los necesita, aunque la razón teórica no pueda demostrarlos.",
      "Porque son pruebas dogmáticas de la metafísica.",
-     "Porque no sustituyen el cálculo de la felicidad."
+     "Porque permiten calcular qué acción producirá más felicidad en cada caso."
     ],
     "a": 1,
     "fb": "La libertad, Dios y la inmortalidad no se demuestran teóricamente, pero la razón práctica los necesita como horizonte de la moral."
    },
    {
-    "q": "¿Qué papel tienen los postulados prácticos?",
+    "q": "«Los pensamientos sin contenido son vacíos; las intuiciones sin conceptos, ciegas.» ¿Qué quiere decir Kant?",
     "o": [
-     "La libertad, Dios y la inmortalidad como ideas que la moral necesita aunque la razón teórica no las demuestre.",
-     "Son los objetos de la ciencia.",
-     "Son pruebas dogmáticas.",
-     "Son meras hipótesis."
+     "Que los sentidos engañan y solo la razón conoce de verdad.",
+     "Que para conocer hacen falta a la vez sensibilidad y entendimiento.",
+     "Que las personas ciegas no pueden tener conceptos claros.",
+     "Que conocemos las cosas tal como son, sin poner nada nosotros."
     ],
-    "a": 0,
-    "fb": "Los postulados prácticos son exigencias de la razón práctica que la teórica no puede demostrar."
+    "a": 1,
+    "fb": "La sensibilidad nos da los objetos y el entendimiento los piensa. Ninguno de los dos basta solo: así une Kant lo que separaban racionalistas y empiristas."
    }
   ]
  },
@@ -4993,7 +4993,7 @@ const QUIZZES = {
     "o": [
      "El siglo XIX repite sin cambios todas las ideas de la Ilustración.",
      "El siglo XIX es una colección de autores aislados, sin problema común destacable.",
-     "El siglo XIX forma el puente que lleva de Kant y la Ilustración al pensamiento de la sospecha de Marx, Nietzsche y Freud.",
+     "El siglo XIX es el puente entre la Ilustración y los filósofos de la sospecha.",
      "La filosofía del siglo XIX se limita a Darwin."
     ],
     "a": 2,
@@ -5014,7 +5014,7 @@ const QUIZZES = {
     "q": "¿Cuál es la clave de la dialéctica de Hegel?",
     "o": [
      "Que la historia no tiene dirección ni estructura alguna.",
-     "Que la contradicción no es un mero error, sino el motor del proceso histórico y conceptual.",
+     "Que la contradicción es el motor de la historia y del pensamiento.",
      "Que la libertad es un mero deseo privado fuera de las instituciones.",
      "Que el pensamiento es imitación pasiva de la naturaleza."
     ],
@@ -5026,7 +5026,7 @@ const QUIZZES = {
     "o": [
      "Que la selección natural tiene un fin moral universal.",
      "Que el ser humano está del todo fuera de la naturaleza.",
-     "Que el ser humano se sitúa dentro de la historia evolutiva de la vida, sin entenderse como excepción metafísica.",
+     "Que el ser humano forma parte de la historia evolutiva de la vida.",
      "Que el darwinismo biológico debe convertirse directamente en programa político."
     ],
     "a": 2,
@@ -5038,32 +5038,32 @@ const QUIZZES = {
      "Porque fue un movimiento a favor del darwinismo social.",
      "Porque demuestra biológicamente la dialéctica de Hegel.",
      "Porque solo niega la teoría de la voluntad ciega de Schopenhauer.",
-     "Porque pone a prueba la universalidad de los derechos modernos, exigiendo reconocer a las mujeres como ciudadanas plenas."
+     "Porque exige que los derechos modernos valgan también para las mujeres."
     ],
     "a": 3,
     "fb": "El sufragismo pone a prueba la universalidad de los derechos modernos al exigir que se reconozca a las mujeres como ciudadanas plenas."
    },
    {
-    "q": "¿Qué une el pensamiento del siglo XIX?",
+    "q": "¿Qué encuentra Schopenhauer detrás de nuestras razones y de todo lo que existe?",
     "o": [
-     "Forma el puente de Kant a la filosofía de la sospecha de Marx, Nietzsche y Freud.",
-     "Repite las ideas ilustradas.",
-     "Es una colección de autores sin vínculo.",
-     "Se limita a la biología."
+     "Un Dios bueno que cuida de cada criatura.",
+     "Una razón que avanza siempre hacia la libertad.",
+     "Un conjunto de leyes matemáticas perfectas.",
+     "Una voluntad ciega, que desea y nunca se sacia."
     ],
-    "a": 0,
-    "fb": "El siglo XIX conecta la Ilustración con los filósofos de la sospecha."
+    "a": 3,
+    "fb": "Frente a Hegel, Schopenhauer no ve razón en el fondo del mundo, sino deseo y sufrimiento. De ahí partirá Nietzsche, aunque para afirmar la vida."
    },
    {
-    "q": "¿Por qué es importante el sufragismo?",
+    "q": "¿Qué le diría Comte a quien busca la esencia oculta de las cosas?",
     "o": [
-     "Pone a prueba la universalidad de los derechos al exigir ciudadanía plena para las mujeres.",
-     "Apoya el darwinismo social.",
-     "Niega la Ilustración.",
-     "Solo busca el voto masculino."
+     "Que lo deje: solo es saber lo que se apoya en hechos observables.",
+     "Que siga: la metafísica es la forma más alta del saber.",
+     "Que rece: solo la fe llega hasta el fondo de las cosas.",
+     "Que mire dentro de sí: la verdad está en el sentimiento."
     ],
     "a": 0,
-    "fb": "El sufragismo exige aplicar los derechos modernos a las mujeres, poniéndolos a prueba."
+    "fb": "Es el positivismo: solo merece el nombre de conocimiento el que se apoya en la observación y en hechos comprobables; la especulación metafísica queda fuera."
    }
   ]
  },
@@ -5075,8 +5075,8 @@ const QUIZZES = {
    {
     "q": "¿Qué significa decir que Marx pone la dialéctica de Hegel \"cabeza abajo\"?",
     "o": [
-     "Que acepta por completo el idealismo de Hegel.",
-     "Que mantiene la lógica de las contradicciones, pero pone las condiciones materiales en lugar del Espíritu.",
+     "Que acepta por completo el idealismo de Hegel, pero lo expone al revés.",
+     "Que conserva la dialéctica, pero pone lo material en lugar del Espíritu.",
      "Que dice que la historia no tiene conflicto alguno.",
      "Que quiere someter la filosofía a la religión."
     ],
@@ -5087,8 +5087,8 @@ const QUIZZES = {
     "q": "¿Qué es la alienación económica para Marx?",
     "o": [
      "Afirmar que las ideas no tienen historia.",
-     "Solo que la religión dé consuelo al sufrimiento.",
-     "Que el trabajador se vuelva ajeno al producto de su trabajo, a su actividad y a su capacidad creadora.",
+     "Que la religión dé al trabajador un consuelo para su sufrimiento.",
+     "Que el trabajador sea ajeno a su producto y a su propio trabajo.",
      "Que el capitalismo iguale a todas las clases."
     ],
     "a": 2,
@@ -5097,10 +5097,10 @@ const QUIZZES = {
    {
     "q": "¿Qué distinguen la infraestructura y la superestructura?",
     "o": [
-     "Marx no las distingue.",
+     "La infraestructura son las ideas; la superestructura, las fábricas y el dinero.",
      "La infraestructura es la cultura; la superestructura, la naturaleza biológica.",
      "Ambas son meros conceptos psicológicos.",
-     "La infraestructura es la base económica; la superestructura, las formas jurídicas, políticas y culturales."
+     "La infraestructura es la economía; la superestructura, las leyes y la cultura."
     ],
     "a": 3,
     "fb": "La infraestructura es la base económica y la superestructura, las formas jurídicas, políticas e ideológicas que se levantan sobre ella."
@@ -5121,33 +5121,33 @@ const QUIZZES = {
     "o": [
      "Porque un orden social puede presentarse a sí mismo como natural y justo.",
      "Porque las ideas son siempre del todo autónomas.",
-     "Porque la ideología nunca toca las relaciones de clase.",
+     "Porque la ideología describe tal como son las relaciones entre las clases.",
      "Porque la ideología es pura ciencia neutral."
     ],
     "a": 0,
     "fb": "La ideología importa porque hace que un orden social histórico se presente a sí mismo como natural, justo o inmutable."
    },
    {
-    "q": "¿Qué significa «poner a Hegel cabeza abajo»?",
+    "q": "¿Qué es el «fetichismo de la mercancía»?",
     "o": [
-     "Conservar la dialéctica pero dar primacía a las condiciones materiales.",
-     "Aceptar el idealismo hegeliano.",
-     "Negar toda contradicción.",
-     "Someter la filosofía a la religión."
+     "Que se compran más cosas de las que se necesitan.",
+     "Que los objetos religiosos se venden como los demás.",
+     "Que el valor parece nacer de las cosas, no del trabajo.",
+     "Que los precios suben cuando falta una mercancía."
     ],
-    "a": 0,
-    "fb": "Marx conserva la lógica de las contradicciones pero la funda en lo material, no en el Espíritu."
+    "a": 2,
+    "fb": "En el mercado, las cosas parecen valer por sí mismas. Detrás hay una relación entre personas: el trabajo de quienes las han hecho."
    },
    {
-    "q": "¿Qué papel juega la ideología en Marx?",
+    "q": "«Los seres humanos hacen la historia, pero no en las condiciones que eligen.» ¿Qué quiere decir Marx?",
     "o": [
-     "Presenta un orden social histórico como natural y justo.",
-     "Es neutra y científica.",
-     "No toca las clases.",
-     "Es la verdad última."
+     "Que la historia la deciden unos pocos grandes hombres.",
+     "Que todo está decidido y da igual lo que hagamos.",
+     "Que cada persona puede cambiar el mundo si de verdad se esfuerza.",
+     "Que actuamos dentro de unas relaciones económicas heredadas."
     ],
-    "a": 0,
-    "fb": "La ideología hace que un orden concreto parezca natural, legitimando la dominación."
+    "a": 3,
+    "fb": "Los modos de producción, la propiedad y las clases heredadas abren unas posibilidades y cierran otras. Por eso no es un determinismo mecánico: hay acción, pero con límites."
    }
   ]
  },
@@ -5181,8 +5181,8 @@ const QUIZZES = {
    {
     "q": "¿Qué es el nihilismo pasivo?",
     "o": [
-     "La oportunidad activa de crear valores nuevos.",
-     "Quedarse en la desesperanza y la pequeña comodidad ante la caída de los viejos valores.",
+     "La oportunidad de crear por fin valores nuevos, tras la caída de los antiguos.",
+     "La desesperanza y la comodidad de quien ve caer los viejos valores.",
      "La forma estética de la tragedia griega.",
      "La alienación respecto al producto del trabajo."
     ],
@@ -5193,7 +5193,7 @@ const QUIZZES = {
     "q": "¿Qué es la transmutación de los valores?",
     "o": [
      "Reforzar por completo la moral cristiana.",
-     "Mantener los viejos valores con nombres nuevos.",
+     "Mantener los viejos valores, pero con nombres nuevos y mejor explicados.",
      "Superar los valores que niegan la vida y crear valores nuevos.",
      "Encontrar la única verdad objetiva."
     ],
@@ -5244,7 +5244,7 @@ const QUIZZES = {
     "q": "¿Qué es la represión?",
     "o": [
      "Que el trabajador pierda su producto.",
-     "Destruir los viejos valores y crear otros nuevos.",
+     "Destruir los viejos valores y crear en su lugar otros nuevos que afirmen la vida.",
      "Apartar de la conciencia un contenido conflictivo, pero sin hacerlo desaparecer.",
      "Pensar que la historia va hacia una única meta."
     ],
@@ -5265,8 +5265,8 @@ const QUIZZES = {
    {
     "q": "¿Qué añade Ricoeur a la lectura de los maestros de la sospecha?",
     "o": [
-     "Que Marx, Nietzsche y Freud no tienen ninguna relación.",
-     "Que la sospecha rompe significados falsos, pero también hace falta una interpretación reconstructiva.",
+     "Que entre Marx, Nietzsche y Freud no existe ninguna relación de fondo.",
+     "Que tras la sospecha hace falta una interpretación que reconstruya.",
      "Que la conciencia es siempre transparente.",
      "Que el inconsciente no tiene que ver con la cultura."
     ],
@@ -5274,26 +5274,26 @@ const QUIZZES = {
     "fb": "Ricoeur añade que, tras romper los significados falsos, la sospecha necesita una hermenéutica que reconstruya el sentido."
    },
    {
-    "q": "¿Por qué son importantes los sueños?",
+    "q": "¿De qué nos hace sospechar cada uno de los tres maestros?",
     "o": [
-     "Son una vía de acceso al inconsciente.",
-     "Solo tienen significado literal.",
-     "No se relacionan con el deseo.",
-     "Explican la economía."
+     "Marx, de la ciencia; Nietzsche, del arte; Freud, de la familia.",
+     "Marx, de la economía; Nietzsche, de la moral; Freud, de la conciencia.",
+     "Marx, de la moral; Nietzsche, de los sueños; Freud, de la economía.",
+     "Marx, de la religión; Nietzsche, de la política; Freud, del amor."
     ],
-    "a": 0,
-    "fb": "Los sueños revelan deseos reprimidos, aunque aparezcan disfrazados."
+    "a": 1,
+    "fb": "Debajo de lo que pensamos hay intereses económicos (Marx), valores que niegan la vida (Nietzsche) y deseos que no conocemos (Freud)."
    },
    {
-    "q": "¿Qué añade Ricoeur a los maestros de la sospecha?",
+    "q": "Alguien se siente culpable solo por haber deseado algo. Según Freud, ¿qué parte de su mente lo acusa?",
     "o": [
-     "Que además de desenmascarar, se necesita una interpretación reconstructiva.",
-     "Que no tienen relación.",
-     "Que la conciencia es transparente.",
-     "Que el inconsciente no cuenta."
+     "El ello, que busca el placer inmediato.",
+     "El yo, que trata con la realidad exterior.",
+     "El sueño, que cumple los deseos que ocultamos.",
+     "El superyó, que guarda las normas aprendidas."
     ],
-    "a": 0,
-    "fb": "Ricoeur pide una hermenéutica que reconstruya el sentido tras la sospecha."
+    "a": 3,
+    "fb": "El superyó son las normas y prohibiciones que hemos hecho nuestras: por eso puede castigar aunque no se haya hecho nada."
    }
   ]
  },
@@ -5307,7 +5307,7 @@ const QUIZZES = {
     "o": [
      "Que la revolución no necesita organización.",
      "Que el capitalismo es un sistema sin relación con la economía.",
-     "Que la dominación se organiza también mediante la cultura, el sentido común y el consentimiento social.",
+     "Que la dominación se organiza también mediante la cultura.",
      "Que la cultura está siempre fuera de las relaciones de poder."
     ],
     "a": 2,
@@ -5328,7 +5328,7 @@ const QUIZZES = {
     "q": "¿Qué significa la sociedad unidimensional de Marcuse?",
     "o": [
      "Que la sociedad no tiene dimensión económica.",
-     "Que el sistema tiene capacidad de absorber en su interior la crítica y la oposición.",
+     "Que el sistema absorbe en su interior la crítica y la oposición.",
      "Que el deseo es siempre liberador.",
      "Que la cultura industrial libera automáticamente al sujeto."
     ],
@@ -5340,7 +5340,7 @@ const QUIZZES = {
     "o": [
      "Para demostrar que la cultura no moldea el deseo.",
      "Para sustituir del todo la economía por el psicoanálisis.",
-     "Para examinar el deseo y la represión también en la organización de la sociedad capitalista.",
+     "Para examinar la represión del deseo en la sociedad capitalista.",
      "Para defender que la libertad equivale a la opción de consumo."
     ],
     "a": 2,
@@ -5351,55 +5351,55 @@ const QUIZZES = {
     "o": [
      "Defender que el lenguaje no importa en política.",
      "Descartar la democracia deliberativa.",
-     "Decir que la razón es siempre puro control técnico.",
-     "Entender la razón comunicativa y la esfera pública como reconstrucción de la teoría crítica."
+     "Decir que la razón es siempre control técnico y no puede hacer otra cosa.",
+     "Rehacer la teoría crítica con la razón comunicativa y la esfera pública."
     ],
     "a": 3,
     "fb": "Habermas entiende la razón comunicativa y la esfera pública como reconstrucción de la teoría crítica y base de una democracia deliberativa."
    },
    {
-    "q": "¿Qué añade Gramsci?",
+    "q": "¿Qué le reprochó Rosa Luxemburg a Lenin?",
     "o": [
-     "Que la dominación se organiza también por la cultura, el sentido común y el consentimiento.",
-     "Que la revolución no necesita organización.",
-     "Que la cultura es neutral.",
-     "Que el capitalismo no depende de la economía."
+     "Que sin democracia ni libertad la revolución se traiciona.",
+     "Que la clase obrera necesita un jefe que mande más.",
+     "Que había que esperar a que el capitalismo se hundiera solo.",
+     "Que la revolución solo debía hacerse con elecciones."
     ],
     "a": 0,
-    "fb": "Con la hegemonía cultural, Gramsci muestra la dominación a través del consentimiento."
+    "fb": "Luxemburg advirtió que la dictadura de un partido podía traicionar la revolución, y valoró la iniciativa espontánea de los trabajadores."
    },
    {
-    "q": "¿Qué critican Adorno y Horkheimer con la razón instrumental?",
+    "q": "Una plataforma te ofrece mil series muy parecidas y sientes que eliges. ¿Qué dirían Adorno y Horkheimer?",
     "o": [
-     "La reducción de la razón a cálculo y control, sin discutir los fines.",
-     "El exceso de crítica.",
-     "La democracia deliberativa.",
-     "La racionalidad comunicativa."
+     "Que es progreso: la cultura llega por fin a todo el mundo.",
+     "Que es industria cultural: parece libertad y crea conformismo.",
+     "Que es arte crítico: las series enseñan a pensar por uno mismo.",
+     "Que es un problema técnico: se arregla con más series."
     ],
-    "a": 0,
-    "fb": "La razón instrumental reduce la razón a eficiencia al servicio del control."
+    "a": 1,
+    "fb": "La cultura convertida en industria da productos estandarizados, hace del sujeto un consumidor pasivo y da al conformismo apariencia de libertad."
    },
    {
-    "q": "¿Qué es la sociedad unidimensional de Marcuse?",
+    "q": "¿Qué propone Popper a quien promete la receta de la sociedad perfecta?",
     "o": [
-     "Un sistema que absorbe la crítica y la oposición, volviéndolas consumo.",
-     "Una sociedad sin economía.",
-     "Una sociedad plenamente libre.",
-     "Una sociedad sin cultura."
+     "Que la aplique cuanto antes y sin escuchar a nadie.",
+     "Que espere a que las leyes de la historia la traigan.",
+     "Que la cambie por reformas pequeñas que puedan corregirse.",
+     "Que la deje en manos de los filósofos, que saben más que nadie."
     ],
-    "a": 0,
-    "fb": "La sociedad unidimensional integra la crítica y la neutraliza como mercancía."
+    "a": 2,
+    "fb": "Creer que se tiene la receta lleva al totalitarismo. La sociedad abierta avanza con reformas graduales, como experimentos que se corrigen si fallan."
    },
    {
-    "q": "¿Cuál es la aportación de Habermas?",
+    "q": "Según Fanon, ¿qué le quita el colonialismo a un pueblo, además de la tierra?",
     "o": [
-     "La razón comunicativa y la esfera pública como base de la democracia deliberativa.",
-     "La sociedad unidimensional.",
-     "La razón instrumental.",
-     "La hegemonía cultural."
+     "Nada más: todo se arregla al recuperar el territorio.",
+     "Las ganas de trabajar, que vuelven con la independencia.",
+     "La religión antigua, que era la causa de su atraso.",
+     "Su lengua, su imagen de sí mismo y su dignidad."
     ],
-    "a": 0,
-    "fb": "Habermas reconstruye la teoría crítica desde la razón comunicativa."
+    "a": 3,
+    "fb": "El colonialismo no es solo una administración extranjera: divide el mundo en dos y deja marcas también en el cuerpo y en la mente del colonizado."
    }
   ]
  },
@@ -5411,8 +5411,8 @@ const QUIZZES = {
    {
     "q": "Según Arendt, ¿qué es el totalitarismo?",
     "o": [
-     "Una versión dura de la tiranía clásica.",
-     "Una forma nueva de poder político del siglo XX, fundada en la ideología totalizadora y el terror.",
+     "Una versión más dura de la tiranía que ya conocían los griegos.",
+     "Una forma nueva de poder, fundada en la ideología y el terror.",
      "La forma antigua de la democracia.",
      "El caos social."
     ],
@@ -5455,35 +5455,35 @@ const QUIZZES = {
    {
     "q": "¿Cómo distingue Arendt el poder y la violencia?",
     "o": [
-     "La violencia es siempre la base del poder.",
+     "El poder nace de la violencia: manda quien puede obligar a los demás por la fuerza.",
      "El poder nace cuando la gente actúa junta; la violencia es el sustituto del poder.",
-     "El poder es una forma de la violencia.",
-     "No hay distinción."
+     "El poder es la violencia que ejerce el Estado; la violencia, la de los particulares.",
+     "El poder pertenece a los gobernantes; la violencia, solo a quienes se rebelan."
     ],
     "a": 1,
     "fb": "El poder nace del actuar juntos y del acuerdo entre iguales; la violencia aparece donde falta el poder, como su sustituto, nunca como su fundamento (sección «La acción y el espacio público»)."
    },
    {
-    "q": "¿Qué es el totalitarismo para Arendt?",
+    "q": "Unos vecinos se reúnen, hablan entre iguales y deciden juntos. Para Arendt, ¿qué actividad es?",
     "o": [
-     "Una novedad política del siglo XX fundada en la ideología total y el terror.",
-     "Una tiranía clásica.",
-     "La antigua democracia.",
-     "El caos social."
+     "Labor: mantiene viva la especie, como comer o dormir.",
+     "Acción: aparece cuando se actúa con otros por la palabra.",
+     "Trabajo: fabrica un objeto que durará muchos años.",
+     "Violencia: unos imponen por la fuerza a otros lo que hay que hacer."
     ],
-    "a": 0,
-    "fb": "El totalitarismo es una forma inédita de poder basada en ideología y terror."
+    "a": 1,
+    "fb": "La labor mantiene la vida, el trabajo fabrica un mundo de cosas y la acción ocurre entre iguales, con la palabra, en el espacio público."
    },
    {
-    "q": "¿Qué es la «banalidad del mal»?",
+    "q": "¿Qué dos fenómenos prepararon el terreno al totalitarismo, según Arendt?",
     "o": [
-     "Que el mal puede nacer de la renuncia a pensar y la obediencia.",
-     "Que el mal es intencional y extremo.",
-     "Que el mal es divino.",
-     "Que el mal no se evita."
+     "El antisemitismo moderno y el imperialismo.",
+     "La Ilustración y el sufragio de las mujeres.",
+     "El cristianismo medieval y las cruzadas.",
+     "La democracia griega y el derecho romano."
     ],
     "a": 0,
-    "fb": "El caso Eichmann muestra el mal burocrático, sin pensar."
+    "fb": "Uno señaló a los judíos como enemigos de la nación; el otro trajo la expansión sin límites y la ideología de la raza."
    }
   ]
  },
@@ -5495,31 +5495,31 @@ const QUIZZES = {
    {
     "q": "Según la célebre frase de Beauvoir, \"no se nace mujer, se llega a serlo\". ¿Qué significa?",
     "o": [
-     "Un ser de segundo rango definido según el sujeto universal masculino.",
-     "El derecho al voto de las mujeres y la igualdad jurídica.",
-     "Que el género es una construcción social y cultural, no un mero dato biológico.",
-     "Que la libertad no es abstracta, sino condicionada por condiciones materiales y sociales."
+     "Que la mujer debe casarse y ser madre para serlo de verdad.",
+     "Que las niñas nacen sin sexo y lo eligen al hacerse adultas.",
+     "Que ser mujer lo construye la sociedad, no solo la biología.",
+     "Que la naturaleza hace mujer a cada una al llegar a la pubertad."
     ],
     "a": 2,
-    "fb": "La frase resume la tesis existencialista de Beauvoir: la feminidad no es un destino biológico, sino un significado que construyen la cultura, la educación y las instituciones (sección «La mujer como construcción histórica»)."
+    "fb": "La frase resume la tesis existencialista de Beauvoir: la feminidad no es un destino biológico, sino un significado que construyen la cultura, la educación y las instituciones (sección «No se nace mujer: se llega a serlo»)."
    },
    {
     "q": "¿Qué es \"la Otra\" para Beauvoir?",
     "o": [
-     "Que la libertad no es abstracta, sino condicionada por condiciones materiales y sociales.",
-     "El derecho al voto de las mujeres y la igualdad jurídica.",
-     "Que el género es una construcción social y cultural, no un mero dato biológico.",
-     "Un ser de segundo rango definido según el sujeto universal masculino."
+     "La mujer extranjera, que no pertenece a la comunidad.",
+     "La mujer que ya ha conquistado su independencia económica.",
+     "El nombre que da a la conciencia moral de cada persona.",
+     "La mujer, vista como un ser secundario respecto al hombre."
     ],
     "a": 3,
-    "fb": "La mujer ha sido definida como «la Otra», alteridad de segundo rango medida siempre respecto del hombre, tomado como sujeto absoluto y universal (sección «La mujer como “la Otra”»)."
+    "fb": "La mujer ha sido definida como «la Otra», alteridad de segundo rango medida siempre respecto del hombre, tomado como sujeto absoluto y universal (sección «La mujer como “lo otro”»)."
    },
    {
     "q": "¿Cómo distingue Beauvoir la inmanencia y la trascendencia?",
     "o": [
      "La inmanencia es la libertad; la trascendencia, la opresión.",
-     "La inmanencia es la repetición y la pasividad; la trascendencia, la capacidad de superarse hacia el futuro.",
-     "La trascendencia es el trabajo doméstico; la inmanencia, el trabajo.",
+     "La inmanencia es repetición y pasividad; la trascendencia, superarse hacia el futuro.",
+     "La trascendencia es el trabajo doméstico; la inmanencia, el trabajo fuera de casa.",
      "La trascendencia es biológica; la inmanencia, cultural."
     ],
     "a": 1,
@@ -5528,10 +5528,10 @@ const QUIZZES = {
    {
     "q": "¿Por qué critica Beauvoir el matrimonio y la maternidad?",
     "o": [
-     "Porque no favorecen a los hombres.",
-     "Porque son naturales.",
+     "Porque no favorecen a los hombres, que pierden con ellos su libertad.",
+     "Porque son deberes naturales y las leyes no los protegen bastante.",
      "Porque refuerzan la dependencia y la inmanencia de la mujer.",
-     "Porque liberan a la mujer."
+     "Porque dan a la mujer más poder que al hombre en la familia."
     ],
     "a": 2,
     "fb": "Beauvoir no los ve como deberes naturales: el matrimonio genera dependencia económica y el trabajo de cuidados aísla a la mujer, empujándola a la inmanencia (sección «Matrimonio, maternidad y trabajo doméstico»)."
@@ -5539,24 +5539,24 @@ const QUIZZES = {
    {
     "q": "¿Qué es la ética de la ambigüedad de Beauvoir?",
     "o": [
-     "Una ética fundada en lo absoluto.",
-     "Que exige obedecer a las mujeres.",
-     "Que la ética no es imprescindible.",
-     "Que la libertad debe negociarse en situación, respetando la libertad de los demás."
+     "Una ética de normas absolutas, que son iguales para cualquier situación.",
+     "Una ética que antepone el bien de la mayoría a la libertad.",
+     "Una ética que renuncia a juzgar, porque todo vale lo mismo.",
+     "Una ética de la libertad en situación, que respeta la de los demás."
     ],
     "a": 3,
     "fb": "La ética de la ambigüedad no aplica una fórmula cerrada: la libertad se decide en cada situación y solo es legítima si no niega la libertad de los demás («querer ser libre es querer libres a los demás»)."
    },
    {
-    "q": "¿Qué es «la Otra» según Beauvoir?",
+    "q": "Según Beauvoir, ¿por qué a las mujeres les ha costado más decir «nosotras» que a otros grupos oprimidos?",
     "o": [
-     "La mujer definida como segundo sexo, respecto al hombre como sujeto.",
-     "La igualdad de derechos.",
-     "El derecho al voto.",
-     "La independencia biológica."
+     "Porque no les interesaba la política ni la vida pública.",
+     "Porque las leyes les prohibían hablar entre ellas.",
+     "Porque viven dispersas entre los varones, sin territorio propio.",
+     "Porque casi todas estaban contentas con su situación."
     ],
-    "a": 0,
-    "fb": "La mujer ha sido «la otra» respecto al hombre, sujeto absoluto."
+    "a": 2,
+    "fb": "No forman una comunidad separada, con una historia o un territorio: son la mitad de la humanidad y viven unidas a los varones de su familia o de su clase."
    }
   ]
  },
@@ -5568,7 +5568,7 @@ const QUIZZES = {
    {
     "q": "¿Qué significa la fórmula de Ortega \"yo soy yo y mi circunstancia\"?",
     "o": [
-     "Que el ser humano es solo una esencia biológica fija.",
+     "Que el ser humano es una esencia fija, igual en cualquier época y lugar.",
      "Que el yo y las condiciones de vida histórico-sociales no pueden separarse.",
      "Que la libertad es imposible.",
      "Que la política es siempre totalitarismo."
@@ -5579,7 +5579,7 @@ const QUIZZES = {
    {
     "q": "¿En qué se distinguen Sartre y Ortega?",
     "o": [
-     "Sartre defiende el determinismo biológico.",
+     "Sartre sitúa la libertad en la circunstancia; Ortega defiende que no existe.",
      "Ortega no habla de la vida.",
      "Sartre subraya la libertad radical; Ortega sitúa la libertad en la circunstancia.",
      "Ambos niegan que el ser humano tenga proyectos."
@@ -5591,20 +5591,20 @@ const QUIZZES = {
     "q": "¿Qué subraya el concepto de Dasein de Heidegger?",
     "o": [
      "Que el ser humano es el ser que está en el mundo y pregunta por su ser.",
-     "Que el ser humano no tiene un carácter moral cerrado dado de antemano y debe hacerse a sí mismo.",
-     "Porque la elección y la responsabilidad no pueden echarse del todo fuera.",
-     "Que el sujeto no está aislado, sino situado en una situación histórica."
+     "Que el ser humano es una sustancia pensante separada del mundo.",
+     "Que el ser humano es solo un organismo más, sin pregunta por el ser.",
+     "Que cada ser humano tiene una esencia fija, dada de una vez por todas."
     ],
     "a": 0,
-    "fb": "El Dasein nombra al ser humano como el ente que está en el mundo y que, singularmente, puede preguntarse por su propio ser (sección «Heidegger: Dasein»)."
+    "fb": "El Dasein nombra al ser humano como el ente que está en el mundo y que, singularmente, puede preguntarse por su propio ser (sección «Heidegger: el Dasein y el ser-para-la-muerte»)."
    },
    {
     "q": "¿Qué es la fórmula sartriana de que la existencia precede a la esencia?",
     "o": [
-     "Que el sujeto no está aislado, sino situado en una situación histórica.",
+     "Que el ser humano nace con una esencia que luego desarrolla.",
      "Que el ser humano es el ser que está en el mundo y pregunta por su ser.",
-     "Porque la elección y la responsabilidad no pueden echarse del todo fuera.",
-     "Que el ser humano no tiene un carácter moral cerrado dado de antemano y debe hacerse a sí mismo."
+     "Que elegir es imposible, porque todo está decidido antes de nacer.",
+     "Que el ser humano no tiene un carácter dado y debe hacerse a sí mismo."
     ],
     "a": 3,
     "fb": "Significa que el ser humano no viene con una naturaleza acabada: primero existe y luego se hace a sí mismo mediante sus actos (sección «Sartre: la existencia precede a la esencia»)."
@@ -5612,46 +5612,46 @@ const QUIZZES = {
    {
     "q": "¿Por qué es la libertad una carga en Sartre?",
     "o": [
-     "Que el ser humano es el ser que está en el mundo y pregunta por su ser.",
-     "Porque la elección y la responsabilidad no pueden echarse del todo fuera.",
-     "Que el ser humano no tiene un carácter moral cerrado dado de antemano y debe hacerse a sí mismo.",
-     "Que el sujeto no está aislado, sino situado en una situación histórica."
+     "Porque elegir es imposible y todo depende de la suerte.",
+     "Porque no podemos dejar de elegir ni descargar la responsabilidad.",
+     "Porque la esencia de cada persona ya está fijada antes de nacer.",
+     "Porque la sociedad castiga siempre a quien decide por su propia cuenta."
     ],
     "a": 1,
     "fb": "La libertad pesa porque de cada elección somos responsables sin excusas: estamos condenados a ser libres y no podemos descargar esa responsabilidad tras un rol o una esencia (sección «Sartre»)."
    },
    {
-    "q": "¿Qué significa «yo soy yo y mi circunstancia»?",
+    "q": "¿Qué lucha interior describe Unamuno en el «sentimiento trágico de la vida»?",
     "o": [
-     "Que el yo y su situación histórico-social son inseparables.",
-     "Que el yo es una esencia fija.",
-     "Que la libertad es imposible.",
-     "Que la circunstancia no importa."
+     "La del pobre, que quiere ser rico, contra el rico, que se aburre.",
+     "La del deseo, que pide placer, contra el deber, que lo prohíbe.",
+     "La del pasado, que no vuelve, contra el futuro, que da miedo.",
+     "La de la razón, que niega la inmortalidad, contra el corazón, que la desea."
     ],
-    "a": 0,
-    "fb": "Ortega liga el yo a su circunstancia concreta."
+    "a": 3,
+    "fb": "El ser humano «de carne y hueso» sabe que va a morir y no se resigna: vive en esa lucha sin poder resolverla."
    },
    {
-    "q": "¿Qué significa «la existencia precede a la esencia»?",
+    "q": "¿De dónde nace el absurdo, según Camus?",
     "o": [
-     "Que el ser humano se hace a sí mismo, no tiene una naturaleza acabada.",
-     "Que hay una esencia fija previa.",
-     "Que la biología define al humano.",
-     "Que el ser humano no decide."
+     "De que la ciencia todavía no ha explicado el universo.",
+     "De que pedimos sentido a un mundo que no responde.",
+     "De que la gente habla demasiado y no se escucha.",
+     "De que Dios castiga a quien hace preguntas difíciles."
     ],
-    "a": 0,
-    "fb": "Primero existimos y luego nos definimos con nuestros actos."
+    "a": 1,
+    "fb": "El absurdo está en el choque entre nuestra sed de sentido y el silencio del mundo. La respuesta de Camus no es rendirse, sino la rebelión: vivir sin engañarse."
    },
    {
-    "q": "¿Por qué la libertad es una carga en Sartre?",
+    "q": "«Yo soy así, no tuve elección», dice alguien para justificarse. ¿Qué pensaría Sartre?",
     "o": [
-     "Porque somos responsables de cada elección sin excusas.",
-     "Porque la libertad no existe.",
-     "Porque siempre hay que obedecer.",
-     "Porque nos da comodidad."
+     "Que es sincero: cada cual nace con su carácter.",
+     "Que es modesto: reconoce que otros mandan sobre él.",
+     "Que es mala fe: se engaña para no verse libre.",
+     "Que es realista: elegir solo es posible siendo rico."
     ],
-    "a": 0,
-    "fb": "Estamos condenados a ser libres; cada elección nos hace responsables."
+    "a": 2,
+    "fb": "La mala fe es el autoengaño de entenderse como preso de un papel o de un carácter. Para Sartre siempre hay opción: no elegir ya es elegir."
    }
   ]
  },
@@ -5674,10 +5674,10 @@ const QUIZZES = {
    {
     "q": "¿Qué significa el concepto de différance de Derrida?",
     "o": [
-     "Que el significado verdadero se esconde tras las palabras.",
+     "Que el significado verdadero se esconde tras las palabras y hay que hallarlo.",
      "Que el lenguaje y el mundo son isomorfos.",
      "Que el significado reside en el uso.",
-     "Que el significado no está nunca del todo presente, que queda siempre en el juego de la diferencia y el aplazamiento."
+     "Que el significado nunca está del todo presente: siempre se aplaza."
     ],
     "a": 3,
     "fb": "La différance expresa que el sentido nunca está del todo presente: se difiere y aplaza siempre en el juego de diferencias con otras palabras (sección «Derrida: différance y deconstrucción»)."
@@ -5686,8 +5686,8 @@ const QUIZZES = {
     "q": "¿Qué subraya el vínculo poder / saber de Foucault?",
     "o": [
      "Que la ciencia es independiente del poder.",
-     "Que también la verdad se produce dentro de estructuras de poder, que nunca es neutra.",
-     "Que el poder es puro mandato de arriba abajo.",
+     "Que también la verdad se produce dentro de estructuras de poder.",
+     "Que el poder es puro mandato: unos ordenan y los demás obedecen.",
      "Que el saber siempre libera, nunca oprime."
     ],
     "a": 1,
@@ -5698,7 +5698,7 @@ const QUIZZES = {
     "o": [
      "Una mera apariencia que oculta la realidad verdadera.",
      "El signo que refleja fielmente la realidad.",
-     "La situación que nace cuando las imágenes se vuelven sustituto de la realidad, la hiperrealidad.",
+     "La situación en que las imágenes sustituyen a la realidad.",
      "La crítica de la realidad mediante el arte."
     ],
     "a": 2,
@@ -5708,45 +5708,45 @@ const QUIZZES = {
     "q": "¿Qué significa el \"pensamiento débil\" de Vattimo?",
     "o": [
      "Un pensamiento que descarta la ciencia y la tecnología.",
-     "El pensamiento fuerte y dogmático que busca verdades absolutas.",
+     "Un pensamiento que busca las verdades absolutas y eternas.",
      "Un pensamiento banal e irresponsable.",
-     "El pensamiento sin pretensión de fuerza absoluta, que prioriza la interpretación."
+     "Un pensamiento sin fundamentos absolutos, que interpreta."
     ],
     "a": 3,
     "fb": "«Débil» no significa banal, sino sin pretensión de fuerza absoluta: Vattimo renuncia a los fundamentos metafísicos firmes y da primacía a la interpretación (sección «Vattimo: el pensamiento débil»)."
    },
    {
-    "q": "¿Qué es la différance de Derrida?",
+    "q": "¿Qué hace la deconstrucción de Derrida con una pareja como razón/emoción?",
     "o": [
-     "Que el significado nunca está del todo presente, sino diferido y aplazado.",
-     "Que el sentido es fijo.",
-     "Que el lenguaje es isomórfico con el mundo.",
-     "Que hay un significado único."
+     "Muestra que una manda sobre la otra, y no por naturaleza.",
+     "Demuestra que la razón vale siempre más que la emoción.",
+     "Elimina las dos palabras para que nadie vuelva a usarlas.",
+     "Busca cuál de las dos apareció antes en la historia."
     ],
     "a": 0,
-    "fb": "La différance indica que el sentido se difiere en el juego de diferencias."
+    "fb": "Deconstruir no es destruir: es sacar a la luz la jerarquía escondida en esas parejas y mostrar que se ha construido."
    },
    {
-    "q": "¿Qué subraya el vínculo poder/saber en Foucault?",
+    "q": "Hay una cámara en la calle y te portas bien, aunque quizá esté apagada. ¿Qué idea de Foucault ilustra?",
     "o": [
-     "Que la verdad se produce dentro de estructuras de poder.",
-     "Que la ciencia es neutral.",
-     "Que el poder es solo represivo.",
-     "Que el saber siempre libera."
+     "El rizoma: todo está unido con todo, sin ningún centro.",
+     "El simulacro: la imagen ha ocupado el lugar de lo real.",
+     "La resistencia: donde hay poder, siempre hay alguien que se enfrenta a él.",
+     "El panóptico: quien se cree vigilado se controla a sí mismo."
     ],
-    "a": 0,
-    "fb": "Para Foucault el saber y el poder son inseparables."
+    "a": 3,
+    "fb": "En la cárcel ideal de Bentham, el preso no sabe cuándo lo miran. Foucault ve ahí un poder que entra dentro de nosotros."
    },
    {
-    "q": "¿Qué es el «pensamiento débil» de Vattimo?",
+    "q": "Ante la crítica posmoderna, ¿qué defiende Habermas sobre la modernidad?",
     "o": [
-     "Renunciar a la fuerza absoluta y dar primacía a la interpretación.",
-     "Un pensamiento banal.",
-     "El dogmatismo.",
-     "La búsqueda de la verdad absoluta."
+     "Que ya ha terminado y hay que volver a la tradición.",
+     "Que es un proyecto inacabado que merece la pena continuar.",
+     "Que fue un engaño y conviene olvidar sus ideales.",
+     "Que ya se ha cumplido del todo y no admite mejoras."
     ],
-    "a": 0,
-    "fb": "El pensamiento débil no busca fundamentos firmes."
+    "a": 1,
+    "fb": "Habermas teme que, si se deshacen todos los criterios comunes, también la crítica se quede sin apoyo. Propone seguir la modernidad por medio del diálogo."
    }
   ]
  },
@@ -5759,7 +5759,7 @@ const QUIZZES = {
     "q": "¿Qué defendía el criterio de verificabilidad?",
     "o": [
      "Que todas las teorías son verdaderas acumulando suficientes datos.",
-     "Que un enunciado, para tener sentido, debe tener condiciones de verificación.",
+     "Que un enunciado solo tiene sentido si puede verificarse.",
      "Que la metafísica es la rama suprema de la ciencia.",
      "Que el lenguaje no importa en filosofía."
     ],
@@ -5805,7 +5805,7 @@ const QUIZZES = {
      "Que todas las palabras solo tienen significado poético.",
      "Que el lenguaje puede representar la estructura lógica del mundo.",
      "Que la ciencia no tiene sentido.",
-     "Que todos los problemas filosóficos son políticos."
+     "Que todos los problemas filosóficos son, en el fondo, políticos."
     ],
     "a": 1,
     "fb": "El primer Wittgenstein del Tractatus sostiene el isomorfismo: la proposición con sentido figura la estructura lógica de los hechos del mundo (sección «El primer Wittgenstein»)."
@@ -5831,7 +5831,7 @@ const QUIZZES = {
    {
     "q": "¿Por qué es importante la ética del cuidado?",
     "o": [
-     "Porque dice que los derechos jurídicos son inútiles.",
+     "Porque dice que los derechos jurídicos son inútiles y habría que eliminarlos.",
      "Porque defiende que la libertad ocurre solo en el mercado.",
      "Porque demuestra que el género es natural e inmutable.",
      "Porque muestra que bajo la autonomía abstracta hay interdependencia y trabajo invisible."
@@ -5842,10 +5842,10 @@ const QUIZZES = {
    {
     "q": "¿Qué reivindicaba el sufragismo, dentro de la primera ola feminista?",
     "o": [
-     "Que el género es una construcción social y cultural, no un mero dato biológico.",
+     "El reparto del trabajo doméstico entre hombres y mujeres.",
      "El derecho al voto de las mujeres y la igualdad jurídica.",
-     "Un ser de segundo rango definido según el sujeto universal masculino.",
-     "Que la libertad no es abstracta, sino condicionada por condiciones materiales y sociales."
+     "La abolición de las categorías de hombre y mujer.",
+     "El reconocimiento de las diferencias de raza y clase entre mujeres."
     ],
     "a": 1,
     "fb": "La primera ola nace en la Ilustración y llega hasta el sufragismo, que centró sus reivindicaciones en el derecho al voto y la igualdad jurídica de las mujeres (concepto «Las olas»)."
@@ -5854,7 +5854,7 @@ const QUIZZES = {
     "q": "¿Qué significa para Butler que el género es performativo?",
     "o": [
      "Que el género se liga solo al derecho al voto.",
-     "Que el género es un dato biológico fijo y natural.",
+     "Que el género es un dato biológico fijo, que cada persona trae consigo al nacer.",
      "Que el género se crea continuamente mediante normas y repeticiones sociales.",
      "Que el género es mera cuestión económica."
     ],
@@ -5873,15 +5873,15 @@ const QUIZZES = {
     "fb": "Fraser sostiene que la justicia de género exige a la vez redistribución de recursos y reconocimiento simbólico, sin reducir una cosa a la otra (sección «Fraser: redistribución y reconocimiento»)."
    },
    {
-    "q": "¿Qué significa que el género es performativo para Butler?",
+    "q": "El sexo sería biológico y el género, cultural. ¿Qué objeta Butler a esta división?",
     "o": [
-     "Que el género se produce por la repetición de normas y actos.",
-     "Que el género es biológico y fijo.",
-     "Que es solo económico.",
-     "Que es innato."
+     "Que el género también es biológico y no puede cambiar.",
+     "Que el sexo no tiene ninguna importancia en la sociedad.",
+     "Que esa división la inventaron los hombres en el siglo XVIII.",
+     "Que tampoco el sexo es un dato neutro, anterior a la cultura."
     ],
-    "a": 0,
-    "fb": "La performatividad muestra que el género se hace."
+    "a": 3,
+    "fb": "Decir «es una niña» no solo describe: aplica unas normas para leer ese cuerpo. La medicina, la ley y el lenguaje también clasifican."
    }
   ]
  },
@@ -5894,8 +5894,8 @@ const QUIZZES = {
     "q": "¿Por qué es la inteligencia artificial un problema filosófico-político?",
     "o": [
      "Porque demuestra que toda la tecnología es neutra.",
-     "Porque abre las preguntas de los datos, el poder, la responsabilidad y la discriminación.",
-     "Porque muestra que la filosofía es un tema del pasado.",
+     "Porque plantea quién controla los datos y quién responde por ellos.",
+     "Porque demuestra que la filosofía ya es cosa del pasado y no hace falta.",
      "Porque no tiene relación con la ecología."
     ],
     "a": 1,
@@ -5906,7 +5906,7 @@ const QUIZZES = {
     "o": [
      "Que el crecimiento ilimitado es siempre sostenible.",
      "Que la naturaleza no toca la política.",
-     "Que la crisis ecológica y las desigualdades sociales deben examinarse juntas.",
+     "Que la crisis ecológica y la desigualdad van juntas.",
      "Que el clima es un problema puramente técnico."
     ],
     "a": 2,
@@ -5916,7 +5916,7 @@ const QUIZZES = {
     "q": "¿Qué muestra la crítica de la globalización?",
     "o": [
      "Que la filosofía no tiene nada que decir hoy.",
-     "Que los Estados ya no tienen ninguna importancia.",
+     "Que los Estados ya no tienen ninguna importancia en la política mundial.",
      "Que todas las desigualdades han desaparecido.",
      "Que la economía, la comunicación y el poder están ligados a escala mundial."
     ],
@@ -5926,8 +5926,8 @@ const QUIZZES = {
    {
     "q": "¿Qué es la modernidad líquida para Bauman?",
     "o": [
-     "Una fase técnica de la revolución industrial.",
-     "La situación social en que los lazos y las estructuras se vuelven más inestables.",
+     "Una fase técnica de la revolución industrial, la del vapor.",
+     "La época en que los lazos y las instituciones son inestables.",
      "La unidad clásica de naturaleza y cultura.",
      "El nombre de una nueva metafísica."
     ],
@@ -5946,37 +5946,37 @@ const QUIZZES = {
     "fb": "Chomsky denuncia que los medios y el poder económico moldean la opinión pública seleccionando la información e imponiendo marcos (sección «Chomsky: lenguaje, poder y opinión pública»)."
    },
    {
-    "q": "¿Por qué es la IA un problema filosófico?",
+    "q": "Nadie te lo manda, pero te exiges rendir cada día más. ¿Qué diría Byung-Chul Han?",
     "o": [
-     "Abre las preguntas de los datos, el poder, la responsabilidad y la discriminación.",
-     "Porque la tecnología es neutra.",
-     "Porque la filosofía es del pasado.",
-     "Porque no toca la ecología."
+     "Que te explotas a ti mismo y lo llamas libertad.",
+     "Que por fin eres libre: ya no tienes ningún jefe.",
+     "Que eres perezoso: deberías exigirte todavía más.",
+     "Que es cosa del carácter y la sociedad no influye."
     ],
     "a": 0,
-    "fb": "La IA no es neutra: plantea poder y responsabilidad."
+    "fb": "En la sociedad disciplinaria mandaban las prohibiciones. En la del rendimiento, el mandato es «tú puedes»: viene de uno mismo y acaba en cansancio."
    },
    {
-    "q": "¿Qué es la modernidad líquida de Bauman?",
+    "q": "Dos países son igual de ricos, pero en uno las niñas no pueden ir a la escuela. ¿Qué diría Nussbaum?",
     "o": [
-     "La precariedad e inestabilidad de lazos e instituciones.",
-     "Una fase técnica.",
-     "La unidad naturaleza-cultura.",
-     "Una nueva metafísica."
+     "Que son igual de justos, porque tienen la misma riqueza.",
+     "Que no se pueden comparar, porque cada cultura es distinta.",
+     "Que no son igual de justos: cuentan las oportunidades reales.",
+     "Que el segundo es más justo si gasta mejor su dinero."
     ],
-    "a": 0,
-    "fb": "Lo líquido nombra lo que no conserva su forma."
+    "a": 2,
+    "fb": "El enfoque de las capacidades no mira solo el dinero de un país, sino las oportunidades reales de cada persona para llevar una vida digna."
    },
    {
-    "q": "¿Qué subraya Chomsky sobre los medios?",
+    "q": "¿Qué quiere decir que somos «ecodependientes»?",
     "o": [
-     "Que el discurso público se moldea según intereses determinados.",
-     "Que los medios son neutrales.",
-     "Que la información es libre.",
-     "Que la política no depende del lenguaje."
+     "Que la naturaleza necesita que alguien la dirija.",
+     "Que la vida y la economía dependen de los límites del planeta.",
+     "Que solo la gente del campo depende de la naturaleza.",
+     "Que la tecnología hará innecesarios el agua y el suelo."
     ],
-    "a": 0,
-    "fb": "Chomsky denuncia la fabricación del consentimiento."
+    "a": 1,
+    "fb": "Necesitamos agua, suelo, energía y otros seres vivos. Por eso la economía no puede crecer como si el planeta no tuviera límites."
    }
   ]
  },
@@ -6108,7 +6108,7 @@ const QUIZZES = {
      "Si el arkhé de la naturaleza es o no el agua.",
      "Que la ciudad puede torcer la justicia mediante la opinión y la persuasión.",
      "Que el mito debe ponerse por encima del logos.",
-     "Que el conocimiento se logra solo mediante los sentidos."
+     "Que el conocimiento se logra solo con los sentidos y nunca con la razón."
     ],
     "a": 1,
     "fb": "La condena del más justo por la ciudad plantea a Platón que la política, dejada a la opinión cambiante y la persuasión, puede torcer la justicia."
@@ -6117,7 +6117,7 @@ const QUIZZES = {
     "q": "¿Qué es la Idea para Platón?",
     "o": [
      "Un objeto físico que se ve con los sentidos.",
-     "La opinión subjetiva de cada persona.",
+     "La opinión que cada persona se forma de las cosas que la rodean.",
      "La forma universal, inmutable e inteligible de las cosas.",
      "Una ley convencional que la ciudad cambia."
     ],
@@ -6193,24 +6193,24 @@ const QUIZZES = {
    {
     "q": "¿Qué simboliza la salida del prisionero de la caverna hacia la luz?",
     "o": [
-     "El ascenso del alma hacia el conocimiento de las Ideas y de la Idea del Bien.",
+     "El ascenso del alma hasta conocer las Ideas y el Bien.",
      "El descenso hacia la ignorancia.",
-     "La sumisión a la opinión de la mayoría.",
+     "La sumisión del sabio a la opinión que comparte la mayoría.",
      "El abandono de toda educación."
     ],
     "a": 0,
     "fb": "El ascenso a la luz representa la educación (paideia) como ascenso del alma desde el mundo de las sombras hasta el mundo inteligible y el Bien (el Sol)."
    },
    {
-    "q": "¿Qué problema político le plantea a Platón la condena de Sócrates?",
+    "q": "Alguien ve muchas cosas bellas y cree que la belleza no es nada más. ¿Qué le diría Platón?",
     "o": [
-     "Que la filosofía debe apartarse de toda ciudad.",
-     "Que la ciudad, dejada a la opinión y la persuasión, puede torcer la justicia.",
-     "Que la democracia ateniense era perfecta.",
-     "Que hay que suprimir la política."
+     "Que tiene razón: solo existe lo que se ve y se toca.",
+     "Que la belleza es un gusto y cada uno tiene el suyo.",
+     "Que confunde las cosas bellas con la Belleza, que no cambia.",
+     "Que debe dejar de mirar las cosas bellas, porque todas engañan."
     ],
-    "a": 1,
-    "fb": "La condena del hombre más justo muestra a Platón que una política guiada por la opinión cambiante y la persuasión puede condenar la justicia, de ahí la necesidad de un saber para gobernar."
+    "a": 2,
+    "fb": "Las cosas bellas cambian y desaparecen; la Idea de Belleza, no. Lo bello que vemos puede ser el primer paso para subir hasta ella, como cuenta el Banquete."
    }
   ]
  },
@@ -6269,7 +6269,7 @@ const QUIZZES = {
      "Porque todo conocimiento es recordar el mundo de las Ideas.",
      "Porque el alma está del todo separada del cuerpo.",
      "Porque la felicidad es mero placer privado.",
-     "Porque la vida buena se desarrolla en las condiciones de la polis y en la educación de la virtud."
+     "Porque la vida buena y la virtud se desarrollan dentro de la polis."
     ],
     "a": 3,
     "fb": "Ética y política son inseparables porque la vida buena y la virtud solo se cultivan en las condiciones y la educación que ofrece la polis."
@@ -6288,8 +6288,8 @@ const QUIZZES = {
    {
     "q": "¿Qué es el «motor inmóvil» de Aristóteles?",
     "o": [
-     "El primer principio del cambio, acto puro que atrae todo como causa final sin moverse.",
-     "Una sustancia material que se mueve por azar.",
+     "El primer principio del cambio: lo atrae todo sin moverse.",
+     "Una sustancia material que se mueve a sí misma por puro azar.",
      "El alma inmortal que transmigra.",
      "El movimiento circular de los planetas."
     ],
@@ -6299,8 +6299,8 @@ const QUIZZES = {
    {
     "q": "Según Aristóteles, ¿en qué consiste la virtud ética?",
     "o": [
-     "En un hábito que es término medio entre dos vicios (exceso y defecto), determinado por la prudencia.",
-     "En contemplar el mundo de las Ideas.",
+     "En el hábito de elegir el término medio, con prudencia.",
+     "En contemplar las Ideas y apartarse de la vida en común.",
      "En obedecer las pasiones sin examen.",
      "En la repetición de acciones arbitrarias."
     ],
@@ -6308,15 +6308,15 @@ const QUIZZES = {
     "fb": "La virtud ética es un hábito selectivo que elige el término medio entre el exceso y el defecto, medida que determina la prudencia (phrónesis)."
    },
    {
-    "q": "¿En qué sentido critica Aristóteles situar las Ideas «aparte» de las cosas?",
+    "q": "De estas amistades, ¿cuál es para Aristóteles la más perfecta?",
     "o": [
-     "En que eso facilita el conocimiento de la realidad.",
-     "En que duplica la realidad sin explicarla, añadiendo un mundo paralelo.",
-     "En que hace la ciencia más rigurosa.",
-     "En que reconcilia la fe y la razón."
+     "La de quienes se quieren por lo que son, por su virtud.",
+     "La de quienes se ayudan en los negocios y salen ganando.",
+     "La de quienes se divierten mucho cuando están juntos.",
+     "La de quienes piensan siempre lo mismo sobre todo."
     ],
-    "a": 1,
-    "fb": "Para Aristóteles, colocar las formas en un mundo separado de las cosas duplica la realidad: la forma debe comprenderse en la propia cosa concreta."
+    "a": 0,
+    "fb": "Hay amistades por utilidad y por placer, pero se acaban cuando falta el provecho o la diversión. La que nace de la virtud quiere al otro por sí mismo."
    }
   ]
  },
@@ -6330,7 +6330,7 @@ const QUIZZES = {
     "o": [
      "Que la forma está solo en las cosas mismas.",
      "Que los objetos del conocimiento sólido son Ideas inmutables.",
-     "Que la sustancia es la suma de los accidentes.",
+     "Que la sustancia es la suma de los accidentes que percibimos.",
      "Que la mera experiencia basta para la ciencia."
     ],
     "a": 1,
@@ -6340,7 +6340,7 @@ const QUIZZES = {
     "q": "¿Qué critica Aristóteles a Platón?",
     "o": [
      "Que sitúa la sustancia en las cosas.",
-     "Que valora demasiado el cambio.",
+     "Que valora demasiado el cambio y los datos de los sentidos.",
      "Que situar las Ideas aparte de las cosas duplica la realidad.",
      "Que parte de la experiencia."
     ],
@@ -6352,7 +6352,7 @@ const QUIZZES = {
     "o": [
      "Que los gobernantes deben ser filósofos.",
      "Que todo conocimiento es recuerdo.",
-     "Que el mundo sensible no debe estudiarse.",
+     "Que el mundo sensible no merece estudio, porque cambia sin cesar.",
      "Que las formas deben comprenderse en las cosas mismas."
     ],
     "a": 3,
@@ -6405,35 +6405,35 @@ const QUIZZES = {
    {
     "q": "¿Por qué es problemática una «duplicación de la realidad»?",
     "o": [
-     "Porque añade un mundo sin necesidad y no explica el vínculo entre las Ideas y las cosas.",
+     "Porque añade un mundo sin explicar su vínculo con las cosas.",
      "Porque complica la matemática.",
      "Porque hace imposible la educación.",
-     "Porque suprime la experiencia."
+     "Porque obliga a estudiar solo lo que dan los sentidos."
     ],
     "a": 0,
     "fb": "Si las Ideas viven aparte de las cosas, cuesta explicar cómo participan o imitan: se duplica la realidad en vez de resolver el problema del ser y el devenir."
    },
    {
-    "q": "¿Qué contraste hay entre el ascenso dialéctico y el camino de la abstracción?",
+    "q": "Para Aristóteles, ¿cuál de estas cosas es una sustancia primera?",
     "o": [
-     "El primero sube de lo sensible a las Ideas; el segundo parte de la experiencia para captar la forma en la cosa.",
-     "Ambos niegan la experiencia.",
-     "El primero es empírico y el segundo, místico.",
-     "Ambos sitúan las formas en un mundo aparte."
+     "El color marrón, que está en muchos caballos.",
+     "La Idea de caballo, que vive en otro mundo.",
+     "Ser más alto, que se dice al comparar caballos.",
+     "Este caballo concreto que tengo delante."
     ],
-    "a": 0,
-    "fb": "Platón propone un ascenso dialéctico hacia las Ideas; Aristóteles, partir de la experiencia y abstraer la forma que reside en la cosa concreta."
+    "a": 3,
+    "fb": "Las sustancias primeras son las cosas concretas. El color, el tamaño o las relaciones dependen de ellas: se dicen de una sustancia."
    },
    {
-    "q": "¿Qué significa comprender la forma «en las cosas mismas» frente a «en sí»?",
+    "q": "Parménides negaba el cambio. ¿Cómo explicaría Aristóteles que una semilla se haga árbol?",
     "o": [
-     "Que la esencia se encuentra en el ser concreto, no en un mundo separado.",
-     "Que la esencia no se encuentra en ningún sitio.",
-     "Que la esencia es solo la opinión de cada uno.",
-     "Que la forma es puramente subjetiva."
+     "Pasa de ser árbol en potencia a serlo en acto.",
+     "Deja de existir y de la nada sale un árbol.",
+     "Recuerda la Idea de árbol que ya conocía.",
+     "Parece que cambia, pero los sentidos nos engañan."
     ],
     "a": 0,
-    "fb": "El contrapunto aristotélico estudia la forma como estructura del ser concreto (materia+forma), frente al modelo platónico de formas en un mundo inteligible separado."
+    "fb": "Cambiar no es pasar de la nada al ser, sino hacer real una posibilidad que la cosa ya tenía."
    }
   ]
  },
@@ -6457,7 +6457,7 @@ const QUIZZES = {
     "q": "¿Qué es la justicia para Platón?",
     "o": [
      "El conocimiento que comienza en los sentidos.",
-     "Un cálculo matemático entre el exceso y el defecto.",
+     "Que cada ciudadano reciba lo mismo que los demás, sin ninguna diferencia.",
      "Que cada parte del alma y de la ciudad cumpla ordenadamente su función.",
      "La clasificación de las formas de gobierno."
     ],
@@ -6468,7 +6468,7 @@ const QUIZZES = {
     "q": "Para Aristóteles, ¿cómo se cultiva la virtud?",
     "o": [
      "Buscando todos los placeres.",
-     "Solo recordando el mundo de las Ideas.",
+     "Recordando el mundo de las Ideas que el alma contempló.",
      "Solo mediante el castigo político.",
      "Mediante el hábito y la repetición de acciones rectas."
     ],
@@ -6502,7 +6502,7 @@ const QUIZZES = {
     "o": [
      "Que el mal se comete por ignorancia de lo que conviene.",
      "Que quien obra mal es irrecuperable.",
-     "Que la virtud es un don natural.",
+     "Que la virtud es un don natural que no se puede enseñar.",
      "Que el placer es el único fin."
     ],
     "a": 0,
@@ -6512,7 +6512,7 @@ const QUIZZES = {
     "q": "¿Qué relación guarda la prudencia con el término medio?",
     "o": [
      "La prudencia determina cuál es el justo medio en cada situación concreta.",
-     "La prudencia suprime todo término medio.",
+     "La prudencia suprime el término medio y elige siempre lo más seguro.",
      "Las dos son virtudes del cuerpo.",
      "La prudencia contradice la elección racional."
     ],
@@ -6522,32 +6522,32 @@ const QUIZZES = {
    {
     "q": "¿Cómo adquieren los seres humanos la virtud según Sócrates?",
     "o": [
-     "Por la riqueza o el linaje.",
+     "Por la riqueza y por el linaje de la familia en la que nacen.",
      "Por el conocimiento y el examen racional de las propias ideas.",
-     "Por la imposición política.",
-     "Por la obediencia ciega a la tradición."
+     "Por el miedo a los castigos que impone el gobernante.",
+     "Por la obediencia a las leyes y a la tradición de su ciudad."
     ],
     "a": 1,
     "fb": "Para Sócrates la virtud no es un don del nacimiento, sino el fruto de conocer: se aprende reflexionando y examinando las propias ideas."
    },
    {
-    "q": "¿Qué es la «vida buena» (eudaimonía) para Aristóteles?",
+    "q": "Sabes que algo te hace daño y aun así lo haces. ¿Cómo lo explican Sócrates y Aristóteles?",
     "o": [
-     "Un placer momentáneo del cuerpo.",
-     "La actividad del alma conforme a la virtud a lo largo de toda una vida.",
-     "El cumplimiento de todas las pasiones.",
-     "Evitar por completo la vida en comunidad."
+     "Sócrates: te venció el deseo; Aristóteles: no lo sabías de verdad.",
+     "Sócrates: no lo sabías de verdad; Aristóteles: te venció el deseo.",
+     "Los dos: los dioses te han empujado a hacerlo.",
+     "Los dos: nadie puede evitar hacer lo que le gusta."
     ],
     "a": 1,
-    "fb": "La eudaimonía es el fin último que se busca por sí mismo: la vida plena, actividad del alma conforme a la razón y la virtud durante toda una vida."
+    "fb": "Sócrates niega la debilidad de la voluntad: quien obra mal se equivoca. Aristóteles la admite (akrasía): se puede saber lo mejor y ceder al deseo; por eso hay que educar el carácter."
    },
    {
     "q": "¿Qué son las virtudes dianoéticas según Aristóteles?",
     "o": [
      "Perfecciones del entendimiento que se aprenden por la enseñanza.",
-     "Hábitos del cuerpo.",
-     "Reglas de la retórica.",
-     "Virtudes de la voluntad."
+     "Hábitos del carácter que se adquieren repitiendo buenas acciones.",
+     "Reglas de la retórica para convencer en la asamblea.",
+     "Dones que los dioses conceden solo a algunas personas."
     ],
     "a": 0,
     "fb": "Las dianoéticas perfeccionan la razón (sabiduría, prudencia) y se enseñan."
@@ -6574,7 +6574,7 @@ const QUIZZES = {
     "q": "¿Por qué es importante el filósofo gobernante para Platón?",
     "o": [
      "Porque las leyes son siempre inútiles.",
-     "Porque la mayoría siempre sabe la verdad.",
+     "Porque la mayoría siempre sabe la verdad y alguien debe obedecerla.",
      "Porque la política debe separarse de la ética.",
      "Porque el gobierno de la ciudad necesita una dirección que conozca el Bien."
     ],
@@ -6584,7 +6584,7 @@ const QUIZZES = {
    {
     "q": "¿Qué quiere decir Aristóteles al afirmar que el ser humano es un animal político?",
     "o": [
-     "Que el ser humano debe vivir solo.",
+     "Que el ser humano solo vive en sociedad por miedo y gracias a un pacto.",
      "Que el ser humano se desarrolla en la comunidad y en la deliberación.",
      "Que la política es contraria a la naturaleza.",
      "Que todas las formas de gobierno son iguales."
@@ -6608,7 +6608,7 @@ const QUIZZES = {
     "o": [
      "El gobierno del honor militar.",
      "El poder absoluto de una sola persona.",
-     "El gobierno privado de los ricos.",
+     "El gobierno de los ricos, que buscan su propio beneficio.",
      "El gobierno recto de muchos, según la ley y el interés común."
     ],
     "a": 3,
@@ -6628,10 +6628,10 @@ const QUIZZES = {
    {
     "q": "¿Cuál es la forma desviada de la república (politeia) según Aristóteles?",
     "o": [
-     "La timocracia.",
+     "La timocracia, el gobierno de los que buscan el honor.",
      "La democracia, que los manuales suelen llamar demagogia.",
-     "La aristocracia.",
-     "La monarquía."
+     "La oligarquía, el gobierno de los ricos en su propio interés.",
+     "La tiranía, el gobierno de uno solo en su propio provecho."
     ],
     "a": 1,
     "fb": "Para Aristóteles, la república (politeia) es el gobierno de muchos que busca el bien común; su forma desviada, que busca solo el interés de los pobres, es la democracia."
@@ -6641,7 +6641,7 @@ const QUIZZES = {
     "o": [
      "Es la fuente de la inestabilidad.",
      "No tiene relación con la política.",
-     "Es el origen de las tiranías.",
+     "Es el origen de las tiranías, porque envidia a los ricos.",
      "Es la base del equilibrio que evita los extremos."
     ],
     "a": 3,
@@ -6650,8 +6650,8 @@ const QUIZZES = {
    {
     "q": "¿En qué se diferencia la ciudad platónica ideal de la analizada por Aristóteles?",
     "o": [
-     "En que Platón diseña una utopía y Aristóteles parte de la observación de las polis reales.",
-     "En que Aristóteles también diseña una utopía.",
+     "En que Platón diseña una utopía y Aristóteles observa las polis reales.",
+     "En que Platón describe las polis de su tiempo y Aristóteles diseña una utopía.",
      "En que Platón parte de la observación empírica.",
      "En que ambos niegan la función del filósofo."
     ],
@@ -6662,7 +6662,7 @@ const QUIZZES = {
     "q": "¿Por qué la condena de Sócrates empuja a Platón a buscar un orden político justo?",
     "o": [
      "Porque la democracia ateniense fue para él un modelo perfecto.",
-     "Porque la ciudad, guiada por la opinión y la persuasión, pudo matar al hombre más justo.",
+     "Porque la ciudad, guiada por la opinión, mató al hombre más justo.",
      "Porque quería acabar con toda educación.",
      "Porque despreciaba la filosofía."
     ],
@@ -6673,7 +6673,7 @@ const QUIZZES = {
     "q": "¿Qué dos experiencias cuenta Platón en la Carta VII para explicar su desconfianza de la política de su tiempo?",
     "o": [
      "La victoria en las guerras médicas y la muerte de Pericles.",
-     "El gobierno violento de los Treinta Tiranos y la condena de Sócrates por la democracia restaurada.",
+     "El gobierno de los Treinta Tiranos y la condena de Sócrates.",
      "Su viaje a Egipto y su estancia en Esparta.",
      "La fundación del Liceo y la muerte de Alejandro."
     ],
@@ -6694,7 +6694,7 @@ const QUIZZES = {
    {
     "q": "Según Platón, ¿por qué cae la oligarquía?",
     "o": [
-     "Porque los guerreros buscan el honor.",
+     "Porque los guerreros buscan el honor y abandonan por completo la defensa de la ciudad.",
      "Porque la ciudad se parte en dos, ricos y pobres, y los pobres se rebelan.",
      "Porque los filósofos descuidan la educación.",
      "Porque un tirano la conquista desde fuera."
@@ -6705,8 +6705,8 @@ const QUIZZES = {
    {
     "q": "¿Qué ilustra Aristóteles con el ejemplo de la comida a la que cada invitado lleva un plato?",
     "o": [
-     "Que la propiedad debe ser común.",
-     "Que muchos, juntos, pueden juzgar mejor que unos pocos, aunque ninguno sea excelente por separado.",
+     "Que la propiedad de la tierra y la comida debe ser común.",
+     "Que muchos juntos pueden juzgar mejor que unos pocos.",
      "Que el mejor régimen es la tiranía.",
      "Que la familia es anterior a la polis."
     ],
@@ -6723,10 +6723,10 @@ const QUIZZES = {
    {
     "q": "¿Cuál es uno de los rasgos principales del helenismo?",
     "o": [
-     "El debilitamiento de la referencia a la polis y el auge del cosmopolitismo.",
+     "El debilitamiento de la polis y el auge del cosmopolitismo.",
      "Desarrollar solo la teoría de la ciudad ideal.",
      "Dar prioridad a la explicación poética del mito.",
-     "Volver sin más a la filosofía presocrática."
+     "La vuelta a la filosofía de la naturaleza de los presocráticos."
     ],
     "a": 0,
     "fb": "El helenismo se caracteriza por el debilitamiento de la polis como referencia y el auge de un horizonte cosmopolita."
@@ -6735,9 +6735,9 @@ const QUIZZES = {
     "q": "¿Qué busca el epicureísmo?",
     "o": [
      "Lograr el poder político directo.",
-     "La ataraxia, mediante la mesura de los deseos y la superación de los miedos.",
+     "La ataraxia: moderar los deseos y superar los miedos.",
      "Fortalecer todas las pasiones.",
-     "Lograr la certeza metafísica absoluta."
+     "La certeza absoluta sobre el origen y el fin del mundo."
     ],
     "a": 1,
     "fb": "El epicureísmo busca la ataraxia o serenidad, midiendo los deseos y disipando los miedos, sobre todo a los dioses y a la muerte."
@@ -6746,7 +6746,7 @@ const QUIZZES = {
     "q": "Según los estoicos, ¿dónde está la clave de la libertad?",
     "o": [
      "En aceptar por igual cualquier opinión.",
-     "En acumular todos los placeres.",
+     "En conseguir todo lo que deseamos sin depender de nadie.",
      "En distinguir lo que está en nuestras manos y lo que no.",
      "En volver a una polis pequeña."
     ],
@@ -6802,7 +6802,7 @@ const QUIZZES = {
     "o": [
      "Todos los seres humanos son ciudadanos de un mismo mundo.",
      "Cada ciudad es un mundo cerrado.",
-     "Solo los sabios tienen patria.",
+     "Solo los griegos son ciudadanos; los demás pueblos son extranjeros.",
      "La ciudadanía es exclusiva."
     ],
     "a": 0,
@@ -6811,10 +6811,10 @@ const QUIZZES = {
    {
     "q": "¿Qué es el tetrafármaco de Epicuro?",
     "o": [
-     "El remedio contra los miedos: a los dioses, a la muerte, al placer y al dolor.",
+     "Un remedio de cuatro partes contra los miedos.",
      "Las cuatro reglas de la lógica.",
      "Los cuatro elementos.",
-     "Las cuatro clases de la ciudad."
+     "Las cuatro virtudes que debe tener todo ciudadano."
     ],
     "a": 0,
     "fb": "El tetrafármaco resume la doctrina epicúrea para alcanzar la ataraxia."
@@ -6823,12 +6823,12 @@ const QUIZZES = {
     "q": "¿Qué representa Hipatia de Alejandría?",
     "o": [
      "El final de la filosofía antigua y el tránsito a la Edad Media.",
-     "El origen del epicureísmo.",
-     "La democracia ateniense.",
-     "El fin del escepticismo."
+     "El nacimiento de la filosofía en las colonias griegas.",
+     "La democracia ateniense y la participación política de las mujeres.",
+     "El triunfo del escepticismo sobre las demás escuelas."
     ],
     "a": 0,
-    "fb": "Hipatia, matemática y neoplatónica, su asesinato marca el fin del mundo clásico."
+    "fb": "Hipatia fue matemática y filósofa neoplatónica. Su asesinato, en el año 415, suele tomarse como símbolo del fin del mundo antiguo."
    }
   ]
  },
@@ -6841,7 +6841,7 @@ const QUIZZES = {
     "q": "La «historicidad» de la filosofía significa que…",
     "o": [
      "cada filosofía nace en un contexto histórico y cultural concreto.",
-     "la filosofía no cambia nunca.",
+     "la filosofía dice siempre lo mismo, sea cual sea la época o el lugar.",
      "solo importa la historia antigua.",
      "la filosofía es una ciencia exacta."
     ],
@@ -6851,8 +6851,8 @@ const QUIZZES = {
    {
     "q": "La «universalidad» de la filosofía se refiere a que…",
     "o": [
-     "todos piensan igual.",
-     "ciertas preguntas (el ser, el bien, la verdad) reaparecen en distintas épocas y culturas.",
+     "todas las culturas han llegado a las mismas respuestas sobre lo esencial.",
+     "ciertas preguntas (el ser, el bien) vuelven en distintas épocas y culturas.",
      "solo hay una respuesta verdadera.",
      "la filosofía es universal en la escuela."
     ],
@@ -6862,9 +6862,9 @@ const QUIZZES = {
    {
     "q": "¿Cómo se relacionan historicidad y universalidad?",
     "o": [
-     "Se excluyen.",
-     "No se oponen: preguntas universales reciben respuestas históricas, situadas.",
-     "Son lo mismo.",
+     "Se excluyen: si una pregunta es universal, no tiene historia.",
+     "No se oponen: las preguntas se repiten y las respuestas cambian.",
+     "Son lo mismo: lo que dura mucho tiempo acaba siendo universal.",
      "Ninguna es real."
     ],
     "a": 1,
@@ -6873,10 +6873,10 @@ const QUIZZES = {
    {
     "q": "Que la filosofía se transmita por «escuelas y redes» quiere decir que…",
     "o": [
-     "el pensamiento circula entre maestros, discípulos e instituciones, no en solitario.",
-     "cada filósofo trabaja aislado.",
-     "solo se aprende en internet.",
-     "no se puede enseñar."
+     "el pensamiento circula entre maestros, discípulos e instituciones.",
+     "cada filósofo piensa aislado y sus ideas se difunden después de morir.",
+     "las ideas solo se aprenden leyendo los libros de cada autor.",
+     "cada escuela repite sin cambios lo que dijo su fundador."
     ],
     "a": 0,
     "fb": "La filosofía se hereda y discute en comunidad."
@@ -6884,10 +6884,10 @@ const QUIZZES = {
    {
     "q": "El «canon» filosófico es…",
     "o": [
-     "una ley.",
-     "el conjunto de autores y obras que una tradición considera imprescindibles.",
+     "la ley que obliga a estudiar a ciertos autores en las escuelas.",
+     "los autores y obras que una tradición considera imprescindibles.",
      "un examen.",
-     "un tipo de argumento."
+     "un tipo de argumento que parte de una autoridad reconocida."
     ],
     "a": 1,
     "fb": "Canon: la lista de referencias que una tradición da por básicas."
@@ -6895,9 +6895,9 @@ const QUIZZES = {
    {
     "q": "Una crítica al canon tradicional es que…",
     "o": [
-     "era demasiado largo.",
-     "dejó fuera a muchas voces (por ejemplo mujeres o pensadores no europeos).",
-     "incluía a todos.",
+     "era demasiado largo para estudiarlo entero en una vida.",
+     "dejó fuera muchas voces, como las de las mujeres.",
+     "incluía a todos, sin distinguir lo importante.",
      "era demasiado moderno."
     ],
     "a": 1,
@@ -6906,10 +6906,10 @@ const QUIZZES = {
    {
     "q": "Estudiar la filosofía «históricamente» ayuda a…",
     "o": [
-     "memorizar fechas sin más.",
+     "memorizar el orden de los autores, que es lo único que cambia.",
      "entender por qué surgió cada idea y no leerla fuera de su tiempo.",
-     "evitar pensar.",
-     "demostrar teoremas."
+     "decidir qué autores tenían razón y cuáles se equivocaron.",
+     "demostrar que las ideas más recientes son siempre las mejores."
     ],
     "a": 1,
     "fb": "El contexto explica el sentido de cada propuesta."
@@ -6929,9 +6929,9 @@ const QUIZZES = {
     "q": "La filosofía occidental suele situar su inicio en…",
     "o": [
      "la Grecia del siglo VI a. C. (paso del mito al logos).",
-     "Roma imperial.",
-     "la Edad Media.",
-     "el Renacimiento."
+     "la Roma imperial del siglo I d. C. (expansión del Imperio).",
+     "la Edad Media, con las primeras universidades europeas.",
+     "la Francia del siglo XVII (la duda de Descartes)."
     ],
     "a": 0,
     "fb": "Con los presocráticos griegos: del mito al logos."
@@ -6939,10 +6939,10 @@ const QUIZZES = {
    {
     "q": "Reconocer la historicidad del propio pensamiento invita a…",
     "o": [
-     "creerse en posesión de la verdad absoluta.",
+     "creerse en posesión de la verdad, por venir después de todos los demás.",
      "la humildad y la autocrítica: también nuestras ideas están situadas.",
-     "dejar de estudiar.",
-     "despreciar el pasado."
+     "dejar de buscar la verdad, porque todas las ideas valen lo mismo.",
+     "no leer a los autores antiguos, porque su tiempo ya pasó."
     ],
     "a": 1,
     "fb": "Si todo pensamiento es histórico, el nuestro también lo es."
@@ -6957,9 +6957,9 @@ const QUIZZES = {
    {
     "q": "En filosofía, un «argumento» es…",
     "o": [
-     "una pelea.",
+     "una discusión en la que gana quien habla con más fuerza.",
      "un conjunto de premisas que sostienen una conclusión.",
-     "una opinión.",
+     "una opinión personal que no necesita razones.",
      "un ejemplo."
     ],
     "a": 1,
@@ -6969,9 +6969,9 @@ const QUIZZES = {
     "q": "El «principio de caridad» al interpretar un texto consiste en…",
     "o": [
      "atribuir al autor la versión más razonable y fuerte de su postura.",
-     "buscar sus errores.",
-     "resumirlo mal.",
-     "ignorar el contexto."
+     "buscar primero sus errores, para no dejarse convencer por el autor.",
+     "aceptar lo que dice el autor, porque sabe más que nosotros.",
+     "perdonar los errores de un texto cuando es muy antiguo."
     ],
     "a": 0,
     "fb": "Se interpreta al autor en su mejor versión antes de criticarlo."
@@ -6979,10 +6979,10 @@ const QUIZZES = {
    {
     "q": "¿Por qué es útil el principio de caridad?",
     "o": [
-     "Porque es más rápido.",
-     "Porque criticar la versión más débil (un «hombre de paja») no refuta de verdad.",
+     "Porque así se lee más rápido y no hay que discutir el texto.",
+     "Porque refutar la versión más débil de una idea no la refuta de verdad.",
      "Porque evita leer.",
-     "Porque siempre da la razón al autor."
+     "Porque obliga a dar la razón al autor, aunque sus argumentos fallen."
     ],
     "a": 1,
     "fb": "Refutar una caricatura del rival no demuestra nada."
@@ -6990,10 +6990,10 @@ const QUIZZES = {
    {
     "q": "La «investigación filosófica» avanza sobre todo mediante…",
     "o": [
-     "experimentos de laboratorio.",
+     "experimentos de laboratorio que cualquiera pueda repetir.",
      "preguntas, distinciones conceptuales y argumentos.",
-     "encuestas.",
-     "cálculos numéricos."
+     "encuestas que muestran lo que opina la mayoría.",
+     "cálculos que dan un resultado único y exacto."
     ],
     "a": 1,
     "fb": "La filosofía analiza conceptos y razona, no mide en el laboratorio."
@@ -7001,10 +7001,10 @@ const QUIZZES = {
    {
     "q": "El diálogo socrático (mayéutica) es un método que…",
     "o": [
-     "impone conclusiones.",
+     "explica la lección de principio a fin y luego pregunta si se ha entendido.",
      "mediante preguntas hace que el interlocutor examine sus propias ideas.",
-     "memoriza definiciones.",
-     "evita el debate."
+     "enseña de memoria las definiciones de las grandes virtudes.",
+     "busca ganar el debate con discursos largos y brillantes."
     ],
     "a": 1,
     "fb": "Sócrates «da a luz» ideas preguntando."
@@ -7013,9 +7013,9 @@ const QUIZZES = {
     "q": "Un «género filosófico» es, por ejemplo…",
     "o": [
      "el diálogo, el tratado, el aforismo o el ensayo.",
-     "la novela policíaca.",
-     "el telediario.",
-     "la receta de cocina."
+     "la novela policíaca, el cuento de terror o la crónica.",
+     "la noticia, el reportaje, la entrevista o el anuncio.",
+     "la ética, la lógica, la estética o la metafísica."
     ],
     "a": 0,
     "fb": "La filosofía se ha escrito en formas muy distintas."
@@ -7023,10 +7023,10 @@ const QUIZZES = {
    {
     "q": "El método de la «duda» de Descartes busca…",
     "o": [
-     "dudar por dudar.",
+     "dudar de todo para siempre, porque nada puede saberse con certeza.",
      "poner en cuestión todo lo dudoso para hallar una certeza firme.",
-     "negar la razón.",
-     "creer sin pruebas."
+     "demostrar que la razón engaña y solo los sentidos son fiables.",
+     "poner a prueba las hipótesis con experimentos repetidos."
     ],
     "a": 1,
     "fb": "Dudar de todo hasta encontrar algo indudable (el cogito)."
@@ -7034,10 +7034,10 @@ const QUIZZES = {
    {
     "q": "La «dialéctica» de Hegel entiende el pensamiento como…",
     "o": [
-     "algo inmóvil.",
-     "un proceso de tesis, antítesis y síntesis.",
-     "una lista de datos.",
-     "pura intuición."
+     "un conjunto de verdades inmóviles que no cambian nunca.",
+     "un proceso que avanza por contradicciones que se superan.",
+     "una suma de datos que se reúnen con la observación.",
+     "una intuición repentina que no necesita razones."
     ],
     "a": 1,
     "fb": "El pensamiento avanza por contradicciones que se superan."
@@ -7045,10 +7045,10 @@ const QUIZZES = {
    {
     "q": "La «genealogía» de Nietzsche consiste en…",
     "o": [
-     "dibujar árboles familiares.",
+     "reconstruir la vida y los antepasados de los filósofos que admiraba.",
      "rastrear el origen histórico de nuestros valores para cuestionarlos.",
-     "clasificar animales.",
-     "defender la tradición."
+     "demostrar que los valores morales son eternos y vienen de Dios.",
+     "ordenar las ideas de cada filósofo según la fecha de sus libros."
     ],
     "a": 1,
     "fb": "Preguntar de dónde vienen los valores para desnaturalizarlos."
@@ -7056,10 +7056,10 @@ const QUIZZES = {
    {
     "q": "Frente a la ciencia, el método filosófico se distingue por…",
     "o": [
-     "medir con aparatos.",
+     "medir con aparatos lo que la ciencia todavía no ha medido.",
      "analizar conceptos y fundamentos, no solo hechos observables.",
-     "hacer encuestas.",
-     "repetir experimentos."
+     "aceptar lo que siempre se ha dicho, sin pedir razones.",
+     "repetir los experimentos de la ciencia hasta estar seguro de ellos."
     ],
     "a": 1,
     "fb": "La filosofía examina supuestos y conceptos, no solo datos empíricos."
@@ -7075,9 +7075,9 @@ const QUIZZES = {
     "q": "Un aporte del cristianismo a la filosofía fue…",
     "o": [
      "la idea de creación desde la nada y la dignidad de la persona.",
-     "la democracia ateniense.",
-     "el método científico.",
-     "el atomismo."
+     "la idea de que la naturaleza es eterna y no ha sido creada.",
+     "la idea de que el alma muere con el cuerpo y no hay juicio.",
+     "la idea de que el tiempo es como un círculo que siempre se repite."
     ],
     "a": 0,
     "fb": "Creación «ex nihilo», persona y una historia con sentido."
@@ -7085,10 +7085,10 @@ const QUIZZES = {
    {
     "q": "Las «cinco vías» de Tomás de Aquino son…",
     "o": [
-     "cinco oraciones.",
-     "cinco argumentos para demostrar racionalmente la existencia de Dios.",
-     "cinco pecados.",
-     "cinco sacramentos."
+     "cinco virtudes que acercan al ser humano a Dios, según la Biblia.",
+     "cinco argumentos para demostrar la existencia de Dios.",
+     "cinco maneras de rezar que enseñaba en la universidad.",
+     "cinco pasajes de la Biblia que hablan de la creación."
     ],
     "a": 1,
     "fb": "Vías racionales (movimiento, causa, contingencia, grados, finalidad)."
@@ -7096,10 +7096,10 @@ const QUIZZES = {
    {
     "q": "El argumento «ontológico» de san Anselmo parte de…",
     "o": [
-     "la observación del cosmos.",
+     "la observación del cosmos: su orden exige un ser que lo haya ordenado.",
      "la idea de Dios como «aquello mayor que lo cual nada puede pensarse».",
-     "un milagro.",
-     "la autoridad de la Iglesia."
+     "un milagro que muchos testigos vieron y que nadie pudo explicar.",
+     "la autoridad de la Biblia, que no necesita ninguna demostración."
     ],
     "a": 1,
     "fb": "Del concepto de Dios se intenta deducir su existencia."
@@ -7107,21 +7107,21 @@ const QUIZZES = {
    {
     "q": "Los argumentos «cosmológicos» (Tomás) parten de…",
     "o": [
-     "la sola idea de Dios.",
-     "los efectos del mundo (movimiento, causas) para llegar a una causa primera.",
-     "la fe sin razones.",
-     "los sentimientos."
+     "la sola idea de Dios, sin necesidad de mirar lo que ocurre en el mundo.",
+     "los efectos que vemos en el mundo, para llegar a su causa primera.",
+     "la fe en lo que dice la Biblia sobre el origen del mundo.",
+     "el sentimiento interior de que alguien cuida de nosotros."
     ],
     "a": 1,
     "fb": "Del mundo (efectos) se asciende a una primera causa: Dios."
    },
    {
-    "q": "La postura de que fe y razón coinciden y se ayudan es la de…",
+    "q": "La postura de que fe y razón son distintas, pero se ayudan, es la de…",
     "o": [
-     "la doble verdad.",
-     "la síntesis de Tomás de Aquino: no hay contradicción entre ambas.",
-     "el ateísmo.",
-     "el escepticismo."
+     "la doble verdad: cada una tiene razón en su propio terreno.",
+     "Tomás de Aquino: no hay contradicción entre ambas.",
+     "Ockham: la razón demuestra pocas verdades de la fe.",
+     "el fideísmo: la fe no necesita ninguna ayuda de la razón."
     ],
     "a": 1,
     "fb": "Para Tomás, razón y fe, bien entendidas, no se contradicen."
@@ -7129,10 +7129,10 @@ const QUIZZES = {
    {
     "q": "La postura de la «doble verdad» sostiene que…",
     "o": [
-     "hay dos dioses.",
+     "hay dos dioses: el que descubre la razón y el que enseña la religión.",
      "algo puede ser verdadero en teología y no en filosofía (ámbitos separados).",
-     "la fe es falsa.",
-     "la razón es inútil."
+     "la fe es falsa, pero conviene que el pueblo siga creyendo en ella.",
+     "una misma verdad se puede demostrar de dos maneras distintas."
     ],
     "a": 1,
     "fb": "Separa los ámbitos: verdad de fe y verdad de razón por su cuenta. No consta que nadie la defendiera así, y Averroes, a quien se le atribuyó, sostenía lo contrario."
@@ -7140,10 +7140,10 @@ const QUIZZES = {
    {
     "q": "Para san Agustín, «creer para comprender» significa que…",
     "o": [
-     "no hay que pensar.",
+     "basta con creer: quien tiene fe ya no necesita buscar ni pensar.",
      "la fe orienta y precede a la razón en la búsqueda de la verdad.",
-     "la razón sobra.",
-     "hay que dudar de Dios."
+     "primero hay que demostrar la fe y solo después se puede creer.",
+     "hay que dudar de la fe hasta encontrar una certeza propia."
     ],
     "a": 1,
     "fb": "Agustín: la fe abre el camino que la razón después recorre."
@@ -7151,10 +7151,10 @@ const QUIZZES = {
    {
     "q": "En la escolástica, la razón (filosofía) se veía como…",
     "o": [
-     "enemiga de la fe.",
+     "una enemiga de la fe, que había que mantener lejos de la teología.",
      "una ayuda («ancilla») para comprender y defender lo que se cree.",
-     "superior a Dios.",
-     "algo prohibido."
+     "una autoridad superior, que corrige los errores de la Biblia.",
+     "un saber prohibido, que no se enseñaba en las universidades."
     ],
     "a": 1,
     "fb": "«Filosofía, sierva de la teología»: la razón al servicio de la fe."
@@ -7162,10 +7162,10 @@ const QUIZZES = {
    {
     "q": "El problema de fondo del tema fe-razón es…",
     "o": [
-     "qué idioma usar.",
+     "en qué idioma debían leerse la Biblia y los textos de Aristóteles.",
      "hasta dónde puede la razón demostrar las verdades de la religión.",
-     "cómo construir catedrales.",
-     "quién manda en la ciudad."
+     "quién tiene más poder en la ciudad, el papa o el emperador.",
+     "si las cosas están hechas de átomos o de cuatro elementos."
     ],
     "a": 1,
     "fb": "El alcance de la razón ante las verdades reveladas."
@@ -7191,10 +7191,10 @@ const QUIZZES = {
    {
     "q": "El utilitarismo juzga si una acción es buena según…",
     "o": [
-     "la intención.",
+     "la intención de quien la hace, aunque el resultado sea malo.",
      "sus consecuencias: la mayor felicidad para el mayor número.",
-     "la tradición.",
-     "lo que mande la autoridad."
+     "la tradición: lo que siempre se ha considerado correcto.",
+     "la ley: lo que permite o prohíbe la autoridad."
     ],
     "a": 1,
     "fb": "Utilitarismo: cuenta el resultado (felicidad) para el mayor número."
@@ -7213,10 +7213,10 @@ const QUIZZES = {
    {
     "q": "Para Kant, una acción es moralmente buena si…",
     "o": [
-     "trae placer.",
-     "se hace por deber, por respeto a la ley moral, no por sus consecuencias.",
-     "conviene a uno mismo.",
-     "la aprueban los demás."
+     "produce más placer que dolor a la persona que la hace.",
+     "se hace por deber, por respeto a la ley moral.",
+     "se hace por compasión hacia quien sufre.",
+     "la aprueba la mayoría de la comunidad."
     ],
     "a": 1,
     "fb": "Kant: valor moral = obrar por deber, no por interés ni resultado."
@@ -7224,10 +7224,10 @@ const QUIZZES = {
    {
     "q": "El «imperativo categórico» de Kant manda…",
     "o": [
-     "buscar siempre tu felicidad.",
+     "buscar siempre tu felicidad, con tal de no dañar a nadie.",
      "obrar solo según máximas que puedas querer como ley universal.",
-     "obedecer al Estado.",
-     "seguir tus emociones."
+     "obedecer siempre a las leyes del Estado, aunque sean injustas.",
+     "hacer lo que sientas que está bien en cada momento."
     ],
     "a": 1,
     "fb": "Universaliza tu norma: ¿querrías que todos obraran así?"
@@ -7247,9 +7247,9 @@ const QUIZZES = {
     "q": "La diferencia central entre Kant y el utilitarismo es que…",
     "o": [
      "Kant mira la intención y el deber; el utilitarismo, las consecuencias.",
-     "son idénticos.",
-     "ninguno usa la razón.",
-     "los dos miran solo el placer."
+     "Kant defiende la moral religiosa; el utilitarismo, la política.",
+     "Kant se fía solo de los sentimientos; el utilitarismo, de la tradición.",
+     "Kant mira el placer de cada uno; el utilitarismo, la ley moral."
     ],
     "a": 0,
     "fb": "Deber e intención (Kant) frente a consecuencias (utilitarismo)."
@@ -7257,10 +7257,10 @@ const QUIZZES = {
    {
     "q": "Una crítica al utilitarismo es que…",
     "o": [
-     "es demasiado rígido.",
+     "es demasiado rígido: prohíbe mentir aunque la mentira salve una vida.",
      "podría justificar sacrificar a una minoría si aumenta la felicidad total.",
-     "ignora las consecuencias.",
-     "no piensa en la gente."
+     "solo mira la intención y no le importa lo que pase después.",
+     "prohíbe buscar la felicidad y exige cumplir siempre el deber."
     ],
     "a": 1,
     "fb": "El cálculo de la mayoría puede atropellar los derechos de unos pocos."
@@ -7268,10 +7268,10 @@ const QUIZZES = {
    {
     "q": "Una crítica a la ética kantiana es que…",
     "o": [
-     "solo mira el placer.",
-     "su rigor formal puede chocar con las consecuencias reales (p. ej. no mentir nunca).",
-     "no usa la razón.",
-     "cambia según la moda."
+     "solo mira el placer de la mayoría y olvida los derechos de cada uno.",
+     "su rigor puede llevar a malos resultados (p. ej. no mentir nunca).",
+     "no da ninguna norma y deja que cada uno haga lo que quiera.",
+     "depende de las costumbres de cada época y de cada país."
     ],
     "a": 1,
     "fb": "El deber absoluto puede dar resultados difíciles de aceptar."
@@ -7290,7 +7290,7 @@ const QUIZZES = {
    {
     "q": "La postura de Joxe Azurmendi («relativismo relativo») defiende que…",
     "o": [
-     "todo vale.",
+     "todo vale: ninguna cultura puede criticar lo que se hace en otra.",
      "los valores dependen del contexto, pero eso no implica que «todo valga».",
      "no hay valores.",
      "los valores son eternos e inmutables."
@@ -19698,7 +19698,7 @@ const QUIZZES = {
     "o": [
      "Son pruebas de la ciencia experimental moderna, con el mismo alcance que un experimento.",
      "Demuestran la existencia de Dios partiendo del mero concepto, sin mirar al mundo.",
-     "Son argumentos metafísicos que buscan la explicación última de los seres finitos, del cambio y del orden.",
+     "Son argumentos metafísicos que buscan la explicación última del cambio y del orden.",
      "Demuestran por completo verdades como la Trinidad o la Encarnación."
     ],
     "a": 2,
@@ -19742,7 +19742,7 @@ const QUIZZES = {
     "o": [
      "Describen al Dios cristiano en su totalidad, con todos sus misterios.",
      "Demuestran su conclusión sin partir de la experiencia, solo de la fe.",
-     "Establecen un primer principio, pero no verdades como la Trinidad o la Encarnación.",
+     "Establecen un primer principio, pero no verdades como la Trinidad.",
      "Sustituyen por completo a la revelación y a la teología."
     ],
     "a": 2,
@@ -19752,9 +19752,9 @@ const QUIZZES = {
     "q": "Según Tomás, ¿en qué se distinguen los dos caminos del conocimiento que él armoniza?",
     "o": [
      "Ambos parten de la revelación y solo difieren en el estilo.",
-     "El primero recibe la verdad revelada y el segundo la demuestra con razones.",
+     "Uno demuestra con razones toda la verdad revelada; el otro la contradice.",
      "Son dos verdades contradictorias que no pueden reconciliarse.",
-     "Uno busca la verdad racional por medio de la razón; el otro recibe la verdad revelada por medio de la fe."
+     "Uno busca la verdad con la razón; el otro la recibe revelada, por la fe."
     ],
     "a": 3,
     "fb": "El proyecto de Tomás es armonizar ambas: la filosofía busca la verdad racional con la razón y la teología recibe la verdad revelada con la fe, sin que tengan por qué negarse."
@@ -19786,8 +19786,8 @@ const QUIZZES = {
     "o": [
      "Que el mal es una simple privación o corrupción del bien.",
      "Que un único principio divino gobierna todo lo real.",
-     "Dos principios opuestos, el bien y el mal, casi como dos fuerzas cósmicas.",
-     "Que la voluntad humana no interviene en la aparición del mal."
+     "Que hay dos principios enfrentados: el bien y el mal.",
+     "Que el mal nace solo de la mala elección de una voluntad libre."
     ],
     "a": 2,
     "fb": "El maniqueísmo proponía dos principios opuestos, el bien y el mal, casi como dos fuerzas cósmicas; Agustín rechaza esa visión porque para él el mal no es un ser positivo, sino privación del bien."
@@ -19809,7 +19809,7 @@ const QUIZZES = {
      "«Creo porque es absurdo»: la fe no necesita de la razón.",
      "La fe guía y la razón comprende lo ya creído.",
      "Fe y razón se separan: la razón no alcanza las verdades de la fe.",
-     "La razón demuestra un ser necesario: la metafísica sirve a la comprensión de Dios."
+     "La razón demuestra un ser necesario y ayuda así a comprender a Dios."
     ],
     "a": 3,
     "fb": "En el cuadro de posturas, a Avicena se le atribuye que la razón demuestra un ser necesario, de modo que la metafísica sirve a la comprensión de Dios."
@@ -19818,7 +19818,7 @@ const QUIZZES = {
     "q": "Un alumno afirma que «la humanidad» existe por sí misma, además de cada persona concreta. Según Ockham, ¿qué le respondería?",
     "o": [
      "Que tiene razón: es una realidad independiente de las personas.",
-     "Que no existe aparte de las personas concretas: es un nombre o concepto general.",
+     "Que no existe aparte de cada persona: es un nombre general.",
      "Que es una idea ejemplar situada en la mente divina.",
      "Que el problema no puede resolverse con la razón, solo con la fe."
     ],
@@ -20518,7 +20518,7 @@ const QUIZZES = {
     "o": [
      "Las palabras quedan vacías y la ley no obliga a nadie",
      "La ley se vuelve más justa por sí sola",
-     "Los individuos cooperan de forma natural",
+     "Los individuos cooperan de forma natural y sin que nadie los obligue",
      "La sociedad alcanza por fin la paz"
     ],
     "a": 0,
@@ -20549,7 +20549,7 @@ const QUIZZES = {
    {
     "q": "Según Locke, ¿cuándo pierde el gobierno su legitimidad?",
     "o": [
-     "Cuando lleva mucho tiempo gobernando",
+     "Cuando lleva demasiados años en manos de la misma familia",
      "Cuando pierde el favor de la mayoría",
      "Cuando el pueblo deja de temerlo",
      "Cuando viola los derechos que debe proteger"
@@ -20572,8 +20572,8 @@ const QUIZZES = {
     "q": "¿Para qué usan los contractualistas el estado de naturaleza?",
     "o": [
      "Para narrar un hecho histórico comprobado",
-     "Como experimento para pensar por qué hace falta el poder",
-     "Para describir la vida de los primeros humanos",
+     "Para pensar, como experimento, por qué hace falta el poder",
+     "Para describir cómo vivían de verdad los primeros seres humanos",
      "Para fundar el origen divino de la sociedad"
     ],
     "a": 1,
@@ -20594,9 +20594,9 @@ const QUIZZES = {
     "q": "Ante una medida que limita libertades en nombre de la seguridad, ¿qué conviene preguntarse según el criterio final del tema?",
     "o": [
      "Si la medida agrada a la mayoría",
-     "Si el gobernante la juzga necesaria",
+     "Si el gobernante la juzga necesaria, aunque no explique por qué",
      "Si resulta más barata que la alternativa",
-     "En qué situación quedan los derechos y los controles"
+     "Si quedan a salvo los derechos y los controles"
     ],
     "a": 3,
     "fb": "El criterio final no es solo quién manda, sino si el mando tiene justificación pública, protección eficaz y control compartido; por eso hay que mirar qué pasa con los derechos y los controles."
@@ -20648,9 +20648,9 @@ const QUIZZES = {
    {
     "q": "¿Cuál de estas exigencias forma parte de la prueba de legitimidad del poder?",
     "o": [
-     "Consentimiento, protección de derechos y control institucional",
+     "Que haya consentimiento, derechos protegidos y control institucional",
      "Que baste la fuerza para justificar la obediencia",
-     "Que la seguridad esté siempre sobre la libertad",
+     "Que la seguridad esté siempre por encima de la libertad de cada persona",
      "Que el poder sea juez de sí mismo"
     ],
     "a": 0,
@@ -20682,7 +20682,7 @@ const QUIZZES = {
     "q": "¿Qué posición ocupa Montesquieu frente a los contractualistas?",
     "o": [
      "No parte de un pacto, pero busca cómo frenar los abusos",
-     "Firma un pacto como Hobbes, Locke y Rousseau",
+     "Parte de un pacto originario, como hacen Hobbes, Locke y Rousseau",
      "Niega que haga falta limitar el poder",
      "Defiende el estado de naturaleza como ideal"
     ],
@@ -20884,7 +20884,7 @@ const QUIZZES = {
     "o": [
      "Porque solo una religión posee la verdad completa",
      "Porque nadie puede reclamar la propiedad privada de toda la verdad",
-     "Porque la convivencia exige un único dogma",
+     "Porque la convivencia exige que todos compartan un único dogma religioso",
      "Porque el poder debe imponer una sola creencia"
     ],
     "a": 1,
@@ -20940,7 +20940,7 @@ const QUIZZES = {
      "La razón crítica repite las costumbres; el dogmatismo las juzga",
      "Ambas aceptan las verdades sin someterlas a examen",
      "La razón crítica solo sirve para conservar las tradiciones",
-     "La razón crítica juzga autoridades y prejuicios; el dogmatismo acepta sin crítica"
+     "La razón crítica juzga los prejuicios; el dogmatismo los acepta"
     ],
     "a": 3,
     "fb": "La razón crítica juzga las autoridades, las tradiciones y los propios prejuicios, mientras que el dogmatismo acepta verdades sin someterlas a crítica."
@@ -20951,7 +20951,7 @@ const QUIZZES = {
      "La razón solo libera si renuncia a examinarse a sí misma",
      "La crítica consiste en negarlo todo",
      "La razón que quiere liberar debe examinar también sus propios límites",
-     "La herencia ilustrada debe aceptarse sin discusión"
+     "La herencia ilustrada debe aceptarse sin discusión, porque ya es definitiva"
     ],
     "a": 2,
     "fb": "Si la razón quiere liberar, tiene que examinar también sus propios límites, en lugar de convertirse en un dogma nuevo."
@@ -21797,7 +21797,7 @@ const QUIZZES = {
    {
     "q": "¿En qué se distinguen las dos formas de razón que contrapone Habermas?",
     "o": [
-     "Una es propia de los expertos; la otra, de la gente común",
+     "Una es propia de los expertos y científicos; la otra, de la gente común y corriente",
      "Una reduce todo al cálculo de medios; la otra busca el entendimiento mutuo",
      "Una pertenece en exclusiva a la religión; la otra, a la política",
      "Una es siempre moral; la otra, siempre inmoral"
@@ -21810,7 +21810,7 @@ const QUIZZES = {
     "o": [
      "Una cadena lineal con un principio y un final marcados",
      "Una jerarquía rígida con una raíz y un tronco únicos",
-     "Un entramado de vínculos múltiples y cambiantes, sin centro fijo",
+     "Un entramado de vínculos múltiples, sin centro fijo",
      "Un sistema cerrado que rechaza toda conexión nueva"
     ],
     "a": 2,
@@ -21819,7 +21819,7 @@ const QUIZZES = {
    {
     "q": "¿Cómo entienden Deleuze y Guattari el deseo, frente a la idea de una simple carencia?",
     "o": [
-     "Como un vacío privado que solo se sacia consumiendo",
+     "Como un vacío privado que solo se llena comprando y consumiendo",
      "Como un impulso que siempre debe ser reprimido",
      "Como algo que el capitalismo libera por completo",
      "Como una fuerza que crea relaciones, imágenes e instituciones"
@@ -21842,7 +21842,7 @@ const QUIZZES = {
     "q": "¿A qué llama Lyotard «crisis de legitimación»?",
     "o": [
      "A la ciencia que logra justificarse a sí misma sin ayuda",
-     "A la pérdida de un juez único que dé sentido a todos los discursos",
+     "A la falta de un juez único que dé sentido a todo discurso",
      "Al triunfo de un relato global y definitivo",
      "Al silencio absoluto de la sociedad ante los relatos"
     ],
@@ -21864,7 +21864,7 @@ const QUIZZES = {
     "q": "¿Qué lectura del nihilismo ofrece Vattimo?",
     "o": [
      "Una vuelta a la metafísica sólida de Occidente",
-     "La simple ruina y desaparición de todos los valores",
+     "La simple ruina de todos los valores, sin nada que los sustituya",
      "La negación de toda interpretación posible",
      "La imposibilidad de cerrar el mundo con un fundamento último"
     ],
@@ -21886,7 +21886,7 @@ const QUIZZES = {
     "q": "Según Habermas, ¿qué hace que una norma sea válida?",
     "o": [
      "Que coincida con una verdad revelada y fija",
-     "Que la imponga una autoridad legítima",
+     "Que la imponga una autoridad legítima, elegida por la mayoría",
      "Que todos los afectados la acepten en una discusión libre",
      "Que resulte útil para calcular medios eficaces"
     ],
@@ -21932,7 +21932,7 @@ const QUIZZES = {
      "La «comunidad ideal de comunicación» es obra de Habermas; la otra, de Lyotard",
      "Ambas son de Habermas y significan exactamente lo mismo",
      "Habermas habla de «situación ideal de habla»; la «comunidad ideal de comunicación» es de Apel",
-     "La «situación ideal de habla» la propuso primero Baudrillard"
+     "La «situación ideal de habla» la propuso primero Baudrillard, y Habermas la tomó después de él"
     ],
     "a": 2,
     "fb": "En rigor, Habermas habla de «situación ideal de habla»; la fórmula «comunidad ideal de comunicación» es de su colega Karl-Otto Apel."
@@ -21943,7 +21943,7 @@ const QUIZZES = {
      "Un fundamento metafísico sólido",
      "La conciencia libre y autónoma",
      "El lenguaje, los sistemas y las estructuras profundas",
-     "La interpretación neutral de la historia"
+     "Una interpretación de la historia neutral y sin supuestos"
     ],
     "a": 2,
     "fb": "El estructuralismo busca, detrás del sujeto, el lenguaje, los sistemas y las estructuras profundas, cuestionando el mito del sujeto autónomo y transparente."
@@ -22426,7 +22426,7 @@ const QUIZZES = {
      "Que el sujeto no elige desde la nada, sino desde su cuerpo y sus condiciones",
      "Que la libertad consiste en ignorar el propio cuerpo",
      "Que cada persona nace con un destino ya fijado",
-     "Que las relaciones sociales no influyen en las decisiones"
+     "Que las relaciones sociales no influyen en lo que cada persona decide ser"
     ],
     "a": 0,
     "fb": "La situación indica que el sujeto no elige desde la nada: lo sitúan su cuerpo, las condiciones de su época y las relaciones sociales."
@@ -22457,7 +22457,7 @@ const QUIZZES = {
     "q": "¿Qué expresa el término «queer» dentro de la teoría, según Butler?",
     "o": [
      "La defensa de una identidad sexual única y estable",
-     "Una nueva identidad que se suma a la lista existente",
+     "Una identidad nueva y estable que se suma a la lista de las ya existentes",
      "El rechazo de todo análisis de las categorías",
      "Una actitud contraria a las identidades y categorías de género fijas"
     ],
@@ -22492,7 +22492,7 @@ const QUIZZES = {
      "Que rechazó por completo el derecho al voto",
      "Que puso en el centro la experiencia de mujeres burguesas y blancas",
      "Que negó el acceso de las mujeres a la educación",
-     "Que se limitó a la crítica de la vida cotidiana"
+     "Que se limitó a criticar la vida cotidiana y olvidó los derechos políticos"
     ],
     "a": 1,
     "fb": "La primera ola puso el centro en los derechos políticos, pero a menudo se centró en las mujeres burguesas y blancas, dejando en segundo plano a obreras y racializadas."
@@ -22512,7 +22512,7 @@ const QUIZZES = {
     "q": "¿Cómo trata Beauvoir la idea de que la mujer tiene un destino fijado?",
     "o": [
      "Lo entiende como una construcción histórica que la libertad puede romper",
-     "Lo acepta como una ley biológica imposible de cambiar",
+     "Lo acepta como una ley biológica que ninguna sociedad podría cambiar",
      "Lo atribuye a la voluntad de cada mujer individual",
      "Lo reduce a una simple cuestión de azar"
     ],
@@ -22525,7 +22525,7 @@ const QUIZZES = {
      "Excluir a los varones y abandonar la política",
      "Ignorar la historia y descuidar la filosofía",
      "Hablar de una experiencia única o fragmentar hasta impedir la acción común",
-     "Copiar el modelo masculino y olvidar los derechos legales"
+     "Copiar el modelo de vida masculino y olvidar por completo los derechos legales"
     ],
     "a": 2,
     "fb": "La interseccionalidad evita dos riesgos: hablar como si todas las mujeres tuvieran la misma experiencia y fragmentar tanto las diferencias que la acción común sea imposible."
@@ -22533,7 +22533,7 @@ const QUIZZES = {
    {
     "q": "¿Qué realidad de la vida humana pone en primer plano la ética del cuidado?",
     "o": [
-     "La competencia entre individuos autónomos",
+     "La competencia entre individuos autónomos que no se deben nada",
      "La interdependencia que nos hace necesitar el trabajo de otros",
      "La independencia total de cada persona adulta",
      "La neutralidad del mercado en la vida doméstica"
@@ -22652,7 +22652,7 @@ const QUIZZES = {
     "o": [
      "el ser humano es un sujeto soberano situado fuera de la naturaleza",
      "la economía funciona al margen de la biosfera",
-     "la vida humana depende de las condiciones materiales y energéticas de la naturaleza",
+     "la vida humana depende de la materia y la energía de la naturaleza",
      "solo las sociedades rurales dependen del entorno"
     ],
     "a": 2,
@@ -22673,7 +22673,7 @@ const QUIZZES = {
     "q": "El tema sostiene que muchos trabajos y cuerpos que sostienen la vida…",
     "o": [
      "se han vuelto invisibles y a menudo no se reconocen como es debido",
-     "son la parte más valorada y reconocida de la economía",
+     "son la parte más valorada, mejor pagada y más reconocida de la economía",
      "quedan por completo fuera de toda actividad económica",
      "son responsabilidad exclusiva del mercado"
     ],
@@ -22684,7 +22684,7 @@ const QUIZZES = {
     "q": "Según el tema, ¿qué necesita la esfera pública para que la democracia funcione de verdad?",
     "o": [
      "velocidad, escándalo y polarización constantes",
-     "una publicidad más agresiva",
+     "una publicidad más intensa que llegue a todos los votantes indecisos",
      "información fiable, debate razonado y atención compartida",
      "la desaparición de todos los medios"
     ],
